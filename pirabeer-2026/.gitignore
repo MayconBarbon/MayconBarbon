@@ -12,3 +12,5 @@ aftermovie/PIRABEER_2026_FINAL/**
 !aftermovie/PIRABEER_2026_FINAL/**/*.xml
 !aftermovie/PIRABEER_2026_FINAL/**/*.csv
 __pycache__/
+!aftermovie/PIRABEER_2026_FINAL/*.ps1
+!aftermovie/PIRABEER_2026_FINAL/*.bat

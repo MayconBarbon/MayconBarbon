@@ -142,22 +142,19 @@ def main():
                 zz = s.get('zoom', (1, 1))[0]; cx, cy = 0.0, (0.5 - s['zc'][1]) * (zz - 1)
             fxn = ','.join(s.get('fx', []))
             com = (s.get('note', '') + (f' | efeitos na versão renderizada: {fxn}' if fxn else '')).strip(' |')
-            tracks[s['track']].append(clip(m, f0, f1, s['in'], spd, name=f"{ORIG[s['src']]} [{s['shot']}]",
+            tracks[s['track']].append(clip(m, f0, f1, s['in'], spd, name=f"{os.path.basename(m['rel'])} [{s['shot']}]",
                                            scale=scale_for(s['src']), zoom=s.get('zoom'), center=(cx, cy) if s.get('zc') else None,
                                            comment=com))
-            if not isinstance(sp, (int, float)) or 'whip_out' in s.get('fx', []) or 'whip_in' in s.get('fx', []):
-                pass
             if s['track'] == 'V2':   # entrevista continua no V1 por baixo do insert
                 for (d0, d1, key, a) in dmap:
                     if d0 - 1e-3 <= s['t0'] < d1:
                         mm = src_media(key)
-                        tracks['V1'].append(clip(mm, f0, f1, a + (s['t0'] - d0), 1.0, name=f"{ORIG[key]} (sob insert)",
+                        tracks['V1'].append(clip(mm, f0, f1, a + (s['t0'] - d0), 1.0, name=f"{os.path.basename(mm['rel'])} (sob insert)",
                                                  scale=50.0, comment='entrevista sob o insert do V2'))
                         break
         else:
             # composição renderizada no V3 + fonte principal no V1 (referência editável)
-            rel = f"{comp_dirs[s['kind']]}/{comp_names[s['kind']]}_{s['t0']:06.2f}s.mp4".replace('.', '_', 1) if False else \
-                f"{comp_dirs[s['kind']]}/{comp_names[s['kind']]}.mp4"
+            rel = f"{comp_dirs[s['kind']]}/{comp_names[s['kind']]}.mp4"
             loc = os.path.join(OUT, rel)
             shutil.copy(B.seg_path(s), loc)
             m = media(rel, loc)
@@ -165,12 +162,12 @@ def main():
             if s['kind'] in ('pin', 'roto18', 'freeze'):
                 mm = src_media(s['src'])
                 n_src = s['n'] if s['kind'] != 'freeze' else 45
-                tracks['V1'].append(clip(mm, f0, f0 + n_src, s['tin'], s['speed'], name=f"{ORIG[s['src']]} [{s['shot']}] (fonte da composição)",
+                tracks['V1'].append(clip(mm, f0, f0 + n_src, s['tin'], s['speed'], name=f"{os.path.basename(mm['rel'])} [{s['shot']}] (fonte da composição)",
                                          scale=scale_for(s['src'])))
             elif s['kind'] in ('collage', 'split'):
                 items = s['tiles'] if s['kind'] == 'collage' else s['bands']
                 src, tin, shot, spd = items[1] if s['kind'] == 'split' else items[0]
-                tracks['V1'].append(clip(src_media(src), f0, f1, tin, spd, name=f"{ORIG[src]} [{shot}] (fonte da composição)",
+                tracks['V1'].append(clip(src_media(src), f0, f1, tin, spd, name=f"{os.path.basename(src_media(src)['rel'])} [{shot}] (fonte da composição)",
                                          scale=scale_for(src)))
     # V4 / V5 camadas com alfa
     layers = json.load(open(os.path.join(WORK, 'layers.json')))

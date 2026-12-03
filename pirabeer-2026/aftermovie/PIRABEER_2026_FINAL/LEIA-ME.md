@@ -4,10 +4,19 @@ Sequência: **PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01**. Formato 1080×1920 (9:16)
 
 ## Como abrir no Premiere Pro
 
-1. Copie os **7 arquivos originais do Drive** para `00_MIDIA_ORIGINAL/` dentro desta pasta. São eles: `26.11 - Chamada.MOV`, `27.11 - Dia 1.MOV`, `28.11 - Dia 2.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV` e `IMG_6098.MOV`. Os originais não foram alterados.
-2. No Premiere, use **Arquivo > Importar** e escolha `01_XML/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01.xml`.
-3. O XML aponta para `file://localhost/PIRABEER_2026_FINAL/...`, então o Premiere vai pedir para localizar a mídia. Indique o primeiro arquivo e mantenha **"Relink others automatically"** ligado. Todos os caminhos são relativos a esta pasta. A lista completa está em `01_XML/RELACAO_DE_ARQUIVOS_RECONEXAO.csv`.
-4. A referência visual e sonora é `02_PREVIEW_MP4/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_REFERENCIA.mp4`.
+1. Extraia todos os zips no mesmo lugar, de modo que fique uma única pasta `PIRABEER_2026_FINAL`.
+2. Dentro dela, dê dois cliques em **`AJUSTAR_CAMINHOS_XML.bat`** (Windows). Ele cria o arquivo `01_XML/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_CAMINHO_LOCAL.xml` com os caminhos apontando para a pasta onde você extraiu. Em seguida, confere se todos os arquivos existem e mostra "OK" ou a lista do que faltar.
+3. No Premiere, use **Arquivo > Importar** e escolha o XML **`_CAMINHO_LOCAL`**. A mídia entra online, sem precisar reconectar.
+
+**Mídia usada no XML:**
+
+- Dos 7 originais do Drive, só **5** estão no XML, todos em `00_MIDIA_ORIGINAL`: `27.11 - Dia 1.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV` e `IMG_6098.MOV`.
+- Os dias 26 e 28 **não** usam o `.MOV` original. Usam as cópias sem a marca-d'água gravada, para a marca não ficar duplicada:
+  - `04_VFX/fontes_sem_marca_gravada/26.11 - Chamada_SEM-MARCA.mp4`
+  - `04_VFX/fontes_sem_marca_gravada/28.11 - Dia 2_SEM-MARCA.mp4`
+- Os clipes na timeline têm o nome do arquivo real, seguido do código do take, por exemplo `26.11 - Chamada_SEM-MARCA.mp4 [D26#9a]`.
+
+**Se preferir reconectar manualmente,** importe o XML original, use **Link Media**, aponte o primeiro arquivo dentro de `PIRABEER_2026_FINAL` e mantenha **"Relink others automatically"** ligado. A lista completa de arquivos está em `01_XML/RELACAO_DE_ARQUIVOS_RECONEXAO.csv`. A referência visual e sonora é `02_PREVIEW_MP4/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_REFERENCIA.mp4`.
 
 ## Organização da timeline
 
