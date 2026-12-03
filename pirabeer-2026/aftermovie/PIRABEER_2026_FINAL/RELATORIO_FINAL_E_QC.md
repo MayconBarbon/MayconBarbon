@@ -32,7 +32,7 @@ Os textos dos letterings são **exatamente** os do roteiro aprovado, na ordem do
 | 0:00–0:15 | 1 — "Três dias, muitos brindes…" | Drone do dia 26 e cortes rápidos no beat. Tipografia cinética: uma frase por batida forte |
 | 0:15–0:27 | 2 — "De 27 a 29 de novembro…" | Drone com **marcador de localização rastreado** e pseudo-hyperlapse da estrutura |
 | 0:27–0:33 | Depoimento Paulo | Coberto por drone |
-| 0:33–0:47 | 3 — "18 cervejarias…" | 12 takes de chopeiras e marcas, **colagem animada** de 6 quadros e **"18" atrás da pessoa** (rotoscopia) |
+| 0:33–0:47 | 3 — "18 cervejarias…" | **As 18 cervejarias oficiais, uma por take, cada uma com etiqueta de nome**: 01–12 em cortes rápidos no beat, 13–18 na **colagem animada**, fechando no **"18" atrás da pessoa** (rotoscopia) |
 | 0:47–0:54 | Depoimento Kaique | Com inserts |
 | 0:54–1:05 | 4 — Gastronomia | — |
 | 1:05–1:21 | 5 — "Nove atrações musicais…" | **Split screen** animado e cortes de shows |
@@ -60,7 +60,30 @@ O dia 29 pesa mais por ser o vídeo mais longo e com mais variedade.
 ## 3. Pontos do roteiro sem material correspondente (não inventei)
 
 1. **Timelapse (bloco 2):** não há timelapse no material. Usei pseudo-hyperlapse (aceleração com motion blur) de planos reais da estrutura.
-2. **"18 marcas aparecendo" (bloco 3):** aparecem 18 takes de cervejarias (12 em sequência e 6 na colagem). **Não consigo garantir que sejam 18 marcas distintas**, porque várias chopeiras não mostram rótulo legível. O número "18" vem do texto aprovado.
+2. **"18 marcas aparecendo" (bloco 3):** resolvido. As 18 cervejarias da lista oficial divulgada pela organização aparecem, cada uma num take diferente em que a marca está legível. Cada uma leva uma etiqueta com o nome:
+
+   | # | Cervejaria | Take | O que identifica |
+   |---|---|---|---|
+   | 01 | Dama Bier | 29/11, plano 30 | copo |
+   | 02 | Komtainer Beer | 29/11, plano 39 | copo |
+   | 03 | Cevada Pura | 29/11, plano 43 | copo |
+   | 04 | Nhô Quim | 29/11, plano 44 | copo |
+   | 05 | Vitruviana | 29/11, plano 45 | copo |
+   | 06 | Casa da Mina | 29/11, plano 46 | copo |
+   | 07 | Cachorro Magro | 29/11, plano 48 | copo e porta-copo |
+   | 08 | Vibeer | 29/11, plano 50 | chopeira |
+   | 09 | HZB | 29/11, plano 53 | copo |
+   | 10 | A Tutta Birra | 29/11, plano 54 | plaquinha da torneira |
+   | 11 | Seven Hands | 29/11, plano 32 | copo |
+   | 12 | Hop Flyers | 28/11, plano 23 | fachada do estande |
+   | 13 | Panela Cervejeira | 28/11, plano 18 | copo |
+   | 14 | Peixe Para | 29/11, plano 33 | copo |
+   | 15 | Ampere | 27/11, plano 10 | chopeira |
+   | 16 | Green | 27/11, plano 8 | copo |
+   | 17 | Em Nome do Malte | 29/11, plano 55 | copo |
+   | 18 | Sexto Sentido | 29/11, plano 37 | copo |
+
+   Os nomes seguem a lista oficial publicada pela imprensa (JP1/Sampi). Confira a grafia exata de cada marca. As etiquetas ficam numa camada separada no V4, `LT_CERVEJARIAS_01-12`, e as de 13 a 18 estão gravadas dentro da colagem.
 3. **"Pratos mais bonitos" (bloco 4):** o material tem poucos pratos. Há mais bebidas, sucos e drinks. Usei o que existe.
 4. **"Nove atrações" (bloco 5):** o texto é do roteiro. Não consegui confirmar no material quantas atrações aparecem.
 5. **Depoimentos:** o roteiro não define onde entram. A posição e a seleção das falas são minhas.

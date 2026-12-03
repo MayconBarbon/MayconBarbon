@@ -102,6 +102,20 @@ def comp_collage(s):
         seg = dict(src=src, **{'in': tin}, speed=sp, n=nn, size=(tw, th), crop=(0, (1 - ch) / 2, 1, ch),
                    umax=umax_for(shot, tin))
         clips.append((ts, render_shot_frames(seg)))
+    # etiqueta com o número e o nome da cervejaria em cada quadro
+    labels = []
+    fnum = ImageFont.truetype(os.path.join(FONTS, 'BarlowCondensed-ExtraBold.ttf'), 44)
+    fnam = ImageFont.truetype(os.path.join(FONTS, 'BarlowCondensed-Bold.ttf'), 40)
+    for num, nm in s.get('names', []):
+        num_s = f'{num:02d}'
+        wn = fnum.getlength(num_s); wm = fnam.getlength(nm)
+        lw, lh = int(wn + wm + 58), 62
+        lab = Image.new('RGBA', (lw, lh), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
+        d.rounded_rectangle([0, 0, lw - 1, lh - 1], 14, fill=(12, 10, 8, 200))
+        d.text((16, 6), num_s, font=fnum, fill=AMBER + (255,))
+        d.text((16 + wn + 14, 10), nm, font=fnam, fill=(255, 255, 255, 255))
+        la = np.asarray(lab).astype(np.float32)
+        labels.append((la[..., :3], la[..., 3:] / 255))
     # cantos arredondados
     rm = Image.new('L', (tw, th), 0); ImageDraw.Draw(rm).rounded_rectangle([0, 0, tw - 1, th - 1], 22, fill=255)
     rmask = np.asarray(rm).astype(np.float32)[..., None] / 255
@@ -117,6 +131,9 @@ def comp_collage(s):
                 continue
             k = min(len(cf) - 1, j - int(ts * FPS))
             img = cf[max(k, 0)].astype(np.float32)
+            if i < len(labels):
+                lc, la = labels[i]; lh_, lw_ = la.shape[:2]; ly, lx = th - lh_ - 18, 18
+                img[ly:ly + lh_, lx:lx + lw_] = lc * la + img[ly:ly + lh_, lx:lx + lw_] * (1 - la)
             sc = 0.78 + 0.22 * ease_out_back(min(q, 1), 1.6); al = min(1, q * 2.2)
             col, row = i % 2, i // 2
             cx = m + col * (tw + gap) + tw / 2; cy = top + row * (th + gap) + th / 2

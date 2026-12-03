@@ -44,14 +44,26 @@ S(24.55, 'D26', 29.99, 'D26#11', 0.58, zoom=(1.0, 1.10), note='portal PiraBeer 2
 S(27.05, 'P', 17.55, 'P', 1.0, blk='DEPOIMENTO PAULO', lt=('Paulo', 'dentista, Piracicaba'))
 S(29.85, 'D26', 2.98, 'D26#0', 0.33, track='V2', zoom=(1.0, 1.06), note='drone 26/11 — Parque da Rua do Porto')
 # ---------------- 3. CERVEJARIAS — marcas em transição rápida
-brands = [('D29', 56.00, 'D29#30'), ('D29', 69.35, 'D29#39'), ('D29', 75.60, 'D29#43'), ('D29', 76.60, 'D29#44'),
-          ('D29', 77.65, 'D29#45'), ('D29', 78.40, 'D29#46'), ('D29', 81.20, 'D29#48'), ('D29', 84.60, 'D29#50'),
-          ('D29', 89.90, 'D29#53'), ('D29', 92.00, 'D29#54'), ('D29', 96.80, 'D29#57'), ('D29', 57.70, 'D29#32')]
-for i, (s, tin, sh) in enumerate(brands):
-    S(32.55 + 0.5 * (i + 1), s, tin, sh, 1.0, blk='CERVEJARIAS' if i == 0 else '', fx=['punch'] if i % 2 == 0 else [])
-C(39.05, 'collage', tiles=[('D28', 24.10, 'D28#18', 0.8), ('D29', 58.60, 'D29#33', 0.6), ('D27', 24.45, 'D27#10', 0.55),
-                           ('D27', 20.95, 'D27#8', 0.45), ('D29', 54.80, 'D29#29', 0.4), ('D29', 67.30, 'D29#37', 0.3)],
-  note='colagem animada 2x3 com seis marcas')
+# As 18 cervejarias oficiais (lista divulgada pela organização): 12 na montagem rápida + 6 na colagem.
+# Cada take foi conferido quadro a quadro: a marca aparece legível no trecho usado.
+brands = [('D29', 56.00, 'D29#30', 'Dama Bier'), ('D29', 69.35, 'D29#39', 'Komtainer Beer'),
+          ('D29', 75.60, 'D29#43', 'Cevada Pura'), ('D29', 76.60, 'D29#44', 'Nhô Quim'),
+          ('D29', 77.65, 'D29#45', 'Vitruviana'), ('D29', 78.40, 'D29#46', 'Casa da Mina'),
+          ('D29', 81.20, 'D29#48', 'Cachorro Magro'), ('D29', 84.60, 'D29#50', 'Vibeer'),
+          ('D29', 89.90, 'D29#53', 'HZB'), ('D29', 92.00, 'D29#54', 'A Tutta Birra'),
+          ('D29', 57.70, 'D29#32', 'Seven Hands'), ('D28', 39.05, 'D28#23', 'Hop Flyers')]
+BRAND_TAGS = []
+for i, (s, tin, sh, nm) in enumerate(brands):
+    t = 32.55 + 0.5 * (i + 1)
+    S(t, s, tin, sh, 1.0, blk='CERVEJARIAS' if i == 0 else '', fx=['punch'] if i % 2 == 0 else [], note=f'cervejaria {i + 1:02d}/18: {nm}')
+    BRAND_TAGS.append((t, i + 1, nm))
+COLLAGE_TILES = [('D28', 24.10, 'D28#18', 0.8, 'Panela Cervejeira'), ('D29', 58.55, 'D29#33', 0.22, 'Peixe Para'),
+                 ('D27', 24.45, 'D27#10', 0.55, 'Ampere'), ('D27', 20.95, 'D27#8', 0.45, 'Green'),
+                 ('D29', 93.75, 'D29#55', 0.33, 'Em Nome do Malte'), ('D29', 67.30, 'D29#37', 0.2, 'Sexto Sentido')]
+C(39.05, 'collage', tiles=[t[:4] for t in COLLAGE_TILES], names=[(13 + i, t[4]) for i, t in enumerate(COLLAGE_TILES)],
+  note='colagem animada 2x3 — cervejarias 13 a 18')
+BREWERIES = [b[3] for b in brands] + [t[4] for t in COLLAGE_TILES]
+assert len(set(BREWERIES)) == 18
 C(43.05, 'roto18', src='D29', tin=86.28, shot='D29#51', speed=0.275, note='"18" atrás da pessoa (rotoscopia)')
 # depoimento Kaique (A1 47.05–54.10, com corte de "várias," coberto por insert)
 S(47.05, 'K', 13.80, 'K', 1.0, blk='DEPOIMENTO KAIQUE', lt=('Kaique', 'fornecedor automotivo'))

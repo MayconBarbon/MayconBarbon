@@ -87,6 +87,32 @@ def lower_third(name, role, dur):
     return fn
 
 
+def brand_tags(tags, t0, dur):
+    """Etiqueta de cada cervejaria na montagem rápida: contador 01/18 + nome (troca a cada corte)."""
+    fnum = font('BarlowCondensed-ExtraBold.ttf', 56); fnam = font('BarlowCondensed-ExtraBold.ttf', 88)
+    sp = []
+    for (t, num, nm) in tags:
+        sp.append((t - t0, sprite_text(f'{num:02d}/18', fnum, AMBER, shadow=0.6), sprite_text(nm, fnam, WHITE, shadow=0.7, srad=12, soff=5)))
+    x, y = 110, 1440
+
+    def fn(t):
+        out = np.zeros((H, W, 4), np.float32)
+        p = ease_out(t / 0.3); q = ease_in((t - (dur - 0.25)) / 0.25, 2) if t > dur - 0.25 else 0
+        bh = int(150 * p * (1 - q))
+        if bh > 0:
+            out[y + 6:y + 6 + bh, x - 30:x - 20, :3] = np.array(AMBER) / 255; out[y + 6:y + 6 + bh, x - 30:x - 20, 3] = 1
+        cur = [e for e in sp if e[0] <= t + 1e-6]
+        if not cur or q >= 1:
+            return out
+        ts, (s1, g1, p1, a1), (s2, g2, p2, a2) = cur[-1]
+        k = ease_out((t - ts) / 0.14, 3)
+        over(out, s1, x - p1, y - p1, alpha=1 - q, clip=(x - 8, y - 6, W, y + 66))
+        dx = -(1 - k) * 60
+        over(out, s2, x - p2 + dx, y + 62 - p2, alpha=min(1, k * 1.4) * (1 - q), clip=(x - 8, y + 56, W, y + 170))
+        return out
+    return fn
+
+
 def watermark_png():
     """Marca-d'água oficial (arquivo original, sem alteração de cor/forma), dimensionada para a sequência."""
     lg = Image.open(os.path.join(LOGOS, 'secretaria-turismo_branco.png')).convert('RGBA')
@@ -120,6 +146,10 @@ def main():
             name = f"LT_{s['lt'][0]}_{int(s['t0'] * 100):05d}"
             p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur), still_at=dur * 0.5)
             layers.append(dict(file=p, t0=s['t0'] + 0.25, dur=dur, track='V4', name=name, text=f"{s['lt'][0]} — {s['lt'][1]}"))
+    tg = E.BRAND_TAGS; t0 = tg[0][0]; dur = tg[-1][0] + 0.5 - t0; n = round(dur * FPS)
+    p = write_layer('LT_CERVEJARIAS_01-12', n, brand_tags(tg, t0, dur), still_at=dur * 0.45)
+    layers.append(dict(file=p, t0=t0, dur=dur, track='V4', name='LT_CERVEJARIAS_01-12',
+                       text=' | '.join(f'{a:02d} {b}' for _, a, b in tg)))
     wm, geo = watermark_png()
     layers.append(dict(file=wm, t0=0.0, dur=E.END_CONTENT, track='V5', name='MARCA_DAGUA', geo=geo))
     json.dump(layers, open(os.path.join(WORK, 'layers.json'), 'w'), indent=1, ensure_ascii=False)
