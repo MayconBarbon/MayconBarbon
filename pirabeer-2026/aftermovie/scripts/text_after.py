@@ -1,0 +1,130 @@
+# -*- coding: utf-8 -*-
+"""Letterings (V4), lower thirds e marca-d'água (V5) — camadas com canal alfa (ProRes 4444)."""
+import os, sys, json
+import numpy as np, cv2
+from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib_after import *
+import edl_after as E
+
+OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
+MG = os.path.join(OUT, '03_MOTION_GRAPHICS')
+ID = os.path.join(OUT, '08_IDENTIDADE_VISUAL')
+os.makedirs(MG, exist_ok=True); os.makedirs(ID, exist_ok=True)
+
+
+def write_layer(name, n, fn, still_at=None):
+    path = os.path.join(MG, name + '.mov')
+    if os.path.exists(path) and not os.environ.get('FORCE'):
+        return path
+    w = AlphaWriter(path + '.tmp.mov')
+    for j in range(n):
+        fr = fn(j / FPS)
+        rgba = np.clip(fr * 255, 0, 255).astype(np.uint8)
+        w.write(rgba)
+        if still_at is not None and j == int(still_at * FPS):
+            Image.fromarray(rgba).save(os.path.join(MG, name + '_still.png'))
+    w.close(); os.rename(path + '.tmp.mov', path)
+    print('layer', name, flush=True)
+    return path
+
+
+def stack_text(spec):
+    """Texto 1: tipografia cinética sincronizada — uma frase por batida forte, empilhando."""
+    fnt = font('BarlowCondensed-ExtraBold.ttf', 128)
+    lh = 136
+    sprites = []
+    for i, ph in enumerate(spec['phrases']):
+        spr, gl, pad, adv = sprite_text(ph, fnt, AMBER if i == 0 else WHITE, shadow=0.6, srad=14, soff=6)
+        sprites.append((spr, gl, pad, adv))
+    y0 = 1010 - lh * 2
+    dur = spec['t1'] - spec['t0']
+
+    def fn(t):
+        out = np.zeros((H, W, 4), np.float32)
+        ga = ease_out(t / 0.4) * (1 - (ease_in((t - (dur - 0.3)) / 0.3) if t > dur - 0.3 else 0))
+        yy = np.arange(H)[:, None]
+        out[..., 3] = (np.clip(1 - np.abs(yy - 1010) / 620, 0, 1) ** 1.3 * 0.45 * ga)
+        for i, (spr, gl, pad, adv) in enumerate(sprites):
+            ts = spec['beats'][i] - spec['t0']
+            q = ease_out((t - ts) / 0.38, 4)
+            if q <= 0:
+                continue
+            y = y0 + i * lh; x = (W - adv) / 2
+            dy = (1 - q) * lh * 0.95
+            qo = ease_in((t - (dur - 0.36 + i * 0.03)) / 0.28, 2) if t > dur - 0.36 + i * 0.03 else 0
+            dy -= qo * lh
+            s2 = spr
+            if 0 < t - ts < 0.55:   # sweep de luz na entrada da frase
+                s2 = spr.copy(); cxs = (t - ts) / 0.55 * (spr.shape[1] + 500) - 250
+                xs = np.arange(spr.shape[1])[None, :] + 0.4 * np.arange(spr.shape[0])[:, None]
+                band = np.exp(-((xs - cxs) / 60) ** 2) * 0.7
+                s2[..., :3] = np.clip(s2[..., :3] + band[..., None] * gl[..., None], 0, 1)
+            over(out, s2, x - pad, y - pad + dy, alpha=min(1, q * 1.5), clip=(0, int(y - 10), W, int(y + lh + 20)))
+        return out
+    return fn
+
+
+def lower_third(name, role, dur):
+    f1 = font('BarlowCondensed-ExtraBold.ttf', 66); f2 = font('BarlowCondensed-Medium.ttf', 44)
+    s1 = sprite_text(name, f1, WHITE, shadow=0.6); s2 = sprite_text(role, f2, (255, 236, 200), shadow=0.6)
+    x, y = 110, 1470
+
+    def fn(t):
+        out = np.zeros((H, W, 4), np.float32)
+        p = ease_out(t / 0.45); q = ease_in((t - (dur - 0.35)) / 0.35, 2) if t > dur - 0.35 else 0
+        bh = int(126 * p * (1 - q))
+        if bh > 0:
+            out[y + 4:y + 4 + bh, x - 30:x - 20, :3] = np.array(AMBER) / 255; out[y + 4:y + 4 + bh, x - 30:x - 20, 3] = 1
+        for k, (spr, gl, pad, adv) in enumerate((s1, s2)):
+            pk = ease_out((t - 0.12 - 0.1 * k) / 0.4, 4)
+            if pk <= 0:
+                continue
+            yy = y + (0 if k == 0 else 74); lh = 76 if k == 0 else 54
+            dx = -(1 - pk) * (adv + 40) - q * (adv + 60)
+            over(out, spr, x - pad + dx, yy - pad, alpha=1, clip=(x - 8, yy - 6, W, yy + lh + 12))
+        return out
+    return fn
+
+
+def watermark_png():
+    """Marca-d'água oficial (arquivo original, sem alteração de cor/forma), dimensionada para a sequência."""
+    lg = Image.open(os.path.join(LOGOS, 'secretaria-turismo_branco.png')).convert('RGBA')
+    w = 441; hgt = round(lg.height * w / lg.width)
+    lg = lg.resize((w, hgt), Image.LANCZOS)
+    a = np.asarray(lg).astype(np.float32); a[..., 3] *= 0.8
+    canvas = np.zeros((H, W, 4), np.uint8)
+    x, y = 587, 139
+    canvas[y:y + hgt, x:x + w] = a.astype(np.uint8)
+    p = os.path.join(ID, 'MARCA_DAGUA_secretaria_1080x1920.png')
+    Image.fromarray(canvas).save(p)
+    return p, dict(x=x, y=y, w=w, h=hgt, opacity=0.8)
+
+
+def main():
+    layers = []
+    for sp in E.TEXTS:
+        dur = sp['t1'] - sp['t0']; n = round(dur * FPS)
+        if sp.get('kind') == 'stack':
+            fn = stack_text(sp)
+        else:
+            L = Lettering(sp['text'], size=sp.get('size', 76), highlight=sp.get('hl', ()), yc=sp.get('yc', 1400),
+                          stagger=sp.get('stagger', 0.08), maxw=860, nobreak=sp.get('nobreak', ()), manual=sp.get('manual'))
+            fn = (lambda L, dur: (lambda t: L.frame(t, dur)))(L, dur)
+        name = f"{sp['id']}_lettering"
+        p = write_layer(name, n, fn, still_at=dur * 0.7)
+        layers.append(dict(file=p, t0=sp['t0'], dur=dur, track='V4', name=name, text=sp.get('text') or ' '.join(sp['phrases'])))
+    for s in E.segments():
+        if s.get('lt'):
+            dur = min(3.2, s['t1'] - s['t0'] - 0.1); n = round(dur * FPS)
+            name = f"LT_{s['lt'][0]}_{int(s['t0'] * 100):05d}"
+            p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur), still_at=dur * 0.5)
+            layers.append(dict(file=p, t0=s['t0'] + 0.25, dur=dur, track='V4', name=name, text=f"{s['lt'][0]} — {s['lt'][1]}"))
+    wm, geo = watermark_png()
+    layers.append(dict(file=wm, t0=0.0, dur=E.END_CONTENT, track='V5', name='MARCA_DAGUA', geo=geo))
+    json.dump(layers, open(os.path.join(WORK, 'layers.json'), 'w'), indent=1, ensure_ascii=False)
+    print('layers ok', len(layers))
+
+
+if __name__ == '__main__':
+    main()

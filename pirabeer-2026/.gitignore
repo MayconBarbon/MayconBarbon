@@ -5,3 +5,10 @@
 *.wav
 *.mp3
 !logos/*.png
+aftermovie/brutos/
+aftermovie/PIRABEER_2026_FINAL/**
+!aftermovie/PIRABEER_2026_FINAL/**/
+!aftermovie/PIRABEER_2026_FINAL/**/*.md
+!aftermovie/PIRABEER_2026_FINAL/**/*.xml
+!aftermovie/PIRABEER_2026_FINAL/**/*.csv
+__pycache__/

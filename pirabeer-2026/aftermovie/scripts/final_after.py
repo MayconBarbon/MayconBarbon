@@ -1,0 +1,46 @@
+# -*- coding: utf-8 -*-
+"""Montagem da prévia MP4 de conferência: concat dos segmentos + letterings/lower thirds (alfa) +
+marca-d'água + acabamento leve (vinheta/grão) + mixagem final."""
+import os, sys, json, subprocess, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib_after import WORK, ROOT, FPS, W, H
+import edl_after as E
+import build_after as B
+
+OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
+
+
+def main(name='PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_REFERENCIA.mp4'):
+    segs = E.segments()
+    lst = os.path.join(WORK, 'concat.txt')
+    with open(lst, 'w') as f:
+        for s in segs:
+            p = B.seg_path(s); assert os.path.exists(p), ('falta', s['t0'], s['kind'])
+            f.write(f"file '{p}'\n")
+    base = os.path.join(WORK, 'base.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', base], check=True)
+    layers = json.load(open(os.path.join(WORK, 'layers.json')))
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', base]
+    fc = ["[0:v]setpts=PTS-STARTPTS,vignette=angle=0.32,noise=c0s=3:c0f=t+u,format=yuva420p[v0]"]
+    last = 'v0'; k = 1
+    for L in layers:
+        if L['track'] == 'V5':
+            cmd += ['-loop', '1', '-t', f"{L['dur']:.3f}", '-i', L['file']]
+            fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS[l{k}]")
+        else:
+            cmd += ['-i', L['file']]
+            fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{L['t0']:.4f}/TB[l{k}]")
+        fc.append(f"[{last}][l{k}]overlay=eof_action=pass:format=auto[o{k}]")
+        last = f'o{k}'; k += 1
+    fc.append(f"[{last}]format=yuv420p[vout]")
+    mix = os.path.join(OUT, '06_SOUND_DESIGN', 'MIX_FINAL_estereo.wav')
+    cmd += ['-i', mix, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-map', f'{k}:a',
+            '-c:v', 'libx264', '-profile:v', 'high', '-preset', 'slow', '-crf', '17', '-r', str(FPS), '-pix_fmt', 'yuv420p',
+            '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', '-t', f'{E.TOTAL:.3f}',
+            os.path.join(OUT, '02_PREVIEW_MP4', name)]
+    subprocess.run(cmd, check=True)
+    print('final ok')
+
+
+if __name__ == '__main__':
+    main()
