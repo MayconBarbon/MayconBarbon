@@ -8,7 +8,7 @@ $dst  = Join-Path $root '01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_CAMINHO_LO
 # C:\Users\Nome\claude\PIRABEER_2026_FINAL  ->  C%3a/Users/Nome/claude/PIRABEER_2026_FINAL
 $parts = ($root -replace '\\', '/').TrimEnd('/').Split('/')
 $enc = ($parts | ForEach-Object { [uri]::EscapeDataString($_) }) -join '/'
-$enc = $enc -replace '%3A', '%3a'
+$enc = ($enc -replace '%3A', '%3a') -replace '%23', '#'
 
 $x = [IO.File]::ReadAllText($src, [Text.Encoding]::UTF8)
 $x = $x.Replace('file://localhost/PIRABEER_2026_FINAL/', "file://localhost/$enc/")
