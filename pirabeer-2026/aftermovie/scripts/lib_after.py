@@ -20,9 +20,12 @@ SRC = {  # chave -> (arquivo, fps nativo, nota)
     'P':   (os.path.join(BRUTOS, 'IMG_6096.MOV'), 60, 'depoimento Paulo'),
     'A':   (os.path.join(BRUTOS, 'IMG_6097.MOV'), 60, 'depoimento Ana'),
     'K':   (os.path.join(BRUTOS, 'IMG_6098.MOV'), 60, 'depoimento Kaique'),
+    'HF':  (os.path.join(ROOT, 'PIRABEER_2026_FINAL', '04_VFX', 'hopflyers', 'IMG_9971_HopFlyers_SDR.mp4'), 60,
+            'IMG_9971_HopFlyers.mp4 do cliente (troca de logo no copo), convertido HLG->SDR'),
 }
 ORIG = {'D26': '26.11 - Chamada.MOV', 'D27': '27.11 - Dia 1.MOV', 'D28': '28.11 - Dia 2.MOV',
-        'D29': '29.11 - Dia 3.MOV', 'P': 'IMG_6096.MOV', 'A': 'IMG_6097.MOV', 'K': 'IMG_6098.MOV'}
+        'D29': '29.11 - Dia 3.MOV', 'P': 'IMG_6096.MOV', 'A': 'IMG_6097.MOV', 'K': 'IMG_6098.MOV',
+        'HF': 'IMG_9971_HopFlyers.mp4'}
 
 AMBER = (246, 168, 28)
 GOLD = (255, 196, 64)

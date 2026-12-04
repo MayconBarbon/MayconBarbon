@@ -75,7 +75,7 @@ O dia 29 pesa mais por ser o vídeo mais longo e com mais variedade.
    | 09 | HZB | 29/11, plano 53 | copo |
    | 10 | A Tutta Birra | 29/11, plano 54 | plaquinha da torneira |
    | 11 | Seven Hands | 29/11, plano 32 | copo |
-   | 12 | Hop Flyers | 28/11, plano 23 (provisório) | fachada do estande — **será trocado por `IMG_9971_HopFlyers.mp4`** assim que o arquivo for enviado |
+   | 12 | Hop Flyers | `IMG_9971_HopFlyers.mp4` (enviado pelo cliente, 7,75–8,25 s) | copo com logo Hop Flyers em primeiro plano — arquivo HDR (HLG) convertido para SDR em `04_VFX/hopflyers/IMG_9971_HopFlyers_SDR.mp4` |
    | 13 | Panela Cervejeira | 28/11, plano 18 | copo |
    | 14 | Peixe Para | 29/11, plano 38 (recorte no fundo) | banner da Peixe Para no estande (a cena da menina com o copo foi retirada) |
    | 15 | Ampere | 27/11, plano 10 | chopeira |

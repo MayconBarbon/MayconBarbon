@@ -51,7 +51,7 @@ brands = [('D29', 56.00, 'D29#30', 'Dama Bier'), ('D29', 69.35, 'D29#39', 'Komta
           ('D29', 77.65, 'D29#45', 'Vitruviana'), ('D29', 78.40, 'D29#46', 'Casa da Mina'),
           ('D29', 81.20, 'D29#48', 'Cachorro Magro'), ('D29', 84.60, 'D29#50', 'Vibeer'),
           ('D29', 89.90, 'D29#53', 'HZB'), ('D29', 92.00, 'D29#54', 'A Tutta Birra'),
-          ('D29', 57.70, 'D29#32', 'Seven Hands'), ('D28', 39.05, 'D28#23', 'Hop Flyers')]
+          ('D29', 57.70, 'D29#32', 'Seven Hands'), ('HF', 7.75, 'HF#1', 'Hop Flyers')]
 BRAND_TAGS = []
 for i, (s, tin, sh, nm) in enumerate(brands):
     t = 32.55 + 0.5 * (i + 1)

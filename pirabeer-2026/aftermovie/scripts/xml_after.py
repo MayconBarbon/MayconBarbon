@@ -108,6 +108,9 @@ def src_media(key):
         if not os.path.exists(loc):
             shutil.copy(os.path.join(WORK, 'clean', f'{key}_clean.mp4'), loc)
         return media(rel, loc)
+    if key == 'HF':
+        rel = '04_VFX/hopflyers/IMG_9971_HopFlyers_SDR.mp4'
+        return media(rel, os.path.join(OUT, rel))
     rel = f'00_MIDIA_ORIGINAL/{ORIG[key]}'
     return media(rel, os.path.join(ROOT, 'brutos', ORIG[key]), rot=key in ('P', 'A', 'K'))
 
