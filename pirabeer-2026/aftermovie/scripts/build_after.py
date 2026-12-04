@@ -100,7 +100,7 @@ def comp_collage(s):
     for i, tile in enumerate(tiles):
         src, tin, shot, sp = tile[:4]
         crop = tuple(tile[4]) if len(tile) > 4 else (0, (1 - ch) / 2, 1, ch)
-        ts = 0.10 + 0.22 * i
+        ts = 0.22 * i - (0.12 if i == 0 else 0.0)   # V03: 1º quadro já visível no 1º frame (sem quadros escuros)
         nn = n - int(ts * FPS)
         seg = dict(src=src, **{'in': tin}, speed=sp, n=nn, size=(tw, th), crop=crop,
                    umax=umax_for(shot, tin))
