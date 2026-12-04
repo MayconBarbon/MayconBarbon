@@ -218,3 +218,42 @@ Há duas versões do XML:
    - Os whips, flashes e punch-ins estão na prévia MP4.
    - No XML, os cortes são secos com o efeito anotado em cada clipe.
 6. **Ritmo da Aninha.** O trecho único dela usa o som original do palco. A música do clímax entra no corte seguinte.
+
+## 10. Checklist / QC executado antes da exportação
+
+| Verificação | Resultado |
+|---|---|
+| Repetição de imagem (mesmo plano ou trecho sobreposto da mesma fonte, inclusive dentro das composições) | 0 — trava automática na EDL |
+| Duplicata visual por hash perceptual entre todos os planos | nenhum par suspeito (menor distância 85/256; limite de alerta 40) |
+| Planos retirados pelo cliente reaproveitados | 0 |
+| Cervejarias | 18/18, uma vez cada |
+| Atrações de palco visíveis no material | 10/10 incluídas |
+| Quadros pretos involuntários | 0 (só o fade-in inicial de 4 quadros e o fade-out final) |
+| Quadros estourados/brancos | 0 |
+| Arquivos offline | 0 — todos os 34 arquivos citados no XML existem na pasta (ver `RELACAO_DE_ARQUIVOS_RECONEXAO.csv`) |
+| Clipes do Dia 2 ligados ao Dia 3 | 0 — conferido no XML gerado |
+| Loudness | −14 LUFS integrado, TP −1,5 dBTP |
+| Textos do roteiro | 7/7, literais |
+| Marca-d'água da Secretaria | presente do início até a assinatura (ajuste do cliente: 107 %, opacidade 40 %) |
+| Folha de contato do vídeo inteiro | revisada quadro a quadro (0,5 s) |
+
+Correções feitas na revisão final, depois da folha de contato:
+- **01:59:** um copo com a marca **Komtainer**, que já aparecia na montagem, foi trocado pela continuação em câmera lenta do plano anterior.
+- **Entrada da assinatura:** foi retirado um mergulho de 4 quadros em preto.
+
+## Entregáveis
+
+| # | Arquivo |
+|---|---|
+| 1 | `02_PREVIEW_MP4/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V02_REFERENCIA.mp4` (1080×1920) e a versão leve 720p |
+| 2 | `01_XML/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V02.xml`, a versão `_F_PIRABEER.xml` e a relação de arquivos |
+| 3 | Motion e VFX: `03_MOTION_GRAPHICS` (ProRes 4444 com alfa), `04_VFX`, `05_COMPOSICOES`, `06_SOUND_DESIGN` (stems e faixas), `07_PROJETOS_EDITAVEIS` e `08_IDENTIDADE_VISUAL` |
+| 4 | `LISTA_ATRACOES_POR_DIA_V02.md` |
+| 5 | Este relatório |
+
+O XML `_F_PIRABEER` espera os arquivos assim:
+- **Dia 3:** `F:\#2026\#Pirabeer 2026\Vídeos -20261203T171315Z-1-001\Vídeos_\29.11 - Dia 3.MOV`.
+- **Dia 1 e depoimentos:** em `F:\#2026\#Pirabeer 2026\claude\PIRABEER_2026_FINAL\00_MIDIA_ORIGINAL\`, a mesma pasta da V01.
+- **Demais arquivos:** em `F:\#2026\#Pirabeer 2026\claude\PIRABEER_2026_FINAL_V02\`.
+
+Se você extrair a pasta em outro lugar, rode `AJUSTAR_CAMINHOS_XML.bat`.

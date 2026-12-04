@@ -330,7 +330,8 @@ def comp_endcard(s, prev_path):
         t = j / FPS
         a_in = ease_io(t / 0.5)
         fr = ((bgf(j) if bgf else bgb) + glow) / 255
-        fr = fr * a_in + (np.zeros_like(fr) if True else 0) * (1 - a_in)
+        if not bgf:
+            fr = fr * a_in
         b = bub(t, 0.55 * a_in)
         fr = fr * (1 - b[..., 3:4]) + b[..., :3] * b[..., 3:4]
         lay = np.zeros((H, W, 4), np.float32)
