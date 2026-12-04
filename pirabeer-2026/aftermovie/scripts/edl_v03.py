@@ -67,9 +67,10 @@ S(46.55, 'D27', 9.70, 'D27#2', 1.5, blk='PASSACHOPP', fx=['whip_in'])
 C(48.05, 'freeze', src='D27', tin=43.40, shot='D27#18', speed=0.4, note='freeze frame com composição gráfica (cartela)')
 S(51.05, 'P', 37.40, 'P', 1.0, zoom=(1.12, 1.15), zc=(0.5, 0.33), blk='DEPOIMENTO PAULO')
 S(52.55, 'D27', 28.65, 'D27#12', 0.6, track='V2')
-S(54.90, 'D27', 86.70, 'D27#33', 1.0, note='brinde no estande (substitui 2º trecho do Paulo)')
+S(54.90, 'A', 26.95, 'A', 1.0, blk='DEPOIMENTO ANA', lt=('Ana', 'analista de produto', 'ana'), lt_dur=2.2,
+  note='troca Dia 1 -> Dia 2: a fala atravessa a passagem do drone e a troca de trilha')
 # --------------- TRANSIÇÃO 1 — aérea inédita 26/11 + virada musical
-S(56.55, 'D26', 26.05, 'D26#9e', 0.28, blk='TRANSIÇÃO', zoom=(1.0, 1.06), note='drone 26/11 — tenda e prédios (take inédito)')
+S(57.30, 'D26', 26.25, 'D26#9e', 0.28, blk='TRANSIÇÃO', zoom=(1.0, 1.06), note='drone 26/11 — tenda e prédios (take inédito)')
 
 # =============== BLOCO 03 — DIA 2 (28/11) — seis atrações no palco, Cólica Renal como ápice
 S(59.05, 'D28', 0.10, 'D28#0', 1.0, blk='DIA 2 — 28/11', fx=['flash_in'])
@@ -128,9 +129,9 @@ S(110.05, 'D29', 79.38, 'D29#47', 0.7, track='V2', note='cervejaria: Cachorro Ma
 S(111.55, 'K', 19.80, 'K', 1.0)
 S(112.55, 'D29', 89.90, 'D29#53', 0.93, track='V2', note='cervejaria: HZB')
 # gastronomia
-S(113.55, 'D29', 103.12, 'D29#62', 0.8, blk='GASTRONOMIA', fx=['whip_in'])
+S(113.55, 'D29', 98.40, 'D29#58', 1.0, blk='GASTRONOMIA', fx=['whip_in'], note='sorvete de casquinha — única comida no material bruto')
 S(114.55, 'D29', 103.95, 'D29#63', 0.72, zoom=(1.0, 1.08))
-S(116.05, 'D29', 98.40, 'D29#58', 1.0)
+S(116.05, 'D29', 103.12, 'D29#62', 0.8)
 S(117.05, 'D28', 49.40, 'D28#29', 1.0)
 S(118.55, 'D29', 99.85, 'D29#59', 1.0)
 S(119.05, 'D28', 48.80, 'D28#28', 0.9)
@@ -138,7 +139,7 @@ S(119.55, 'D29', 52.90, 'D29#27', 0.47, zoom=(1.0, 1.06))
 S(121.55, 'D29', 9.40, 'D29#8', 1.0)
 # euforia — amigos e família
 S(122.55, 'D29', 32.00, 'D29#18', 1.0, blk='EUFORIA', fx=['punch'])
-S(123.55, 'A', 8.55, 'A', 1.0, blk='DEPOIMENTO ANA', lt=('Ana', 'analista de produto', 'ana'), lt_dur=3.2)
+S(123.55, 'A', 8.55, 'A', 1.0, blk='DEPOIMENTO ANA')
 S(126.05, 'D29', 66.00, 'D29#36', 0.83, track='V2')
 S(127.55, 'A', 12.55, 'A', 1.0, zoom=(1.15, 1.18), zc=(0.5, 0.35))
 S(128.55, 'D29', 82.40, 'D29#49', 1.0)
@@ -176,6 +177,8 @@ TEXTS = [
 DIALOG = [
     (27.05, 'P', 17.55, 22.98),
     (51.05, 'P', 37.40, 41.25),
+    (54.95, 'A', 27.00, 31.70),      # V03: Ana na troca Dia 1 -> Dia 2
+    (83.40, 'P', 28.15, 29.62),      # V03: Paulo só voz ("As bandas tão incríveis") na troca Dia 2 -> Dia 3
     (106.55, 'K', 13.80, 14.62), (107.37, 'K', 15.62, 21.85),
     (123.55, 'A', 8.55, 13.45),
     (129.55, 'P', 46.50, 48.35),
@@ -199,7 +202,7 @@ SFX = [('riser4', 3.05, 0.55), ('bass', 7.05, 0.9), ('impact', 7.02, 0.55),
        ('impact', 33.03, 0.45), ('clink', 33.10, 0.35),
        ('shutter', 49.55, 0.7), ('bass', 49.55, 0.45),
        ('swoosh', 56.40, 0.5), ('riser2', 57.05, 0.6), ('bass', 59.05, 0.9), ('impact', 59.03, 0.55),
-       ('swoosh', 82.90, 0.5), ('riser4', 83.55, 0.35), ('bass', 87.55, 0.45),
+       ('swoosh', 82.90, 0.5), ('riser4', 83.55, 0.22), ('bass', 87.55, 0.45),
        ('riser2', 96.55, 0.35), ('bass', 98.55, 0.5),
        ('tick', 98.65, 0.22), ('tick', 98.87, 0.22), ('tick', 99.09, 0.22), ('tick', 99.31, 0.22), ('tick', 99.53, 0.22), ('tick', 99.75, 0.22),
        ('swoosh', 102.15, 0.6), ('riser2', 100.55, 0.4), ('bass', 102.55, 0.95), ('impact', 102.53, 0.5),
@@ -210,8 +213,8 @@ AMBIENT = [(3.05, 0.22), (59.2, 0.2), (87.6, 0.22), (102.6, 0.2), (128.6, 0.2), 
 
 MARKERS = [(0.0, '01 ABERTURA'), (7.05, 'TEXTO 1'), (15.05, 'CONTEXTO / TEXTO 2'), (27.05, 'DEPOIMENTO — Paulo'),
            (33.05, '02 DIA 1 — 27/11'), (46.55, 'PASSACHOPP / TEXTO 6'), (51.05, 'DEPOIMENTO — Paulo (PassaChopp)'),
-           (56.55, 'TRANSIÇÃO aérea 1'), (59.05, '03 DIA 2 — 28/11'), (67.3, 'TEXTO 5'), 
-           (83.05, 'TRANSIÇÃO aérea 2'), (85.55, '04 DIA 3 — 29/11'), (94.05, 'CERVEJARIAS'), (102.55, 'TEXTO 3 — 18'),
+           (54.90, 'DEPOIMENTO — Ana (troca Dia 1 → Dia 2)'), (57.30, 'TRANSIÇÃO aérea 1'), (59.05, '03 DIA 2 — 28/11'), (67.3, 'TEXTO 5'), 
+           (83.05, 'TRANSIÇÃO aérea 2 + voz do Paulo'), (85.55, '04 DIA 3 — 29/11'), (94.05, 'CERVEJARIAS'), (102.55, 'TEXTO 3 — 18'),
            (106.55, 'DEPOIMENTO — Kaique'), (113.55, 'GASTRONOMIA / TEXTO 4'), (122.55, 'EUFORIA'), (123.55, 'DEPOIMENTO — Ana'),
            (129.55, 'DEPOIMENTO — Paulo (encerramento)'), (131.55, '05 ENCERRAMENTO / TEXTO 7'), (143.55, 'ASSINATURA')]
 

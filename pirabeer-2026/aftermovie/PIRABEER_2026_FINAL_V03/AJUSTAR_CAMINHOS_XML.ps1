@@ -1,9 +1,9 @@
 # Gera uma copia do XML com os caminhos apontando para ESTA pasta (onde voce extraiu o PIRABEER_2026_FINAL).
-# Nao altera nenhum arquivo de midia. Saida: 01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V02_CAMINHO_LOCAL.xml
+# Nao altera nenhum arquivo de midia. Saida: 01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V03_CAMINHO_LOCAL.xml
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$src  = Join-Path $root '01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V02.xml'
-$dst  = Join-Path $root '01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V02_CAMINHO_LOCAL.xml'
+$src  = Join-Path $root '01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V03.xml'
+$dst  = Join-Path $root '01_XML\PIRABEER_2026_AFTER_MOVIE_OFICIAL_V03_CAMINHO_LOCAL.xml'
 
 # C:\Users\Nome\claude\PIRABEER_2026_FINAL  ->  C%3a/Users/Nome/claude/PIRABEER_2026_FINAL
 $parts = ($root -replace '\\', '/').TrimEnd('/').Split('/')
@@ -11,7 +11,7 @@ $enc = ($parts | ForEach-Object { [uri]::EscapeDataString($_) }) -join '/'
 $enc = ($enc -replace '%3A', '%3a') -replace '%23', '#'
 
 $x = [IO.File]::ReadAllText($src, [Text.Encoding]::UTF8)
-$x = $x.Replace('file://localhost/PIRABEER_2026_FINAL_V02/', "file://localhost/$enc/")
+$x = $x.Replace('file://localhost/PIRABEER_2026_FINAL_V03/', "file://localhost/$enc/")
 [IO.File]::WriteAllText($dst, $x, (New-Object Text.UTF8Encoding($false)))
 
 # Confere se cada arquivo citado no XML existe na pasta
