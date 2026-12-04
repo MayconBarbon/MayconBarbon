@@ -57,11 +57,10 @@ for i, (s, tin, sh, nm) in enumerate(brands):
     t = 32.55 + 0.5 * (i + 1)
     S(t, s, tin, sh, 1.0, blk='CERVEJARIAS' if i == 0 else '', fx=['punch'] if i % 2 == 0 else [], note=f'cervejaria {i + 1:02d}/18: {nm}')
     BRAND_TAGS.append((t, i + 1, nm))
-COLLAGE_TILES = [('D28', 24.10, 'D28#18', 0.8, 'Panela Cervejeira'), ('D29', 58.55, 'D29#33', 0.22, 'Peixe Para'),
+COLLAGE_TILES = [('D28', 24.10, 'D28#18', 0.8, 'Panela Cervejeira'), ('D29', 68.15, 'D29#38', 0.3, 'Peixe Para', (0.26, 0.349, 0.42, 0.2415)),
                  ('D27', 24.45, 'D27#10', 0.55, 'Ampere'), ('D27', 20.95, 'D27#8', 0.45, 'Green'),
                  ('D29', 93.75, 'D29#55', 0.33, 'Em Nome do Malte'), ('D29', 67.30, 'D29#37', 0.2, 'Sexto Sentido')]
-C(39.05, 'collage', tiles=[t[:4] for t in COLLAGE_TILES], names=[(13 + i, t[4]) for i, t in enumerate(COLLAGE_TILES)],
-  note='colagem animada 2x3 — cervejarias 13 a 18')
+C(39.05, 'collage', tiles=[t[:4] + t[5:] for t in COLLAGE_TILES], note='colagem animada 2x3 — cervejarias 13 a 18')
 BREWERIES = [b[3] for b in brands] + [t[4] for t in COLLAGE_TILES]
 assert len(set(BREWERIES)) == 18
 C(43.05, 'roto18', src='D29', tin=86.28, shot='D29#51', speed=0.275, note='"18" atrás da pessoa (rotoscopia)')
@@ -115,7 +114,7 @@ S(99.05, 'D29', 66.00, 'D29#36', 0.83, track='V2')
 S(100.55, 'A', 12.05, 'A', 1.0, zoom=(1.15, 1.18), zc=(0.5, 0.35))
 best = [(102.05, 'D29', 50.80, 'D29#26', 1.0), (103.05, 'D28', 28.60, 'D28#20', 1.0), (104.05, 'D27', 66.60, 'D27#28', 1.0),
         (105.05, 'D29', 82.40, 'D29#49', 1.0), (105.55, 'D28', 2.80, 'D28#3', 1.0), (106.05, 'D27', 18.90, 'D27#7', 1.0),
-        (107.05, 'D27', 55.20, 'D27#25', 1.0), (108.05, 'D29', 52.90, 'D29#27', 1.0), (108.55, 'D29', 68.20, 'D29#38', 1.0),
+        (107.05, 'D27', 55.20, 'D27#25', 1.0), (108.05, 'D29', 52.90, 'D29#27', 1.0), (108.55, 'D29', 96.80, 'D29#57', 1.0),
         (109.05, 'D27', 80.40, 'D27#30', 1.0), (110.05, 'D28', 40.05, 'D28#24', 1.0), (111.05, 'D29', 26.20, 'D29#15', 1.0),
         (112.05, 'D27', 63.80, 'D27#27', 1.0)]
 for i, (t, s, tin, sh, sp) in enumerate(best):

@@ -96,10 +96,12 @@ def comp_collage(s):
     tw = (W - 2 * m - gap) // 2; th = (H - 2 * top - 2 * gap) // 3
     ch = (W / (tw / th)) / H
     clips = []
-    for i, (src, tin, shot, sp) in enumerate(tiles):
+    for i, tile in enumerate(tiles):
+        src, tin, shot, sp = tile[:4]
+        crop = tuple(tile[4]) if len(tile) > 4 else (0, (1 - ch) / 2, 1, ch)
         ts = 0.10 + 0.22 * i
         nn = n - int(ts * FPS)
-        seg = dict(src=src, **{'in': tin}, speed=sp, n=nn, size=(tw, th), crop=(0, (1 - ch) / 2, 1, ch),
+        seg = dict(src=src, **{'in': tin}, speed=sp, n=nn, size=(tw, th), crop=crop,
                    umax=umax_for(shot, tin))
         clips.append((ts, render_shot_frames(seg)))
     # etiqueta com o número e o nome da cervejaria em cada quadro

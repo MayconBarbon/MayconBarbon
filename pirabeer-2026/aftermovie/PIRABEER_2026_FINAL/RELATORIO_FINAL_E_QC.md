@@ -32,7 +32,7 @@ Os textos dos letterings são **exatamente** os do roteiro aprovado, na ordem do
 | 0:00–0:15 | 1 — "Três dias, muitos brindes…" | Drone do dia 26 e cortes rápidos no beat. Tipografia cinética: uma frase por batida forte |
 | 0:15–0:27 | 2 — "De 27 a 29 de novembro…" | Drone com **marcador de localização rastreado** e pseudo-hyperlapse da estrutura |
 | 0:27–0:33 | Depoimento Paulo | Coberto por drone |
-| 0:33–0:47 | 3 — "18 cervejarias…" | **As 18 cervejarias oficiais, uma por take, cada uma com etiqueta de nome**: 01–12 em cortes rápidos no beat, 13–18 na **colagem animada**, fechando no **"18" atrás da pessoa** (rotoscopia) |
+| 0:33–0:47 | 3 — "18 cervejarias…" | **As 18 cervejarias oficiais, uma por take (sem GC de nome)**: 01–12 em cortes rápidos no beat, 13–18 na **colagem animada**, fechando no **"18" atrás da pessoa** (rotoscopia) |
 | 0:47–0:54 | Depoimento Kaique | Com inserts |
 | 0:54–1:05 | 4 — Gastronomia | — |
 | 1:05–1:21 | 5 — "Nove atrações musicais…" | **Split screen** animado e cortes de shows |
@@ -60,7 +60,7 @@ O dia 29 pesa mais por ser o vídeo mais longo e com mais variedade.
 ## 3. Pontos do roteiro sem material correspondente (não inventei)
 
 1. **Timelapse (bloco 2):** não há timelapse no material. Usei pseudo-hyperlapse (aceleração com motion blur) de planos reais da estrutura.
-2. **"18 marcas aparecendo" (bloco 3):** resolvido. As 18 cervejarias da lista oficial divulgada pela organização aparecem, cada uma num take diferente em que a marca está legível. Cada uma leva uma etiqueta com o nome:
+2. **"18 marcas aparecendo" (bloco 3):** resolvido. As 18 cervejarias da lista oficial divulgada pela organização aparecem, cada uma num take diferente em que a marca está legível. A pedido do cliente, **não há GC/etiqueta com o nome** — a marca aparece só na própria imagem:
 
    | # | Cervejaria | Take | O que identifica |
    |---|---|---|---|
@@ -75,15 +75,15 @@ O dia 29 pesa mais por ser o vídeo mais longo e com mais variedade.
    | 09 | HZB | 29/11, plano 53 | copo |
    | 10 | A Tutta Birra | 29/11, plano 54 | plaquinha da torneira |
    | 11 | Seven Hands | 29/11, plano 32 | copo |
-   | 12 | Hop Flyers | 28/11, plano 23 | fachada do estande |
+   | 12 | Hop Flyers | 28/11, plano 23 (provisório) | fachada do estande — **será trocado por `IMG_9971_HopFlyers.mp4`** assim que o arquivo for enviado |
    | 13 | Panela Cervejeira | 28/11, plano 18 | copo |
-   | 14 | Peixe Para | 29/11, plano 33 | copo |
+   | 14 | Peixe Para | 29/11, plano 38 (recorte no fundo) | banner da Peixe Para no estande (a cena da menina com o copo foi retirada) |
    | 15 | Ampere | 27/11, plano 10 | chopeira |
    | 16 | Green | 27/11, plano 8 | copo |
    | 17 | Em Nome do Malte | 29/11, plano 55 | copo |
    | 18 | Sexto Sentido | 29/11, plano 37 | copo |
 
-   Os nomes seguem a lista oficial publicada pela imprensa (JP1/Sampi). Confira a grafia exata de cada marca. As etiquetas ficam numa camada separada no V4, `LT_CERVEJARIAS_01-12`, e as de 13 a 18 estão gravadas dentro da colagem.
+   Os nomes seguem a lista oficial publicada pela imprensa (JP1/Sampi). A colagem 13–18 não tem mais nomes gravados. Nenhum take se repete no filme (verificação automática na montagem).
 3. **"Pratos mais bonitos" (bloco 4):** o material tem poucos pratos. Há mais bebidas, sucos e drinks. Usei o que existe.
 4. **"Nove atrações" (bloco 5):** o texto é do roteiro. Não consegui confirmar no material quantas atrações aparecem.
 5. **Depoimentos:** o roteiro não define onde entram. A posição e a seleção das falas são minhas.
@@ -93,7 +93,7 @@ O dia 29 pesa mais por ser o vídeo mais longo e com mais variedade.
 
 - **Nomes nos lower thirds:** "Paulo — dentista, Piracicaba", "Kaique — fornecedor automotivo" e "Ana — analista de produto". Saíram da transcrição automática da fala dos próprios entrevistados. **Confirme a grafia** ("Kaique" pode ser "Caique") e se querem sobrenome.
 - **Fontes:** as fontes oficiais da identidade não foram enviadas. Usei Anton e Barlow Condensed (Google Fonts, licença OFL, em `07_PROJETOS_EDITAVEIS/fontes_tipograficas_OFL`). Se houver fonte oficial, os letterings precisam ser re-renderizados.
-- **Trilha:** instrumental original gerada no ElevenLabs Music (120 BPM), com licença de uso conforme o plano ElevenLabs da conta. Foi estendida para 2:20 repetindo uma seção no grid de batidas. Se a Secretaria exigir trilha de biblioteca específica, troque a faixa A3: os cortes estão no grid de 120 BPM.
+- **Trilha:** instrumental original gerada no ElevenLabs Music (120 BPM), com licença de uso conforme o plano ElevenLabs da conta. São **3 faixas encadeadas no mesmo grid de 120 BPM**: *T1 Expectativa* (0:00–0:27, build-up indie-rock, banda entra no impacto de 0:07), *T2 Rock* (0:27–1:35, guitarras e bateria, agitação) e *T3 Euforia* (1:35–2:20, pop-rock de amigos e família, palmas e coro instrumental) — termina no auge com um golpe final em 2:16, sensação de "ah, já acabou". Arquivos das faixas em `06_SOUND_DESIGN/trilhas/`. Se a Secretaria exigir trilha de biblioteca específica, troque a faixa A3: os cortes estão no grid de 120 BPM.
 - **Efeitos sonoros:** sintetizados por código (risers, bass hits, whooshes, ticks) ou da biblioteca do projeto `pirabeer-2026/sfx`.
 
 ## 5. Compatibilidade com o Premiere — o que é editável e o que é renderizado

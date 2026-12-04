@@ -146,10 +146,6 @@ def main():
             name = f"LT_{s['lt'][0]}_{int(s['t0'] * 100):05d}"
             p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur), still_at=dur * 0.5)
             layers.append(dict(file=p, t0=s['t0'] + 0.25, dur=dur, track='V4', name=name, text=f"{s['lt'][0]} — {s['lt'][1]}"))
-    tg = E.BRAND_TAGS; t0 = tg[0][0]; dur = tg[-1][0] + 0.5 - t0; n = round(dur * FPS)
-    p = write_layer('LT_CERVEJARIAS_01-12', n, brand_tags(tg, t0, dur), still_at=dur * 0.45)
-    layers.append(dict(file=p, t0=t0, dur=dur, track='V4', name='LT_CERVEJARIAS_01-12',
-                       text=' | '.join(f'{a:02d} {b}' for _, a, b in tg)))
     wm, geo = watermark_png()
     layers.append(dict(file=wm, t0=0.0, dur=E.END_CONTENT, track='V5', name='MARCA_DAGUA', geo=geo))
     json.dump(layers, open(os.path.join(WORK, 'layers.json'), 'w'), indent=1, ensure_ascii=False)

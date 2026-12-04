@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Áudio do aftermovie: A1 depoimentos tratados, A2 ambiente, A3 trilha (estendida no compasso, com ducking),
+"""Áudio do aftermovie: A1 depoimentos tratados, A2 ambiente, A3 trilha (3 faixas: expectativa, rock, euforia; com ducking),
 A4 efeitos sonoros (sintetizados + biblioteca do projeto). Gera stems e a mixagem final."""
 import os, sys, json, subprocess
 import numpy as np, soundfile as sf
@@ -12,7 +12,9 @@ SR = 48000
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
 SD = os.path.join(OUT, '06_SOUND_DESIGN'); os.makedirs(os.path.join(SD, 'sfx'), exist_ok=True)
 os.makedirs(os.path.join(SD, 'depoimentos_tratados'), exist_ok=True)
-MUSIC = os.path.join(WORK, 'music', 'trilha_aftermovie.mp3')
+MUSIC_DIR = os.path.join(WORK, 'music3', 'dl')
+# (faixa, início no vídeo, fim no vídeo, início na fonte)
+MUSIC_PLAN = [('T1_expectativa', 0.0, 27.05, 1.48), ('T2_rock', 27.05, 95.05, 0.03), ('T3_euforia', 95.05, 140.0, 5.03)]
 SFXLIB = os.path.join(os.path.dirname(ROOT), 'sfx')
 N = int(E.TOTAL * SR)
 
@@ -110,16 +112,23 @@ def dialog_clip(key, a, b):
 
 
 def main():
-    # A3 — trilha estendida (repetição de 16 compassos alinhada à batida: 39,05–71,05 s)
-    m = load(MUSIC)
-    cut, back = int(71.0485 * SR), int(39.0485 * SR)
-    xf = int(0.012 * SR)
-    a = m[:cut]; b = m[back:]
-    ramp = np.linspace(0, 1, xf)[:, None]
-    mus = np.concatenate([a[:-xf], a[-xf:] * (1 - ramp) + b[:xf] * ramp, b[xf:]])
-    mus = mus[:N] if len(mus) >= N else np.pad(mus, ((0, N - len(mus)), (0, 0)))
+    # A3 — três trilhas encadeadas no grid de 120 BPM (batidas das fontes em 0,03 + 0,5n -> vídeo em 0,05 + 0,5n)
+    #   T1 expectativa 0–27,05 (entrada da banda no impacto de 7,05) | T2 rock 27,05–95,05 | T3 euforia 95,05–fim
+    #   (golpe final da T3 em 136,05 — termina "no auge")
+    mus = np.zeros((N, 2), np.float32)
+    for name, t0, t1, src0 in MUSIC_PLAN:
+        m = load(os.path.join(MUSIC_DIR, name + '.mp3'))
+        a = int(src0 * SR); n = int((t1 - t0) * SR) + int(0.03 * SR)
+        x = m[a:a + n].copy()
+        if t0 > 0:
+            x[:int(0.004 * SR)] *= np.linspace(0, 1, int(0.004 * SR))[:, None]
+        xf = int(0.03 * SR)
+        if t1 < E.TOTAL and len(x) > xf:
+            x[-xf:] *= np.linspace(1, 0, xf)[:, None]
+        i0 = int(t0 * SR); x = x[:N - i0]
+        mus[i0:i0 + len(x)] += x
     mus[-int(0.4 * SR):] *= np.linspace(1, 0, int(0.4 * SR))[:, None]
-    sf.write(os.path.join(SD, 'A3_TRILHA_estendida_sem_ducking.wav'), mus, SR)
+    sf.write(os.path.join(SD, 'A3_TRILHA_3_faixas_sem_ducking.wav'), mus, SR)
 
     # A1 — depoimentos tratados (corte por palavra; handles de 0,5 s nos arquivos individuais)
     dia = np.zeros((N, 2), np.float32)
@@ -187,6 +196,7 @@ def main():
         ev('swoosh', 69.05 + 0.45 * i, 0.5)
     ev('swoosh', 72.45, 0.5); ev('impact', 73.03, 0.35)
     ev('shutter', 88.05, 0.7); ev('bass', 88.05, 0.45)
+    ev('riser2', 93.05, 0.4); ev('bass', 95.05, 0.7); ev('impact', 95.03, 0.45)
     ev('clink', 103.1, 0.35); ev('riser2', 117.05, 0.35); ev('bass', 119.05, 0.6)
     ev('impact', 131.03, 0.5); ev('bass', 131.05, 0.6)
     for sp in E.TEXTS:
@@ -198,7 +208,7 @@ def main():
 
     # A2 — ambiente (reações de público da biblioteca do projeto; o áudio original das peças diárias contém música)
     amb = np.zeros((N, 2), np.float32)
-    for t, g in ((3.05, 0.22), (73.05, 0.25), (102.05, 0.25), (109.0, 0.18)):
+    for t, g in ((3.05, 0.22), (73.05, 0.25), (102.05, 0.25), (109.0, 0.18), (136.05, 0.22)):
         place(amb, fades(lib['cheer'], 0.3, 1.0), t, g); events.append((t, 'cheer(A2)', g))
     sf.write(os.path.join(SD, 'A2_AMBIENTE_stem.wav'), amb, SR)
 

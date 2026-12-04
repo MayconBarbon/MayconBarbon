@@ -29,7 +29,7 @@ Sequência: **PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01**. Formato 1080×1920 (9:16)
 | V5 | Marca-d'água da Secretaria de Turismo (PNG 1080×1920 com alfa, 80%) | Sim |
 | A1 | Depoimentos tratados, um clipe por fala, com 0,5 s de sobra em cada ponta | Sim |
 | A2 | Ambiente (stem) | Sim (volume) |
-| A3 | Trilha estendida com ducking (stem). A versão sem ducking também está em 06 | Sim (volume) |
+| A3 | Trilha (3 faixas: expectativa, rock, euforia) com ducking (stem). As faixas soltas ficam em 06_SOUND_DESIGN/trilhas. A versão sem ducking também está em 06 | Sim (volume) |
 | A4 | Efeitos sonoros (stem). Os arquivos individuais estão em `06_SOUND_DESIGN/sfx` | Sim (volume) |
 
 Os marcadores da sequência identificam os blocos do roteiro e as entradas de cada depoimento.
