@@ -2,10 +2,11 @@
 """Letterings (V4), lower thirds e marca-d'água (V5) — camadas com canal alfa (ProRes 4444)."""
 import os, sys, json
 import numpy as np, cv2
-from PIL import Image
+from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_after import *
-import edl_after as E
+import importlib
+E = importlib.import_module(os.environ.get('AFTER_EDL', 'edl_after'))
 
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
 MG = os.path.join(OUT, '03_MOTION_GRAPHICS')
@@ -65,24 +66,43 @@ def stack_text(spec):
     return fn
 
 
-def lower_third(name, role, dur):
-    f1 = font('BarlowCondensed-ExtraBold.ttf', 66); f2 = font('BarlowCondensed-Medium.ttf', 44)
-    s1 = sprite_text(name, f1, WHITE, shadow=0.6); s2 = sprite_text(role, f2, (255, 236, 200), shadow=0.6)
-    x, y = 110, 1470
+# posição do GC por depoimento (respeita os ajustes do cliente na Pira_final.xml: Paulo mais alto, Ana à direita e acima)
+LT_POS = {'paulo': ('left', 1080), 'kaique': ('left', 1330), 'ana': ('right', 1230)}
+LT_MARGIN = 64   # margem segura lateral (px)
+
+
+def lower_third(name, role, dur, pos='kaique'):
+    """GC de nome — V02: nome 104 px / função 58 px, painel escuro (80%) com barra âmbar, hierarquia clara.
+    Legível em tela de celular (ver simulação no relatório)."""
+    f1 = font('BarlowCondensed-ExtraBold.ttf', 104); f2 = font('BarlowCondensed-SemiBold.ttf', 58)
+    s1 = sprite_text(name.upper(), f1, WHITE, shadow=0.35, srad=6, soff=3)
+    s2 = sprite_text(role, f2, (255, 214, 150), shadow=0.35, srad=5, soff=2)
+    padx, pady, bar = 40, 22, 14
+    tw = max(s1[3], s2[3]); pw = int(tw + 2 * padx + bar); ph = int(104 * 1.0 + 58 * 1.05 + 2 * pady)
+    align, y = LT_POS.get(pos, LT_POS['kaique'])
+    x = LT_MARGIN if align == 'left' else W - LT_MARGIN - pw
+    panel = np.zeros((ph, pw, 4), np.float32)
+    pim = Image.new('L', (pw, ph), 0); ImageDraw.Draw(pim).rounded_rectangle([0, 0, pw - 1, ph - 1], 18, fill=255)
+    pm = np.asarray(pim).astype(np.float32) / 255
+    panel[..., :3] = np.array([14, 12, 10], np.float32) / 255; panel[..., 3] = pm * 0.80
+    bx0 = 0 if align == 'left' else pw - bar
+    panel[:, bx0:bx0 + bar, :3] = np.array(AMBER, np.float32) / 255; panel[:, bx0:bx0 + bar, 3] = pm[:, bx0:bx0 + bar]
+    tx = x + (bar if align == 'left' else 0) + padx
 
     def fn(t):
         out = np.zeros((H, W, 4), np.float32)
-        p = ease_out(t / 0.45); q = ease_in((t - (dur - 0.35)) / 0.35, 2) if t > dur - 0.35 else 0
-        bh = int(126 * p * (1 - q))
-        if bh > 0:
-            out[y + 4:y + 4 + bh, x - 30:x - 20, :3] = np.array(AMBER) / 255; out[y + 4:y + 4 + bh, x - 30:x - 20, 3] = 1
+        p = ease_out(t / 0.4, 3); q = ease_in((t - (dur - 0.35)) / 0.35, 2) if t > dur - 0.35 else 0
+        vis = p * (1 - q)
+        cw = int(pw * vis)
+        if cw > 1:
+            sub = panel[:, :cw] if align == 'left' else panel[:, pw - cw:]
+            over(out, sub, x if align == 'left' else x + pw - cw, y, alpha=1)
         for k, (spr, gl, pad, adv) in enumerate((s1, s2)):
-            pk = ease_out((t - 0.12 - 0.1 * k) / 0.4, 4)
+            pk = ease_out((t - 0.15 - 0.1 * k) / 0.35, 3) * (1 - q)
             if pk <= 0:
                 continue
-            yy = y + (0 if k == 0 else 74); lh = 76 if k == 0 else 54
-            dx = -(1 - pk) * (adv + 40) - q * (adv + 60)
-            over(out, spr, x - pad + dx, yy - pad, alpha=1, clip=(x - 8, yy - 6, W, yy + lh + 12))
+            yy = y + pady - 14 + (0 if k == 0 else 104)
+            over(out, spr, tx - pad, yy - pad + (1 - pk) * 26, alpha=pk, clip=(x, y, x + pw, y + ph))
         return out
     return fn
 
@@ -116,15 +136,19 @@ def brand_tags(tags, t0, dur):
 def watermark_png():
     """Marca-d'água oficial (arquivo original, sem alteração de cor/forma), dimensionada para a sequência."""
     lg = Image.open(os.path.join(LOGOS, 'secretaria-turismo_branco.png')).convert('RGBA')
-    w = 441; hgt = round(lg.height * w / lg.width)
+    wm = getattr(E, 'WATERMARK', None)
+    sc, cx, cy, op = wm or (1.0, 0.0, 0.0, 1.0)
+    w0, x0, y0 = 441, 587, 139
+    hgt0 = lg.height * w0 / lg.width
+    w = round(w0 * sc); hgt = round(lg.height * w / lg.width)
+    x = round(W / 2 + (x0 - W / 2) * sc + cx * W / 2); y = round(H / 2 + (y0 - H / 2) * sc + cy * H / 2)
     lg = lg.resize((w, hgt), Image.LANCZOS)
-    a = np.asarray(lg).astype(np.float32); a[..., 3] *= 0.8
+    a = np.asarray(lg).astype(np.float32); a[..., 3] *= 0.8 * op
     canvas = np.zeros((H, W, 4), np.uint8)
-    x, y = 587, 139
     canvas[y:y + hgt, x:x + w] = a.astype(np.uint8)
     p = os.path.join(ID, 'MARCA_DAGUA_secretaria_1080x1920.png')
     Image.fromarray(canvas).save(p)
-    return p, dict(x=x, y=y, w=w, h=hgt, opacity=0.8)
+    return p, dict(x=x, y=y, w=w, h=hgt, opacity=round(0.8 * op, 3))
 
 
 def main():
@@ -142,9 +166,10 @@ def main():
         layers.append(dict(file=p, t0=sp['t0'], dur=dur, track='V4', name=name, text=sp.get('text') or ' '.join(sp['phrases'])))
     for s in E.segments():
         if s.get('lt'):
-            dur = min(3.2, s['t1'] - s['t0'] - 0.1); n = round(dur * FPS)
+            dur = s.get('lt_dur') or min(3.2, s['t1'] - s['t0'] - 0.1); n = round(dur * FPS)
             name = f"LT_{s['lt'][0]}_{int(s['t0'] * 100):05d}"
-            p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur), still_at=dur * 0.5)
+            pos = s['lt'][2] if len(s['lt']) > 2 else 'kaique'
+            p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur, pos), still_at=dur * 0.5)
             layers.append(dict(file=p, t0=s['t0'] + 0.25, dur=dur, track='V4', name=name, text=f"{s['lt'][0]} — {s['lt'][1]}"))
     wm, geo = watermark_png()
     layers.append(dict(file=wm, t0=0.0, dur=E.END_CONTENT, track='V5', name='MARCA_DAGUA', geo=geo))

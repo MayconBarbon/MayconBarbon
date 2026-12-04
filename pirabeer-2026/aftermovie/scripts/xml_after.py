@@ -8,12 +8,13 @@ import os, sys, json, shutil, subprocess
 from xml.sax.saxutils import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_after import WORK, ROOT, FPS, W, H, ORIG
-import edl_after as E
+import importlib
+E = importlib.import_module(os.environ.get('AFTER_EDL', 'edl_after'))
 import build_after as B
 
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
-ROOT_URL = 'file://localhost/PIRABEER_2026_FINAL'
-SEQ = 'PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01'
+ROOT_URL = 'file://localhost/' + os.path.basename(OUT.rstrip('/'))
+SEQ = getattr(E, 'SEQ', 'PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01')
 
 # mídia: chave -> (caminho relativo à pasta PIRABEER_2026_FINAL, fps, w, h, duração s, tem áudio)
 def probe(path):
@@ -179,7 +180,7 @@ def main():
         if L['track'] == 'V5':
             rel = '08_IDENTIDADE_VISUAL/' + os.path.basename(L['file'])
             m = media(rel, L['file'], still=True)
-            tracks['V5'].append(clip(m, f0, f1, 0.0, 1.0, name="Marca-d'água Secretaria de Turismo (80%)"))
+            tracks['V5'].append(clip(m, f0, f1, 0.0, 1.0, name=f"Marca-d'água Secretaria de Turismo (opacidade efetiva {round(L.get('geo', {}).get('opacity', 0.8) * 100)}%)"))
         else:
             rel = '03_MOTION_GRAPHICS/' + os.path.basename(L['file'])
             m = media(rel, L['file'])

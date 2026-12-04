@@ -4,13 +4,15 @@ marca-d'água + acabamento leve (vinheta/grão) + mixagem final."""
 import os, sys, json, subprocess, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_after import WORK, ROOT, FPS, W, H
-import edl_after as E
+import importlib
+E = importlib.import_module(os.environ.get('AFTER_EDL', 'edl_after'))
 import build_after as B
 
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
 
 
-def main(name='PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01_REFERENCIA.mp4'):
+def main(name=None):
+    name = name or getattr(E, 'SEQ', 'PIRABEER_2026_AFTER_MOVIE_OFICIAL_V01') + '_REFERENCIA.mp4'
     segs = E.segments()
     lst = os.path.join(WORK, 'concat.txt')
     with open(lst, 'w') as f:

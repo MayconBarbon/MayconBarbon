@@ -8,7 +8,8 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_after import *
-import edl_after as E
+import importlib
+E = importlib.import_module(os.environ.get('AFTER_EDL', 'edl_after'))
 
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
 SEGD = os.path.join(WORK, 'segs')
@@ -24,7 +25,7 @@ for k, f in [('D26', '26_11'), ('D27', '27_11'), ('D28', '28_11'), ('D29', '29_1
 
 
 def umax_for(shot, tin):
-    base = shot.rstrip('abe') if shot[-1] in 'abe' else shot
+    base = shot.rstrip('abcdefghijklmnopqrstuvwxyz')
     if base not in SHOTS:
         return None
     return SHOTS[base][1] - tin - 0.04
@@ -302,6 +303,19 @@ def comp_endcard(s, prev_path):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-0.1', '-i', prev_path, '-frames:v', '1', tmp])
     last = cv2.cvtColor(cv2.imread(tmp), cv2.COLOR_BGR2RGB).astype(np.float32)
     bgb = cv2.GaussianBlur(last, (0, 0), 40) * 0.32
+    bgf = None
+    if s.get('bg'):   # fundo vivo: take aéreo em câmera lenta com interpolação por mistura de quadros + push-in
+        bsrc, btin, bshot, bsp = s['bg']
+        nsrc = int(math.ceil(n / FPS * bsp * FPS)) + 2
+        raw = render_shot_frames(dict(src=bsrc, **{'in': btin}, speed=1.0, n=nsrc, umax=umax_for(bshot, btin)))
+        raw = [f.astype(np.float32) for f in raw]
+
+        def bgf(j):
+            u = j * bsp; i0 = min(int(u), len(raw) - 1); i1 = min(i0 + 1, len(raw) - 1); w = u - int(u)
+            f = raw[i0] * (1 - w) + raw[i1] * w
+            z = 1.0 + 0.10 * (j / max(n - 1, 1))
+            f = affine(f, zoom=z)
+            return cv2.GaussianBlur(f, (0, 0), 2.2) * 0.42
     yy, xx = np.mgrid[0:H, 0:W]
     glow = np.exp(-(((xx - W / 2) / 620) ** 2 + ((yy - H * 0.46) / 760) ** 2))[..., None] * np.array(AMBER, np.float32) * 0.16
     pb = Image.open(os.path.join(LOGOS, 'pirabeer_4ed_branco_transparente.png')).convert('RGBA')
@@ -315,7 +329,7 @@ def comp_endcard(s, prev_path):
     for j in range(n):
         t = j / FPS
         a_in = ease_io(t / 0.5)
-        fr = (bgb + glow) / 255
+        fr = ((bgf(j) if bgf else bgb) + glow) / 255
         fr = fr * a_in + (np.zeros_like(fr) if True else 0) * (1 - a_in)
         b = bub(t, 0.55 * a_in)
         fr = fr * (1 - b[..., 3:4]) + b[..., :3] * b[..., 3:4]

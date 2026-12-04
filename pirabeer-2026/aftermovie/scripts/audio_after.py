@@ -6,7 +6,8 @@ import numpy as np, soundfile as sf
 from scipy import signal
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_after import WORK, ROOT, SRC, FPS
-import edl_after as E
+import importlib
+E = importlib.import_module(os.environ.get('AFTER_EDL', 'edl_after'))
 
 SR = 48000
 OUT = os.environ.get('AFTER_OUT', os.path.join(ROOT, 'PIRABEER_2026_FINAL'))
@@ -14,7 +15,8 @@ SD = os.path.join(OUT, '06_SOUND_DESIGN'); os.makedirs(os.path.join(SD, 'sfx'), 
 os.makedirs(os.path.join(SD, 'depoimentos_tratados'), exist_ok=True)
 MUSIC_DIR = os.path.join(WORK, 'music3', 'dl')
 # (faixa, início no vídeo, fim no vídeo, início na fonte)
-MUSIC_PLAN = [('T1_expectativa', 0.0, 27.05, 1.48), ('T2_rock', 27.05, 95.05, 0.03), ('T3_euforia', 95.05, 140.0, 5.03)]
+MUSIC_PLAN = getattr(E, 'MUSIC_PLAN', [('T1_expectativa', 0.0, 27.05, 1.48), ('T2_rock', 27.05, 95.05, 0.03), ('T3_euforia', 95.05, 140.0, 5.03)])
+MUSIC_FADES = getattr(E, 'MUSIC_FADES', {})
 SFXLIB = os.path.join(os.path.dirname(ROOT), 'sfx')
 N = int(E.TOTAL * SR)
 
@@ -122,7 +124,7 @@ def main():
         x = m[a:a + n].copy()
         if t0 > 0:
             x[:int(0.004 * SR)] *= np.linspace(0, 1, int(0.004 * SR))[:, None]
-        xf = int(0.03 * SR)
+        xf = int(MUSIC_FADES.get(name, 0.03) * SR)
         if t1 < E.TOTAL and len(x) > xf:
             x[-xf:] *= np.linspace(1, 0, xf)[:, None]
         i0 = int(t0 * SR); x = x[:N - i0]
@@ -179,26 +181,30 @@ def main():
         if clip is None:
             clip = lib[name]
         place(buf, clip, t, gain); events.append((round(t, 3), name, gain))
-    ev('riser4', 3.05, 0.55); ev('bass', 7.05, 0.9); ev('impact', 7.02, 0.55)
-    for t in (9.05, 11.05, 13.05):
-        ev('tick', t + 0.0, 0.35)
-    ev('riser2', 13.05, 0.4); ev('bass', 15.05, 0.55)
-    ev('tick2', 15.40, 0.35)   # pino caindo
-    ev('impact', 33.03, 0.45); ev('clink', 33.10, 0.35)
-    ev('riser2', 41.05, 0.45); ev('bass', 43.05, 0.95); ev('impact', 43.03, 0.5)
-    for i in range(6):
-        ev('tick', 39.15 + 0.22 * i, 0.22)
-    ev('swoosh', 42.65, 0.6)
-    ev('pour', 54.05, 0.32)
-    ev('riser2', 63.05, 0.35); ev('bass', 65.05, 0.5)
-    ev('bass', 69.05, 0.7)
-    for i in range(3):
-        ev('swoosh', 69.05 + 0.45 * i, 0.5)
-    ev('swoosh', 72.45, 0.5); ev('impact', 73.03, 0.35)
-    ev('shutter', 88.05, 0.7); ev('bass', 88.05, 0.45)
-    ev('riser2', 93.05, 0.4); ev('bass', 95.05, 0.7); ev('impact', 95.03, 0.45)
-    ev('clink', 103.1, 0.35); ev('riser2', 117.05, 0.35); ev('bass', 119.05, 0.6)
-    ev('impact', 131.03, 0.5); ev('bass', 131.05, 0.6)
+    if hasattr(E, 'SFX'):
+        for name, t, g in E.SFX:
+            ev(name, t, g)
+    else:
+        ev('riser4', 3.05, 0.55); ev('bass', 7.05, 0.9); ev('impact', 7.02, 0.55)
+        for t in (9.05, 11.05, 13.05):
+            ev('tick', t + 0.0, 0.35)
+        ev('riser2', 13.05, 0.4); ev('bass', 15.05, 0.55)
+        ev('tick2', 15.40, 0.35)   # pino caindo
+        ev('impact', 33.03, 0.45); ev('clink', 33.10, 0.35)
+        ev('riser2', 41.05, 0.45); ev('bass', 43.05, 0.95); ev('impact', 43.03, 0.5)
+        for i in range(6):
+            ev('tick', 39.15 + 0.22 * i, 0.22)
+        ev('swoosh', 42.65, 0.6)
+        ev('pour', 54.05, 0.32)
+        ev('riser2', 63.05, 0.35); ev('bass', 65.05, 0.5)
+        ev('bass', 69.05, 0.7)
+        for i in range(3):
+            ev('swoosh', 69.05 + 0.45 * i, 0.5)
+        ev('swoosh', 72.45, 0.5); ev('impact', 73.03, 0.35)
+        ev('shutter', 88.05, 0.7); ev('bass', 88.05, 0.45)
+        ev('riser2', 93.05, 0.4); ev('bass', 95.05, 0.7); ev('impact', 95.03, 0.45)
+        ev('clink', 103.1, 0.35); ev('riser2', 117.05, 0.35); ev('bass', 119.05, 0.6)
+        ev('impact', 131.03, 0.5); ev('bass', 131.05, 0.6)
     for sp in E.TEXTS:
         ev('tick2', sp['t0'] + 0.1, 0.18)
     for s in E.segments():
@@ -208,8 +214,15 @@ def main():
 
     # A2 — ambiente (reações de público da biblioteca do projeto; o áudio original das peças diárias contém música)
     amb = np.zeros((N, 2), np.float32)
-    for t, g in ((3.05, 0.22), (73.05, 0.25), (102.05, 0.25), (109.0, 0.18), (136.05, 0.22)):
+    for t, g in getattr(E, 'AMBIENT', ((3.05, 0.22), (73.05, 0.25), (102.05, 0.25), (109.0, 0.18), (136.05, 0.22))):
         place(amb, fades(lib['cheer'], 0.3, 1.0), t, g); events.append((t, 'cheer(A2)', g))
+    # som original do palco (trecho curto da apresentação, sem trilha por cima)
+    for t, key, a_, d_, g in getattr(E, 'STAGE_AUDIO', []):
+        p = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a_:.3f}', '-t', f'{d_:.3f}', '-i', SRC[key][0], '-vn',
+                            '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+        x = np.frombuffer(p, np.float32).reshape(-1, 2).copy()
+        x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.12
+        place(amb, fades(x, 0.02, 0.12), t, g); events.append((t, f'palco {key} {a_:.2f}(A2)', g))
     sf.write(os.path.join(SD, 'A2_AMBIENTE_stem.wav'), amb, SR)
 
     mix = dia + musd + fx * 0.9 + amb
