@@ -13,9 +13,9 @@ FONTS = os.environ.get('AFTER_FONTS', os.path.join(ROOT, 'fonts'))
 LOGOS = os.path.join(os.path.dirname(ROOT), 'logos')
 
 SRC = {  # chave -> (arquivo, fps nativo, nota)
-    'D26': (os.path.join(WORK, 'clean', 'D26_clean.mp4'), 30, '26.11 - Chamada.MOV (marca gravada removida)'),
+    'D26': (os.path.join(WORK, 'norm', 'D26_norm.mp4'), 30, '26.11 - Chamada.MOV (marca gravada mantida e levada a 70%)'),
     'D27': (os.path.join(BRUTOS, '27.11 - Dia 1.MOV'), 30, ''),
-    'D28': (os.path.join(WORK, 'clean', 'D28_clean.mp4'), 30, '28.11 - Dia 2.MOV (marca gravada removida)'),
+    'D28': (os.path.join(WORK, 'norm', 'D28_norm.mp4'), 30, '28.11 - Dia 2.MOV (enquadramento fixo 1,206x: marca gravada no padrão)'),
     'D29': (os.path.join(BRUTOS, '29.11 - Dia 3.MOV'), 30, '4K'),
     'P':   (os.path.join(BRUTOS, 'IMG_6096.MOV'), 60, 'depoimento Paulo'),
     'A':   (os.path.join(BRUTOS, 'IMG_6097.MOV'), 60, 'depoimento Ana'),

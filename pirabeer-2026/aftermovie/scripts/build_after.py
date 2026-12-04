@@ -313,8 +313,8 @@ def comp_endcard(s, prev_path):
         def bgf(j):
             u = j * bsp; i0 = min(int(u), len(raw) - 1); i1 = min(i0 + 1, len(raw) - 1); w = u - int(u)
             f = raw[i0] * (1 - w) + raw[i1] * w
-            z = 1.0 + 0.10 * (j / max(n - 1, 1))
-            f = affine(f, zoom=z)
+            z = 1.22 + 0.08 * (j / max(n - 1, 1))   # V03: centro baixo, a faixa da marca gravada fica fora do quadro
+            f = affine(f, zoom=z, cy=0.78)
             return cv2.GaussianBlur(f, (0, 0), 2.2) * 0.42
     yy, xx = np.mgrid[0:H, 0:W]
     glow = np.exp(-(((xx - W / 2) / 620) ** 2 + ((yy - H * 0.46) / 760) ** 2))[..., None] * np.array(AMBER, np.float32) * 0.16

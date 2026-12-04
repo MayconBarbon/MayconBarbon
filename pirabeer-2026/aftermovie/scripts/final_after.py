@@ -23,12 +23,21 @@ def main(name=None):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', base], check=True)
     layers = json.load(open(os.path.join(WORK, 'layers.json')))
     cmd = ['ffmpeg', '-v', 'error', '-y', '-i', base]
-    fc = ["[0:v]setpts=PTS-STARTPTS,vignette=angle=0.32,noise=c0s=3:c0f=t+u,format=yuva420p[v0]"]
-    last = 'v0'; k = 1
+    # V03: a marca-d'água (V5) entra ANTES da vinheta, igual à marca gravada nos brutos -> mesma aparência nos dois casos
+    wms = [L for L in layers if L['track'] == 'V5']
+    k = 1
+    if wms:
+        en = '+'.join(f"between(t,{L['t0']:.4f},{L['t0'] + L['dur'] - 0.0005:.4f})" for L in wms)
+        cmd += ['-loop', '1', '-t', f'{E.TOTAL:.3f}', '-i', wms[0]['file']]
+        fc = [f"[1:v]format=rgba[wm]", f"[0:v]setpts=PTS-STARTPTS[b0]",
+              f"[b0][wm]overlay=enable='{en}':format=auto,vignette=angle=0.32,noise=c0s=3:c0f=t+u,format=yuva420p[v0]"]
+        k = 2
+    else:
+        fc = ["[0:v]setpts=PTS-STARTPTS,vignette=angle=0.32,noise=c0s=3:c0f=t+u,format=yuva420p[v0]"]
+    last = 'v0'
     for L in layers:
         if L['track'] == 'V5':
-            cmd += ['-loop', '1', '-t', f"{L['dur']:.3f}", '-i', L['file']]
-            fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS[l{k}]")
+            continue
         else:
             cmd += ['-i', L['file']]
             fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{L['t0']:.4f}/TB[l{k}]")

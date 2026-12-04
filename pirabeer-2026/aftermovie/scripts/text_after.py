@@ -136,6 +136,17 @@ def brand_tags(tags, t0, dur):
 def watermark_png():
     """Marca-d'água oficial (arquivo original, sem alteração de cor/forma), dimensionada para a sequência."""
     lg = Image.open(os.path.join(LOGOS, 'secretaria-turismo_branco.png')).convert('RGBA')
+    if getattr(E, 'WATERMARK_GEO', None):   # V03: geometria/opacidade medidas na marca gravada (norm_marca.py)
+        gw, gx, gy, gop = E.WATERMARK_GEO
+        A = np.asarray(lg).astype(np.float32)
+        sc = gw / A.shape[1]
+        M = np.array([[sc, 0, gx], [0, sc, gy]], np.float32)
+        al = cv2.warpAffine(A[..., 3] / 255, M, (W, H), flags=cv2.INTER_AREA) * gop
+        canvas = np.zeros((H, W, 4), np.uint8); canvas[..., :3] = 255
+        canvas[..., 3] = np.clip(al * 255 + 0.5, 0, 255).astype(np.uint8)
+        p = os.path.join(ID, 'MARCA_DAGUA_secretaria_1080x1920.png')
+        Image.fromarray(canvas).save(p)
+        return p, dict(x=gx, y=gy, w=gw, h=round(A.shape[0] * sc, 1), opacity=gop)
     wm = getattr(E, 'WATERMARK', None)
     sc, cx, cy, op = wm or (1.0, 0.0, 0.0, 1.0)
     w0, x0, y0 = 441, 587, 139
@@ -172,7 +183,19 @@ def main():
             p = write_layer(name, n, lower_third(s['lt'][0], s['lt'][1], dur, pos), still_at=dur * 0.5)
             layers.append(dict(file=p, t0=s['t0'] + 0.25, dur=dur, track='V4', name=name, text=f"{s['lt'][0]} — {s['lt'][1]}"))
     wm, geo = watermark_png()
-    layers.append(dict(file=wm, t0=0.0, dur=E.END_CONTENT, track='V5', name='MARCA_DAGUA', geo=geo))
+    # V03: a marca-d'água não entra sobre os planos que já trazem a marca gravada (D26/D28 normalizados)
+    gaps = []
+    for s in E.segments():
+        if s['t0'] >= E.END_CONTENT:
+            break
+        marc = s.get('src') in getattr(E, 'MARCADOS', ())
+        if not marc:
+            if gaps and abs(gaps[-1][1] - s['t0']) < 1e-6:
+                gaps[-1][1] = s['t1']
+            else:
+                gaps.append([s['t0'], s['t1']])
+    for a_, b_ in gaps:
+        layers.append(dict(file=wm, t0=a_, dur=min(b_, E.END_CONTENT) - a_, track='V5', name='MARCA_DAGUA', geo=geo))
     json.dump(layers, open(os.path.join(WORK, 'layers.json'), 'w'), indent=1, ensure_ascii=False)
     print('layers ok', len(layers))
 

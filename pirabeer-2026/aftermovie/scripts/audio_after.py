@@ -123,7 +123,8 @@ def main():
         a = int(src0 * SR); n = int((t1 - t0) * SR) + int(0.03 * SR)
         x = m[a:a + n].copy()
         if t0 > 0:
-            x[:int(0.004 * SR)] *= np.linspace(0, 1, int(0.004 * SR))[:, None]
+            fi = int(getattr(E, 'MUSIC_FADE_IN', {}).get(name, 0.004) * SR)
+            x[:fi] *= np.linspace(0, 1, fi)[:, None]
         xf = int(MUSIC_FADES.get(name, 0.03) * SR)
         if t1 < E.TOTAL and len(x) > xf:
             x[-xf:] *= np.linspace(1, 0, xf)[:, None]
@@ -217,12 +218,13 @@ def main():
     for t, g in getattr(E, 'AMBIENT', ((3.05, 0.22), (73.05, 0.25), (102.05, 0.25), (109.0, 0.18), (136.05, 0.22))):
         place(amb, fades(lib['cheer'], 0.3, 1.0), t, g); events.append((t, 'cheer(A2)', g))
     # som original do palco (trecho curto da apresentação, sem trilha por cima)
-    for t, key, a_, d_, g in getattr(E, 'STAGE_AUDIO', []):
+    for st in getattr(E, 'STAGE_AUDIO', []):
+        t, key, a_, d_, g = st[:5]; fi_, fo_ = (st[5], st[6]) if len(st) > 5 else (0.02, 0.12)
         p = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a_:.3f}', '-t', f'{d_:.3f}', '-i', SRC[key][0], '-vn',
                             '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
         x = np.frombuffer(p, np.float32).reshape(-1, 2).copy()
         x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.12
-        place(amb, fades(x, 0.02, 0.12), t, g); events.append((t, f'palco {key} {a_:.2f}(A2)', g))
+        place(amb, fades(x, fi_, fo_), t, g); events.append((t, f'palco {key} {a_:.2f}(A2)', g))
     sf.write(os.path.join(SD, 'A2_AMBIENTE_stem.wav'), amb, SR)
 
     mix = dia + musd + fx * 0.9 + amb

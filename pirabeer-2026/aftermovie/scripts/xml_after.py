@@ -104,10 +104,11 @@ def clip(m, start, end, src_in_s, speed=1.0, name=None, scale=None, zoom=None, c
 
 def src_media(key):
     if key in ('D26', 'D28'):
-        rel = f'04_VFX/fontes_sem_marca_gravada/{ORIG[key].replace(".MOV", "")}_SEM-MARCA.mp4'
+        rel = f'04_VFX/fontes_marca_padronizada/{ORIG[key].replace(".MOV", "")}_MARCA-PADRAO.mp4'
         loc = os.path.join(OUT, rel)
         if not os.path.exists(loc):
-            shutil.copy(os.path.join(WORK, 'clean', f'{key}_clean.mp4'), loc)
+            os.makedirs(os.path.dirname(loc), exist_ok=True)
+            shutil.copy(os.path.join(WORK, 'norm', f'{key}_norm.mp4'), loc)
         return media(rel, loc)
     if key == 'HF':
         rel = '04_VFX/hopflyers/IMG_9971_HopFlyers_SDR.mp4'
