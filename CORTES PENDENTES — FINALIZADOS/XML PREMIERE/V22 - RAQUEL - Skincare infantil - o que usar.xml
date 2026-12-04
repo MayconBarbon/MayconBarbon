@@ -1,0 +1,2828 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE xmeml>
+<xmeml version="4">
+  <sequence id="sequence-1" TL.SQAudioVisibleBase="0" TL.SQVideoVisibleBase="0" TL.SQVisibleBaseTime="0" TL.SQAVDividerPosition="0.5" TL.SQHideShyTracks="0" TL.SQHeaderWidth="204" Monitor.ProgramZoomOut="1524959400384000" Monitor.ProgramZoomIn="1118533800384000" TL.SQTimePerPixel="9.7992353358364621" MZ.Sequence.PreviewFrameSizeHeight="1920" MZ.Sequence.PreviewFrameSizeWidth="1080" MZ.Sequence.AudioTimeDisplayFormat="200" MZ.Sequence.PreviewRenderingClassID="1061109567" MZ.Sequence.PreviewRenderingPresetCodec="1634755443" MZ.Sequence.PreviewRenderingPresetPath="EncoderPresets\SequencePreview\9678af98-a7b7-4bdb-b477-7ac9c8df4a4e\QuickTime.epr" MZ.Sequence.PreviewUseMaxRenderQuality="false" MZ.Sequence.PreviewUseMaxBitDepth="false" MZ.Sequence.EditingModeGUID="9678af98-a7b7-4bdb-b477-7ac9c8df4a4e" MZ.Sequence.VideoTimeDisplayFormat="102" explodedTracks="true">
+		<uuid>967d8a62-07d7-4ffd-93bf-cd49efcb9cc0</uuid>
+		<duration>2052</duration>
+		<rate>
+			<timebase>30</timebase>
+			<ntsc>TRUE</ntsc>
+		</rate>
+		<name>V22 - RAQUEL - Skincare infantil - o que usar</name>
+		<media>
+			<video>
+				<format>
+					<samplecharacteristics>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<codec>
+							<name>Apple ProRes 422</name>
+							<appspecificdata>
+								<appname>Final Cut Pro</appname>
+								<appmanufacturer>Apple Inc.</appmanufacturer>
+								<appversion>7.0</appversion>
+								<data>
+									<qtcodec>
+										<codecname>Apple ProRes 422</codecname>
+										<codectypename>Apple ProRes 422</codectypename>
+										<codectypecode>apcn</codectypecode>
+										<codecvendorcode>appl</codecvendorcode>
+										<spatialquality>1024</spatialquality>
+										<temporalquality>0</temporalquality>
+										<keyframerate>0</keyframerate>
+										<datarate>0</datarate>
+									</qtcodec>
+								</data>
+							</appspecificdata>
+						</codec>
+						<width>1080</width>
+						<height>1920</height>
+						<anamorphic>FALSE</anamorphic>
+						<pixelaspectratio>square</pixelaspectratio>
+						<fielddominance>none</fielddominance>
+						<colordepth>24</colordepth>
+					</samplecharacteristics>
+				</format>
+				<track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1">
+					<clipitem id="clipitem-1">
+						<masterclipid>masterclip-3</masterclipid>
+						<name>C0004.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39555</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>34208</in>
+						<out>35458</out>
+						<pproTicksIn>289935623577600</pproTicksIn>
+						<pproTicksOut>300530207577600</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-3"><name>C0004.MP4</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/#Outubro/Convidado/C0004.MP4</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<duration>39555</duration>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>04;52;07;01</string>
+								<frame>525285</frame>
+								<displayformat>DF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>3840</width>
+										<height>2160</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+								<audio>
+									<samplecharacteristics>
+										<depth>16</depth>
+										<samplerate>48000</samplerate>
+									</samplecharacteristics>
+									<channelcount>2</channelcount>
+								</audio>
+							</media>
+						</file>
+						<filter>
+							<effect>
+								<name>Basic Motion</name>
+								<effectid>basic</effectid>
+								<effectcategory>motion</effectcategory>
+								<effecttype>motion</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>scale</parameterid>
+									<name>Scale</name>
+									<valuemin>0</valuemin>
+									<valuemax>1000</valuemax>
+									<value>74</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rotation</parameterid>
+									<name>Rotation</name>
+									<valuemin>-8640</valuemin>
+									<valuemax>8640</valuemax>
+									<value>3</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>center</parameterid>
+									<name>Center</name>
+									<value>
+										<horiz>-0.00272397</horiz>
+										<vert>-0.165541</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>centerOffset</parameterid>
+									<name>Anchor Point</name>
+									<value>
+										<horiz>0</horiz>
+										<vert>0</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>antiflicker</parameterid>
+									<name>Anti-flicker Filter</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>1.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>leftcrop</parameterid>
+									<name>Left</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>topcrop</parameterid>
+									<name>Top</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rightcrop</parameterid>
+									<name>Right</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>bottomcrop</parameterid>
+									<name>Bottom</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<filter>
+							<effect>
+								<name/>
+								<effectid>Lumetri</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>1</parameterid>
+									<name>Blob</name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>3</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>4</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>5</parameterid>
+									<name>Entrada LUT</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>11</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>7</parameterid>
+									<name>Temperatura</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,7.3298492431640625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>8</parameterid>
+									<name>Tonalidade</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-5.23560333251953125,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>20</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,117.27748870849609375,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>11</parameterid>
+									<name>Exposição</name>
+									<LowerBound>-7</LowerBound>
+									<UpperBound>7</UpperBound>
+									<LowerUIBound>-5</LowerUIBound>
+									<UpperUIBound>5</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>12</parameterid>
+									<name>Contraste</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,28.795806884765625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>13</parameterid>
+									<name>Realces</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-12.0418853759765625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>14</parameterid>
+									<name>Sombras</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-14.1361236572265625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>15</parameterid>
+									<name>Brancos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>16</parameterid>
+									<name>Pretos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-7.85340118408203125,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>23</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>24</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>25</parameterid>
+									<name>Aparência</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>68</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>26</parameterid>
+									<name>Intensidade</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>200</UpperBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>28</parameterid>
+									<name>Filme desb.</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>150</UpperBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>29</parameterid>
+									<name>Nitidez</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>30</parameterid>
+									<name>Vibração</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>31</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>32</parameterid>
+									<name/>
+									<hash>49d2fca5-ddd1-a393-0544-f6d80000002c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>33</parameterid>
+									<name>Eq. tom</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>37</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>39</parameterid>
+									<name> </name>
+									<hash>261f3840-e8cf-a8cd-fa5e-bac10000082c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>42</parameterid>
+									<name>Matiz vs. saturação</name>
+									<hash>f146cafe-eab3-19ed-0ee8-de0e00000214</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>46</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>47</parameterid>
+									<name> </name>
+									<hash>0b5436c4-bae0-bb64-a2f6-c8c40000006c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>50</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>51</parameterid>
+									<name>Valor</name>
+									<LowerBound>-5</LowerBound>
+									<UpperBound>5</UpperBound>
+									<LowerUIBound>-3</LowerUIBound>
+									<UpperUIBound>3</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>52</parameterid>
+									<name>Ponto médio</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>53</parameterid>
+									<name>Arredond.</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>54</parameterid>
+									<name>Difusão</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-7">
+						<masterclipid>masterclip-3</masterclipid>
+						<name>C0004.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39555</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36287</in>
+						<out>36919</out>
+						<pproTicksIn>307556535686400</pproTicksIn>
+						<pproTicksOut>312913157356800</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-3"/>
+						<filter>
+							<effect>
+								<name>Basic Motion</name>
+								<effectid>basic</effectid>
+								<effectcategory>motion</effectcategory>
+								<effecttype>motion</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>scale</parameterid>
+									<name>Scale</name>
+									<valuemin>0</valuemin>
+									<valuemax>1000</valuemax>
+									<value>74</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rotation</parameterid>
+									<name>Rotation</name>
+									<valuemin>-8640</valuemin>
+									<valuemax>8640</valuemax>
+									<value>3</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>center</parameterid>
+									<name>Center</name>
+									<value>
+										<horiz>-0.00272397</horiz>
+										<vert>-0.165541</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>centerOffset</parameterid>
+									<name>Anchor Point</name>
+									<value>
+										<horiz>0</horiz>
+										<vert>0</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>antiflicker</parameterid>
+									<name>Anti-flicker Filter</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>1.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>leftcrop</parameterid>
+									<name>Left</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>topcrop</parameterid>
+									<name>Top</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rightcrop</parameterid>
+									<name>Right</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>bottomcrop</parameterid>
+									<name>Bottom</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<filter>
+							<effect>
+								<name/>
+								<effectid>Lumetri</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>1</parameterid>
+									<name>Blob</name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>3</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>4</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>5</parameterid>
+									<name>Entrada LUT</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>11</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>7</parameterid>
+									<name>Temperatura</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,7.3298492431640625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>8</parameterid>
+									<name>Tonalidade</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-5.23560333251953125,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>20</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,117.27748870849609375,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>11</parameterid>
+									<name>Exposição</name>
+									<LowerBound>-7</LowerBound>
+									<UpperBound>7</UpperBound>
+									<LowerUIBound>-5</LowerUIBound>
+									<UpperUIBound>5</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>12</parameterid>
+									<name>Contraste</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,28.795806884765625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>13</parameterid>
+									<name>Realces</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-12.0418853759765625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>14</parameterid>
+									<name>Sombras</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-14.1361236572265625,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>15</parameterid>
+									<name>Brancos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>16</parameterid>
+									<name>Pretos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,-7.85340118408203125,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>23</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>24</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>25</parameterid>
+									<name>Aparência</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>68</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>26</parameterid>
+									<name>Intensidade</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>200</UpperBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>28</parameterid>
+									<name>Filme desb.</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>150</UpperBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>29</parameterid>
+									<name>Nitidez</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>30</parameterid>
+									<name>Vibração</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>31</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>32</parameterid>
+									<name/>
+									<hash>49d2fca5-ddd1-a393-0544-f6d80000002c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>33</parameterid>
+									<name>Eq. tom</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>37</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>39</parameterid>
+									<name> </name>
+									<hash>261f3840-e8cf-a8cd-fa5e-bac10000082c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>42</parameterid>
+									<name>Matiz vs. saturação</name>
+									<hash>f146cafe-eab3-19ed-0ee8-de0e00000214</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>46</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>47</parameterid>
+									<name> </name>
+									<hash>0b5436c4-bae0-bb64-a2f6-c8c40000006c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>50</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>51</parameterid>
+									<name>Valor</name>
+									<LowerBound>-5</LowerBound>
+									<UpperBound>5</UpperBound>
+									<LowerUIBound>-3</LowerUIBound>
+									<UpperUIBound>3</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>52</parameterid>
+									<name>Ponto médio</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>53</parameterid>
+									<name>Arredond.</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>54</parameterid>
+									<name>Difusão</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+				</track>
+				<track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+					<clipitem id="clipitem-2">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>33926</in>
+						<out>35176</out>
+						<pproTicksIn>287545485427200</pproTicksIn>
+						<pproTicksOut>298140069427200</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-6"><name>MVI_6204.MP4</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/#Outubro/Geral/MVI_6204.MP4</pathurl>
+							<rate>
+								<timebase>24</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<duration>31558</duration>
+							<timecode>
+								<rate>
+									<timebase>24</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>24</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>3840</width>
+										<height>2160</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+								<audio>
+									<samplecharacteristics>
+										<depth>16</depth>
+										<samplerate>48000</samplerate>
+									</samplecharacteristics>
+									<channelcount>2</channelcount>
+								</audio>
+							</media>
+						</file>
+						<filter>
+							<effect>
+								<name>Basic Motion</name>
+								<effectid>basic</effectid>
+								<effectcategory>motion</effectcategory>
+								<effecttype>motion</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>scale</parameterid>
+									<name>Scale</name>
+									<valuemin>0</valuemin>
+									<valuemax>1000</valuemax>
+									<value>29</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rotation</parameterid>
+									<name>Rotation</name>
+									<valuemin>-8640</valuemin>
+									<valuemax>8640</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>center</parameterid>
+									<name>Center</name>
+									<value>
+										<horiz>-0.00338542</horiz>
+										<vert>0.309259</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>centerOffset</parameterid>
+									<name>Anchor Point</name>
+									<value>
+										<horiz>0</horiz>
+										<vert>0</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>antiflicker</parameterid>
+									<name>Anti-flicker Filter</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>1.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>leftcrop</parameterid>
+									<name>Left</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>topcrop</parameterid>
+									<name>Top</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rightcrop</parameterid>
+									<name>Right</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>bottomcrop</parameterid>
+									<name>Bottom</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-8">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36005</in>
+						<out>36637</out>
+						<pproTicksIn>305166397536000</pproTicksIn>
+						<pproTicksOut>310523019206400</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-6"/>
+						<filter>
+							<effect>
+								<name>Basic Motion</name>
+								<effectid>basic</effectid>
+								<effectcategory>motion</effectcategory>
+								<effecttype>motion</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>scale</parameterid>
+									<name>Scale</name>
+									<valuemin>0</valuemin>
+									<valuemax>1000</valuemax>
+									<value>29</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rotation</parameterid>
+									<name>Rotation</name>
+									<valuemin>-8640</valuemin>
+									<valuemax>8640</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>center</parameterid>
+									<name>Center</name>
+									<value>
+										<horiz>-0.00338542</horiz>
+										<vert>0.309259</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>centerOffset</parameterid>
+									<name>Anchor Point</name>
+									<value>
+										<horiz>0</horiz>
+										<vert>0</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>antiflicker</parameterid>
+									<name>Anti-flicker Filter</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>1.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>leftcrop</parameterid>
+									<name>Left</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>topcrop</parameterid>
+									<name>Top</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rightcrop</parameterid>
+									<name>Right</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>bottomcrop</parameterid>
+									<name>Bottom</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+				</track>
+				<track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+					<clipitem id="clipitem-13">
+						<masterclipid>masterclip-7</masterclipid>
+						<name>Creative Lower Third 12</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>26</start>
+						<end>293</end>
+						<in>107892</in>
+						<out>108159</out>
+						<pproTicksIn>914456685542400</pproTicksIn>
+						<pproTicksOut>916719688684800</pproTicksOut>
+						<alphatype>straight</alphatype>
+						<file id="file-7"><name>Creative Lower Third 12/Creative Lower Third 12.aegraphic</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/Projeto/Motion%20Graphics%20Template%20Media/41e0fe26-c0de-4f7e-81ad-318997721466/Creative%20Lower%20Third%2012.aegraphic</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>FALSE</ntsc>
+							</rate>
+							<duration>180</duration>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>FALSE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>FALSE</ntsc>
+										</rate>
+										<width>3840</width>
+										<height>2160</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>lower</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<filter>
+							<effect>
+								<name>Basic Motion</name>
+								<effectid>basic</effectid>
+								<effectcategory>motion</effectcategory>
+								<effecttype>motion</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>scale</parameterid>
+									<name>Scale</name>
+									<valuemin>0</valuemin>
+									<valuemax>1000</valuemax>
+									<value>25</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rotation</parameterid>
+									<name>Rotation</name>
+									<valuemin>-8640</valuemin>
+									<valuemax>8640</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>center</parameterid>
+									<name>Center</name>
+									<value>
+										<horiz>-0.0167402</horiz>
+										<vert>0.0352994</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>centerOffset</parameterid>
+									<name>Anchor Point</name>
+									<value>
+										<horiz>0</horiz>
+										<vert>0</vert>
+									</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>antiflicker</parameterid>
+									<name>Anti-flicker Filter</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>1.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>leftcrop</parameterid>
+									<name>Left</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>topcrop</parameterid>
+									<name>Top</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>rightcrop</parameterid>
+									<name>Right</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>bottomcrop</parameterid>
+									<name>Bottom</name>
+									<valuemin>0.0</valuemin>
+									<valuemax>100.0</valuemax>
+									<value>0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Rose</label2>
+						</labels>
+					</clipitem>
+					<transitionitem>
+						<start>1874</start>
+						<end>1882</end>
+						<alignment>start-black</alignment>
+						<cutPointTicks>0</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Dissolve</name>
+							<effectid>Cross Dissolve</effectid>
+							<effectcategory>Dissolve</effectcategory>
+							<effecttype>transition</effecttype>
+							<mediatype>video</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-14">
+						<masterclipid>masterclip-8</masterclipid>
+						<name>2.jpg</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>1920</end>
+						<in>107892</in>
+						<out>107938</out>
+						<pproTicksIn>914456685542400</pproTicksIn>
+						<pproTicksOut>914846566233600</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-8"><name>2.jpg</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/PRODU%c3%87%c3%83O/2.jpg</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>1080</width>
+										<height>1920</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-15">
+						<masterclipid>masterclip-9</masterclipid>
+						<name>3.jpg</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1920</start>
+						<end>1945</end>
+						<in>107892</in>
+						<out>107917</out>
+						<pproTicksIn>914456685542400</pproTicksIn>
+						<pproTicksOut>914668577222400</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-9"><name>3.jpg</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/PRODU%c3%87%c3%83O/3.jpg</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>1080</width>
+										<height>1920</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-16">
+						<masterclipid>masterclip-10</masterclipid>
+						<name>4.jpg</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1945</start>
+						<end>-1</end>
+						<in>107892</in>
+						<out>107928</out>
+						<pproTicksIn>914456685542400</pproTicksIn>
+						<pproTicksOut>914761809561600</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-10"><name>4.jpg</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/PRODU%c3%87%c3%83O/4.jpg</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>1080</width>
+										<height>1920</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+						</labels>
+					</clipitem>
+					<transitionitem>
+						<start>1974</start>
+						<end>1981</end>
+						<alignment>center</alignment>
+						<cutPointTicks>25427001600</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Dissolve</name>
+							<effectid>Cross Dissolve</effectid>
+							<effectcategory>Dissolve</effectcategory>
+							<effecttype>transition</effecttype>
+							<mediatype>video</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-17">
+						<masterclipid>masterclip-11</masterclipid>
+						<name>5.jpg</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>2052</end>
+						<in>107889</in>
+						<out>107967</out>
+						<pproTicksIn>914431258540800</pproTicksIn>
+						<pproTicksOut>915092360582400</pproTicksOut>
+						<alphatype>none</alphatype>
+						<file id="file-11"><name>5.jpg</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/PRODU%c3%87%c3%83O/5.jpg</pathurl>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>1080</width>
+										<height>1920</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+				</track>
+				<track TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="0">
+					<clipitem id="clipitem-18">
+						<masterclipid>masterclip-12</masterclipid>
+						<name>Camada de ajuste</name>
+						<enabled>TRUE</enabled>
+						<duration>1294705</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1882</end>
+						<in>107892</in>
+						<out>109774</out>
+						<pproTicksIn>914456685542400</pproTicksIn>
+						<pproTicksOut>920982949286400</pproTicksOut>
+						<alphatype>none</alphatype>
+						<pixelaspectratio>square</pixelaspectratio>
+						<anamorphic>FALSE</anamorphic>
+						<file id="file-12">
+							<name>Vídeo preto</name>
+							<mediaSource>Slug</mediaSource>
+							<rate>
+								<timebase>30</timebase>
+								<ntsc>TRUE</ntsc>
+							</rate>
+							<timecode>
+								<rate>
+									<timebase>30</timebase>
+									<ntsc>TRUE</ntsc>
+								</rate>
+								<string>00;00;00;00</string>
+								<frame>0</frame>
+								<displayformat>DF</displayformat>
+							</timecode>
+							<media>
+								<video>
+									<samplecharacteristics>
+										<rate>
+											<timebase>30</timebase>
+											<ntsc>TRUE</ntsc>
+										</rate>
+										<width>1080</width>
+										<height>1920</height>
+										<anamorphic>FALSE</anamorphic>
+										<pixelaspectratio>square</pixelaspectratio>
+										<fielddominance>none</fielddominance>
+									</samplecharacteristics>
+								</video>
+							</media>
+						</file>
+						<filter>
+							<effect>
+								<name/>
+								<effectid>Lumetri</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>video</mediatype>
+								<pproBypass>false</pproBypass>
+								<parameter authoringApp="PremierePro">
+									<parameterid>1</parameterid>
+									<name>Blob</name>
+									<hash>5b9b6642-ddbb-7f21-3102-ff99000039dc</hash>
+									<value>PEx1bWV0cmk+CiAgPGd1aWQ+IjlmZTI1NjIwLWNlNGEtMTFmMS05YzFmLWQ4NDNhZThiYTRiMSI8L2d1aWQ+CiAgPHZlcnNpb24+IjMiPC92ZXJzaW9uPgogIDxuYW1lPiIiPC9uYW1lPgogIDxrZXlmcmFtZT4KICAgIDx0aW1lPiIwIjwvdGltZT4KICAgIDx0d2Vlbj4iMCI8L3R3ZWVuPgogICAgPGVhc2Vpbj4iMSI8L2Vhc2Vpbj4KICAgIDxlYXNlb3V0PiIxIjwvZWFzZW91dD4KICAgIDxzZWxlY3RlZGxheWVyPiIwIjwvc2VsZWN0ZWRsYXllcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwQmVnaW4iPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iX19Hcm91cEJlZ2luIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxfX1ByQ29sb3I+IjEiPC9fX1ByQ29sb3I+CiAgICAgICAgPF9fQ3VzdG9tT24+IjEiPC9fX0N1c3RvbU9uPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwQmVnaW4iPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iX19Hcm91cEJlZ2luIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJMVVQiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iTFVUIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxfX0VtYmVkPiIxIjwvX19FbWJlZD4KICAgICAgICA8TFVUPiIiPC9MVVQ+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+IkxpbmVhcml6ZSI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJHYW1tYSAyLjQgdG8gTGluZWFyIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxHYW1tYT4iMi40IjwvR2FtbWE+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+IkJhc2ljQ29ycmVjdGlvbjMiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iQmFzaWMgQ29ycmVjdGlvbiI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8RXhwb3N1cmU+IkQwIjwvRXhwb3N1cmU+CiAgICAgICAgPEJsYWNrcz4iRDAiPC9CbGFja3M+CiAgICAgICAgPERpZmZXaGl0ZT4iTjEwMCI8L0RpZmZXaGl0ZT4KICAgICAgICA8Q29udHJhc3Q+IkQwIjwvQ29udHJhc3Q+CiAgICAgICAgPFNoYWRvd3M+IkQwIjwvU2hhZG93cz4KICAgICAgICA8VGVtcD4iRDAiPC9UZW1wPgogICAgICAgIDxXaGl0ZXM+IkQwIjwvV2hpdGVzPgogICAgICAgIDxTcGVjdWxhcj4iRDAiPC9TcGVjdWxhcj4KICAgICAgICA8SGlnaGxpZ2h0cz4iRDAiPC9IaWdobGlnaHRzPgogICAgICAgIDxTYXR1cmF0aW9uPiJEMTAwIjwvU2F0dXJhdGlvbj4KICAgICAgICA8VGludD4iRDAiPC9UaW50PgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwRW5kIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IkJhc2ljIENvcnJlY3Rpb24iPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPENvbGxhcHNlZD4iMSI8L0NvbGxhcHNlZD4KICAgICAgICA8X19CYXNpYz4iMSI8L19fQmFzaWM+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Il9fR3JvdXBCZWdpbiI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJfX0dyb3VwQmVnaW4iPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Il9fR3JvdXBCZWdpbiI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJfX0dyb3VwQmVnaW4iPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPF9fRW1iZWQ+IjEiPC9fX0VtYmVkPgogICAgICAgIDxfX1ByZXNldD4iU0wgR09MRCBUT0JBQ0NPLml0eCI8L19fUHJlc2V0PgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJMaW5lYXJpemUiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iTGluZWFyIHRvIEdhbW1hIDIuNCI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8R2FtbWE+IjAuNDE2NjciPC9HYW1tYT4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iTFVUIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IkxVVCI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8TG9va0NvbG9yU3BhY2U+ImNkYzQ5MTM0LTIxMWUtZjAyYS05YWYwLWE0ZTExOTc2ODE3MyI8L0xvb2tDb2xvclNwYWNlPgogICAgICAgIDxMVVQ+IlNMIEdPTEQgVE9CQUNDTy5pdHgiPC9MVVQ+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+IkxpbmVhcml6ZSI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJHYW1tYSAyLjQgdG8gbGluZWFyIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxHYW1tYT4iMi40IjwvR2FtbWE+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Il9fR3JvdXBFbmQiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iUHJlc2V0IjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxfX0ludGVuc2l0eT4iMTAwIjwvX19JbnRlbnNpdHk+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Ikxvb2tBZGp1c3RtZW50cyI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJMb29rIEFkanVzdG1lbnRzIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxMb0hpU3BsaXQ+IkQwIjwvTG9IaVNwbGl0PgogICAgICAgIDxTaGFkb3dUaW50Llo+IkQxIjwvU2hhZG93VGludC5aPgogICAgICAgIDxIaWdobGlnaHRUaW50Llo+IkQxIjwvSGlnaGxpZ2h0VGludC5aPgogICAgICAgIDxWaWJyYW5jZT4iRDAiPC9WaWJyYW5jZT4KICAgICAgICA8RmFkZT4iRDAiPC9GYWRlPgogICAgICAgIDxTaGFkb3dUaW50Llk+IkQxIjwvU2hhZG93VGludC5ZPgogICAgICAgIDxIaWdobGlnaHRUaW50Llg+IkQxIjwvSGlnaGxpZ2h0VGludC5YPgogICAgICAgIDxIaWdobGlnaHRUaW50Llk+IkQxIjwvSGlnaGxpZ2h0VGludC5ZPgogICAgICAgIDxTYXR1cmF0aW9uPiJEMTAwIjwvU2F0dXJhdGlvbj4KICAgICAgICA8U2hhZG93VGludC5YPiJEMSI8L1NoYWRvd1RpbnQuWD4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iU2hhcnBuZXNzIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IlNoYXJwbmVzcyI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8U2hhcnBuZXNzPiJEMCI8L1NoYXJwbmVzcz4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iX19Hcm91cEVuZCI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJMb29rIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxfX0xvb2s+IjEiPC9fX0xvb2s+CiAgICAgICAgPENvbGxhcHNlZD4iMSI8L0NvbGxhcHNlZD4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iX19Hcm91cEJlZ2luIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+Il9fR3JvdXBCZWdpbiI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iVG9uZUN1cnZlcyI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJUb25lK1JHQiBDdXJ2ZXMiPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPFRvbmVDdXJ2ZXNMdW1hPiJjdWJpYyx2YWx1ZTowQDA7MUAxIjwvVG9uZUN1cnZlc0x1bWE+CiAgICAgICAgPFRvbmVDdXJ2ZXNCbHVlPiJjdWJpYyx2YWx1ZTowQDA7MUAxIjwvVG9uZUN1cnZlc0JsdWU+CiAgICAgICAgPFRvbmVDdXJ2ZXNHcmVlbj4iY3ViaWMsdmFsdWU6MEAwOzFAMSI8L1RvbmVDdXJ2ZXNHcmVlbj4KICAgICAgICA8UmFuZ2U+IjEwMCI8L1JhbmdlPgogICAgICAgIDxUb25lQ3VydmVzUmVkPiJjdWJpYyx2YWx1ZTowQDA7MUAxIjwvVG9uZUN1cnZlc1JlZD4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iQ29sb3JDdXJ2ZXMiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iSHVlL0h1ZSBIdWUvTHVtIEh1ZS9TYXQgTHVtL1NhdCBDdXJ2ZXMiPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPEh1ZUh1ZUVuYWJsZWQ+IjEiPC9IdWVIdWVFbmFibGVkPgogICAgICAgIDxIdWVIdWVDdXJ2ZT4ibm9uLW92ZXItY29uc3QsdmFsdWU6MUAwOzFAMSI8L0h1ZUh1ZUN1cnZlPgogICAgICAgIDxTYXRTYXRFbmFibGVkPiIxIjwvU2F0U2F0RW5hYmxlZD4KICAgICAgICA8SHVlU2F0RW5hYmxlZD4iMSI8L0h1ZVNhdEVuYWJsZWQ+CiAgICAgICAgPEx1bVNhdEVuYWJsZWQ+IjEiPC9MdW1TYXRFbmFibGVkPgogICAgICAgIDxTYXRTYXRDdXJ2ZT4ibm9uLW92ZXItY29uc3QsdmFsdWU6MEAwOzBAMSI8L1NhdFNhdEN1cnZlPgogICAgICAgIDxIdWVMdW1FbmFibGVkPiIxIjwvSHVlTHVtRW5hYmxlZD4KICAgICAgICA8SHVlTHVtQ3VydmU+Im5vbi1vdmVyLWNvbnN0LHZhbHVlOjFAMDsxQDEiPC9IdWVMdW1DdXJ2ZT4KICAgICAgICA8THVtU2F0Q3VydmU+Im5vbi1vdmVyLWNvbnN0LHZhbHVlOjBAMDswQDEiPC9MdW1TYXRDdXJ2ZT4KICAgICAgICA8SHVlU2F0Q3VydmU+Im5vbi1vdmVyLWNvbnN0LHZhbHVlOjFAMDsxQDEiPC9IdWVTYXRDdXJ2ZT4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iX19Hcm91cEVuZCI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJDdXJ2ZXMiPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPENvbGxhcHNlZD4iMSI8L0NvbGxhcHNlZD4KICAgICAgICA8X19DdXJ2ZXM+IjEiPC9fX0N1cnZlcz4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iX19Hcm91cEJlZ2luIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+Il9fR3JvdXBCZWdpbiI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgPC9wYXJhbWV0ZXJzPgogICAgPC9zaGFkZXI+CiAgICA8c2hhZGVyPgogICAgICA8bmFtZT4iV2hlZWxzIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IldoZWVscyI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8RGlmZldoaXRlPiJOMTAwIjwvRGlmZldoaXRlPgogICAgICAgIDxNaWR0b25lcy5aPiJEMCI8L01pZHRvbmVzLlo+CiAgICAgICAgPFNoYWRvd3MuWT4iRDAiPC9TaGFkb3dzLlk+CiAgICAgICAgPFNwZWN1bGFyLlo+IkQwIjwvU3BlY3VsYXIuWj4KICAgICAgICA8U2hhZG93cy5YPiJEMCI8L1NoYWRvd3MuWD4KICAgICAgICA8SGlnaGxpZ2h0cy5aPiJEMCI8L0hpZ2hsaWdodHMuWj4KICAgICAgICA8SGlnaGxpZ2h0cy5YPiJEMCI8L0hpZ2hsaWdodHMuWD4KICAgICAgICA8U2hhZG93cy5aPiJEMCI8L1NoYWRvd3MuWj4KICAgICAgICA8U3BlY3VsYXIuWT4iRDAiPC9TcGVjdWxhci5ZPgogICAgICAgIDxNaWR0b25lcy5ZPiJEMCI8L01pZHRvbmVzLlk+CiAgICAgICAgPE1pZHRvbmVzLlg+IkQwIjwvTWlkdG9uZXMuWD4KICAgICAgICA8U3BlY3VsYXIuWD4iRDAiPC9TcGVjdWxhci5YPgogICAgICAgIDxIaWdobGlnaHRzLlk+IkQwIjwvSGlnaGxpZ2h0cy5ZPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwRW5kIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IldoZWVscyI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8Q29sbGFwc2VkPiIxIjwvQ29sbGFwc2VkPgogICAgICAgIDxfX1doZWVscz4iMSI8L19fV2hlZWxzPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwQmVnaW4iPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iX19Hcm91cEJlZ2luIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJTZWNvbmRhcnlMYXllciI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJTZWNvbmRhcnlMYXllciI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8ZW5hYmxlSExTLlk+Ik4xIjwvZW5hYmxlSExTLlk+CiAgICAgICAgPE1pZHRvbmVzLlo+IkQwIjwvTWlkdG9uZXMuWj4KICAgICAgICA8U2hhZG93cy5ZPiJEMCI8L1NoYWRvd3MuWT4KICAgICAgICA8U3BlY3VsYXIuWj4iRDAiPC9TcGVjdWxhci5aPgogICAgICAgIDx0b2xlcmFuY2VITFMuWj4iTjAiPC90b2xlcmFuY2VITFMuWj4KICAgICAgICA8cmFuZ2VITFMuWD4iTjAiPC9yYW5nZUhMUy5YPgogICAgICAgIDxEZW5vaXNlPiJEMCI8L0Rlbm9pc2U+CiAgICAgICAgPHJhbmdlSExTLlk+Ik4wIjwvcmFuZ2VITFMuWT4KICAgICAgICA8bWlkZGxlSExTLlo+Ik4wLjUiPC9taWRkbGVITFMuWj4KICAgICAgICA8U2hhZG93cy5YPiJEMCI8L1NoYWRvd3MuWD4KICAgICAgICA8U2hhcnBuZXNzPiJEMCI8L1NoYXJwbmVzcz4KICAgICAgICA8ZW5hYmxlSExTLlg+Ik4xIjwvZW5hYmxlSExTLlg+CiAgICAgICAgPEhpZ2hsaWdodHMuWj4iRDAiPC9IaWdobGlnaHRzLlo+CiAgICAgICAgPGludmVydC5YPiJEMCI8L2ludmVydC5YPgogICAgICAgIDxIaWdobGlnaHRzLlg+IkQwIjwvSGlnaGxpZ2h0cy5YPgogICAgICAgIDxlbmFibGVITFMuWj4iTjEiPC9lbmFibGVITFMuWj4KICAgICAgICA8Q29udHJhc3Q+IkQwIjwvQ29udHJhc3Q+CiAgICAgICAgPG1pZGRsZUhMUy5YPiJOMTgwIjwvbWlkZGxlSExTLlg+CiAgICAgICAgPHRvbGVyYW5jZUhMUy5ZPiJOMCI8L3RvbGVyYW5jZUhMUy5ZPgogICAgICAgIDxTaGFkb3dzLlo+IkQwIjwvU2hhZG93cy5aPgogICAgICAgIDxTcGVjdWxhci5ZPiJEMCI8L1NwZWN1bGFyLlk+CiAgICAgICAgPE1pZHRvbmVzLlk+IkQwIjwvTWlkdG9uZXMuWT4KICAgICAgICA8VGVtcD4iRDAiPC9UZW1wPgogICAgICAgIDx0b2xlcmFuY2VITFMuWD4iTjAiPC90b2xlcmFuY2VITFMuWD4KICAgICAgICA8TWlkdG9uZXMuWD4iRDAiPC9NaWR0b25lcy5YPgogICAgICAgIDxTcGVjdWxhci5YPiJEMCI8L1NwZWN1bGFyLlg+CiAgICAgICAgPEJsdXI+IkQwIjwvQmx1cj4KICAgICAgICA8bWlkZGxlSExTLlk+Ik4wLjUiPC9taWRkbGVITFMuWT4KICAgICAgICA8cmFuZ2VITFMuWj4iTjAiPC9yYW5nZUhMUy5aPgogICAgICAgIDxTYXR1cmF0aW9uPiJEMTAwIjwvU2F0dXJhdGlvbj4KICAgICAgICA8SGlnaGxpZ2h0cy5ZPiJEMCI8L0hpZ2hsaWdodHMuWT4KICAgICAgICA8VGludD4iRDAiPC9UaW50PgogICAgICAgIDxTaG93S2V5PiJEMCI8L1Nob3dLZXk+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Il9fR3JvdXBFbmQiPC9uYW1lPgogICAgICA8Y3VzdG9tbmFtZT4iU2Vjb25kYXJpZXMiPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPF9fU2Vjb25kYXJpZXM+IjEiPC9fX1NlY29uZGFyaWVzPgogICAgICAgIDxDb2xsYXBzZWQ+IjEiPC9Db2xsYXBzZWQ+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+Il9fR3JvdXBCZWdpbiI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJfX0dyb3VwQmVnaW4iPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogICAgPHNoYWRlcj4KICAgICAgPG5hbWU+IlZpZ25ldHRlIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IlZpZ25ldHRlIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMiI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxzaGFkZXJtYXNrPgogICAgICAgIDxuYW1lPiIiPC9uYW1lPgogICAgICAgIDxtaWRwb2ludD4iNTAiPC9taWRwb2ludD4KICAgICAgICA8cm91bmRuZXNzPiIwIjwvcm91bmRuZXNzPgogICAgICAgIDxmZWF0aGVyPiI1MCI8L2ZlYXRoZXI+CiAgICAgIDwvc2hhZGVybWFzaz4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPF9fRmVhdGhlcj4iNTAiPC9fX0ZlYXRoZXI+CiAgICAgICAgPF9fUm91bmRuZXNzPiJEMCI8L19fUm91bmRuZXNzPgogICAgICAgIDxWaWduZXR0ZT4iRDAiPC9WaWduZXR0ZT4KICAgICAgICA8X19NaWRwb2ludD4iNTAiPC9fX01pZHBvaW50PgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJIaWdobGlnaHRSZWNvdmVyeSI8L25hbWU+CiAgICAgIDxjdXN0b21uYW1lPiJIaWdobGlnaHRSZWNvdmVyeSI8L2N1c3RvbW5hbWU+CiAgICAgIDx2aXNpYmxlPiIxIjwvdmlzaWJsZT4KICAgICAgPGxvY2tlZHZpc2libGU+IjAiPC9sb2NrZWR2aXNpYmxlPgogICAgICA8b3BhY2l0eT4iMSI8L29wYWNpdHk+CiAgICAgIDxtYXNrPiIwIjwvbWFzaz4KICAgICAgPHZlY3Rvcm1hc2s+IjAiPC92ZWN0b3JtYXNrPgogICAgICA8bGlua2VkPiIwIjwvbGlua2VkPgogICAgICA8cGFyYW1ldGVycz4KICAgICAgICA8R2FtbWE+IjIuNCI8L0dhbW1hPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwRW5kIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IkVmZmVjdHMiPC9jdXN0b21uYW1lPgogICAgICA8dmlzaWJsZT4iMSI8L3Zpc2libGU+CiAgICAgIDxsb2NrZWR2aXNpYmxlPiIwIjwvbG9ja2VkdmlzaWJsZT4KICAgICAgPG9wYWNpdHk+IjEiPC9vcGFjaXR5PgogICAgICA8bWFzaz4iMCI8L21hc2s+CiAgICAgIDx2ZWN0b3JtYXNrPiIwIjwvdmVjdG9ybWFzaz4KICAgICAgPGxpbmtlZD4iMCI8L2xpbmtlZD4KICAgICAgPHBhcmFtZXRlcnM+CiAgICAgICAgPENvbGxhcHNlZD4iMSI8L0NvbGxhcHNlZD4KICAgICAgICA8X19FZmZlY3RzPiIxIjwvX19FZmZlY3RzPgogICAgICA8L3BhcmFtZXRlcnM+CiAgICA8L3NoYWRlcj4KICAgIDxzaGFkZXI+CiAgICAgIDxuYW1lPiJfX0dyb3VwRW5kIjwvbmFtZT4KICAgICAgPGN1c3RvbW5hbWU+IlByZW1pZXJlIENvbG9yIjwvY3VzdG9tbmFtZT4KICAgICAgPHZpc2libGU+IjEiPC92aXNpYmxlPgogICAgICA8bG9ja2VkdmlzaWJsZT4iMCI8L2xvY2tlZHZpc2libGU+CiAgICAgIDxvcGFjaXR5PiIxIjwvb3BhY2l0eT4KICAgICAgPG1hc2s+IjAiPC9tYXNrPgogICAgICA8dmVjdG9ybWFzaz4iMCI8L3ZlY3Rvcm1hc2s+CiAgICAgIDxsaW5rZWQ+IjAiPC9saW5rZWQ+CiAgICAgIDxwYXJhbWV0ZXJzPgogICAgICAgIDxDb2xsYXBzZWQ+IjEiPC9Db2xsYXBzZWQ+CiAgICAgIDwvcGFyYW1ldGVycz4KICAgIDwvc2hhZGVyPgogIDwva2V5ZnJhbWU+CiAgPHByb3BlcnRpZXM+CiAgPC9wcm9wZXJ0aWVzPgo8L0x1bWV0cmk+Cg==</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>3</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>4</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>5</parameterid>
+									<name>Entrada LUT</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>11</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>7</parameterid>
+									<name>Temperatura</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>8</parameterid>
+									<name>Tonalidade</name>
+									<LowerBound>-300</LowerBound>
+									<UpperBound>300</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>20</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>11</parameterid>
+									<name>Exposição</name>
+									<LowerBound>-7</LowerBound>
+									<UpperBound>7</UpperBound>
+									<LowerUIBound>-5</LowerUIBound>
+									<UpperUIBound>5</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>12</parameterid>
+									<name>Contraste</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>13</parameterid>
+									<name>Realces</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>14</parameterid>
+									<name>Sombras</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>15</parameterid>
+									<name>Brancos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>16</parameterid>
+									<name>Pretos</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>23</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>24</parameterid>
+									<name> </name>
+									<hash>63866a15-9327-e4cb-ff31-c9ea0000000e</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>25</parameterid>
+									<name>Aparência</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>68</UpperBound>
+									<value>0,0,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>26</parameterid>
+									<name>Intensidade</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>200</UpperBound>
+									<value>-91445760000000000,61.538463592529296875,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>28</parameterid>
+									<name>Filme desb.</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>150</UpperBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>29</parameterid>
+									<name>Nitidez</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>30</parameterid>
+									<name>Vibração</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>31</parameterid>
+									<name>Saturação</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>300</UpperBound>
+									<UpperUIBound>200</UpperUIBound>
+									<value>-91445760000000000,100.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>32</parameterid>
+									<name/>
+									<hash>49d2fca5-ddd1-a393-0544-f6d80000002c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>33</parameterid>
+									<name>Eq. tom</name>
+									<LowerBound>-150</LowerBound>
+									<UpperBound>150</UpperBound>
+									<LowerUIBound>-100</LowerUIBound>
+									<UpperUIBound>100</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>37</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>39</parameterid>
+									<name> </name>
+									<hash>261f3840-e8cf-a8cd-fa5e-bac10000082c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>42</parameterid>
+									<name>Matiz vs. saturação</name>
+									<hash>f146cafe-eab3-19ed-0ee8-de0e00000214</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>46</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>47</parameterid>
+									<name> </name>
+									<hash>0b5436c4-bae0-bb64-a2f6-c8c40000006c</hash>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>50</parameterid>
+									<name> </name>
+									<value>-91445760000000000,true,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>51</parameterid>
+									<name>Valor</name>
+									<LowerBound>-5</LowerBound>
+									<UpperBound>5</UpperBound>
+									<LowerUIBound>-3</LowerUIBound>
+									<UpperUIBound>3</UpperUIBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>52</parameterid>
+									<name>Ponto médio</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>53</parameterid>
+									<name>Arredond.</name>
+									<LowerBound>-100</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,0.,0,0,0,0,0,0</value>
+								</parameter>
+								<parameter authoringApp="PremierePro">
+									<parameterid>54</parameterid>
+									<name>Difusão</name>
+									<LowerBound>0</LowerBound>
+									<UpperBound>100</UpperBound>
+									<value>-91445760000000000,50.,0,0,0,0,0,0</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Lavender</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+				</track>
+			</video>
+			<audio>
+				<numOutputChannels>2</numOutputChannels>
+				<format>
+					<samplecharacteristics>
+						<depth>16</depth>
+						<samplerate>48000</samplerate>
+					</samplecharacteristics>
+				</format>
+				<outputs>
+					<group>
+						<index>1</index>
+						<numchannels>1</numchannels>
+						<downmix>0</downmix>
+						<channel>
+							<index>1</index>
+						</channel>
+					</group>
+					<group>
+						<index>2</index>
+						<numchannels>1</numchannels>
+						<downmix>0</downmix>
+						<channel>
+							<index>2</index>
+						</channel>
+					</group>
+				</outputs>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="0" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<clipitem id="clipitem-3" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>33926</in>
+						<out>35176</out>
+						<pproTicksIn>287545485427200</pproTicksIn>
+						<pproTicksOut>298140069427200</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>9</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-3</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-4</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-9" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36005</in>
+						<out>36637</out>
+						<pproTicksIn>305166397536000</pproTicksIn>
+						<pproTicksOut>310523019206400</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>9</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-9</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-10</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>1</outputchannelindex>
+				</track>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="1" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<clipitem id="clipitem-4" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>33926</in>
+						<out>35176</out>
+						<pproTicksIn>287545485427200</pproTicksIn>
+						<pproTicksOut>298140069427200</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>9</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-3</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-4</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-10" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36005</in>
+						<out>36637</out>
+						<pproTicksIn>305166397536000</pproTicksIn>
+						<pproTicksOut>310523019206400</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>9</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-9</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-10</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>2</outputchannelindex>
+				</track>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="0" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<clipitem id="clipitem-5" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>33926</in>
+						<out>35176</out>
+						<pproTicksIn>287545485427200</pproTicksIn>
+						<pproTicksOut>298140069427200</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>4</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-5</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>3</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-6</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>4</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-11" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36005</in>
+						<out>36637</out>
+						<pproTicksIn>305166397536000</pproTicksIn>
+						<pproTicksOut>310523019206400</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>4</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-11</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>3</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-12</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>4</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>1</outputchannelindex>
+				</track>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="1" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<clipitem id="clipitem-6" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>0</start>
+						<end>1250</end>
+						<in>33926</in>
+						<out>35176</out>
+						<pproTicksIn>287545485427200</pproTicksIn>
+						<pproTicksOut>298140069427200</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>4</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-5</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>3</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-6</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>4</trackindex>
+							<clipindex>1</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<clipitem id="clipitem-12" premiereChannelType="stereo">
+						<masterclipid>masterclip-6</masterclipid>
+						<name>MVI_6204.MP4</name>
+						<enabled>TRUE</enabled>
+						<duration>39447</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>1250</start>
+						<end>1882</end>
+						<in>36005</in>
+						<out>36637</out>
+						<pproTicksIn>305166397536000</pproTicksIn>
+						<pproTicksOut>310523019206400</pproTicksOut>
+						<file id="file-6"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>4</value>
+								</parameter>
+							</effect>
+						</filter>
+						<link>
+							<linkclipref>clipitem-11</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>3</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<link>
+							<linkclipref>clipitem-12</linkclipref>
+							<mediatype>audio</mediatype>
+							<trackindex>4</trackindex>
+							<clipindex>2</clipindex>
+							<groupindex>1</groupindex>
+						</link>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+						<labels>
+							<label2>Iris</label2>
+						</labels>
+					</clipitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>2</outputchannelindex>
+				</track>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="0" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<transitionitem>
+						<start>1757</start>
+						<end>1841</end>
+						<pproTicksIn>355494909369600</pproTicksIn>
+						<pproTicksOut>356206865414400</pproTicksOut>
+						<alignment>start-black</alignment>
+						<cutPointTicks>0</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-19" premiereChannelType="stereo">
+						<masterclipid>masterclip-13</masterclipid>
+						<name>mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</name>
+						<enabled>TRUE</enabled>
+						<duration>3848</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>-1</end>
+						<in>2526</in>
+						<out>2684</out>
+						<pproTicksIn>21409535347200</pproTicksIn>
+						<pproTicksOut>22748690764800</pproTicksOut>
+						<file id="file-13"><name>mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</name>
+							<pathurl>file://localhost/F%3a/#2026/#Cris%20-%20M%c3%a9dicos/Trilhas/mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</pathurl>
+							<rate>
+								<timebase>25</timebase>
+								<ntsc>FALSE</ntsc>
+							</rate>
+							<duration>3210</duration>
+							<timecode>
+								<rate>
+									<timebase>25</timebase>
+									<ntsc>FALSE</ntsc>
+								</rate>
+								<string>00:00:00:00</string>
+								<frame>0</frame>
+								<displayformat>NDF</displayformat>
+							</timecode>
+							<media>
+								<audio>
+									<samplecharacteristics>
+										<depth>16</depth>
+										<samplerate>44100</samplerate>
+									</samplecharacteristics>
+									<channelcount>2</channelcount>
+								</audio>
+							</media>
+						</file>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>-26</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+					</clipitem>
+					<transitionitem>
+						<start>1867</start>
+						<end>1915</end>
+						<pproTicksIn>356427232761600</pproTicksIn>
+						<pproTicksOut>356834064787200</pproTicksOut>
+						<alignment>center</alignment>
+						<cutPointTicks>59329670400</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-20" premiereChannelType="stereo">
+						<masterclipid>masterclip-13</masterclipid>
+						<name>mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</name>
+						<enabled>TRUE</enabled>
+						<duration>3848</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>-1</end>
+						<in>2636</in>
+						<out>2821</out>
+						<pproTicksIn>22341858739200</pproTicksIn>
+						<pproTicksOut>23909857171200</pproTicksOut>
+						<file id="file-13"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>1</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>-2</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+					</clipitem>
+					<transitionitem>
+						<start>2022</start>
+						<end>2052</end>
+						<pproTicksIn>357740961177600</pproTicksIn>
+						<pproTicksOut>357995231193600</pproTicksOut>
+						<alignment>end-black</alignment>
+						<cutPointTicks>254270016000</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>1</outputchannelindex>
+				</track>
+				<track TL.SQTrackAudioKeyframeStyle="0" TL.SQTrackShy="0" TL.SQTrackExpandedHeight="17" TL.SQTrackExpanded="0" MZ.TrackTargeted="1" PannerCurrentValue="0.5" PannerIsInverted="true" PannerStartKeyframe="-91445760000000000,0.5,0,0,0,0,0,0" PannerName="Equilíbrio" currentExplodedTrackIndex="1" totalExplodedTrackCount="2" premiereTrackType="Stereo">
+					<transitionitem>
+						<start>1757</start>
+						<end>1841</end>
+						<pproTicksIn>355494909369600</pproTicksIn>
+						<pproTicksOut>356206865414400</pproTicksOut>
+						<alignment>start-black</alignment>
+						<cutPointTicks>0</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-21" premiereChannelType="stereo">
+						<masterclipid>masterclip-13</masterclipid>
+						<name>mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</name>
+						<enabled>TRUE</enabled>
+						<duration>3848</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>-1</end>
+						<in>2526</in>
+						<out>2684</out>
+						<pproTicksIn>21409535347200</pproTicksIn>
+						<pproTicksOut>22748690764800</pproTicksOut>
+						<file id="file-13"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>-26</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+					</clipitem>
+					<transitionitem>
+						<start>1867</start>
+						<end>1915</end>
+						<pproTicksIn>356427232761600</pproTicksIn>
+						<pproTicksOut>356834064787200</pproTicksOut>
+						<alignment>center</alignment>
+						<cutPointTicks>59329670400</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<clipitem id="clipitem-22" premiereChannelType="stereo">
+						<masterclipid>masterclip-13</masterclipid>
+						<name>mqfgc2v8-pdqkwrp4_0cb05ed5-d4a7-4575-b04d-142406273824_mp3_011f4159-90e9-4c62-89a0-499efac06ceb_1776133253179.mp3</name>
+						<enabled>TRUE</enabled>
+						<duration>3848</duration>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<start>-1</start>
+						<end>-1</end>
+						<in>2636</in>
+						<out>2821</out>
+						<pproTicksIn>22341858739200</pproTicksIn>
+						<pproTicksOut>23909857171200</pproTicksOut>
+						<file id="file-13"/>
+						<sourcetrack>
+							<mediatype>audio</mediatype>
+							<trackindex>2</trackindex>
+						</sourcetrack>
+						<filter>
+							<effect>
+								<name>Gain</name>
+								<effectid>{61756678, 4761696e, 4b657947}</effectid>
+								<effecttype>filter</effecttype>
+								<mediatype>audio</mediatype>
+								<parameter authoringApp="PremierePro">
+									<parameterid>Gain(dB)</parameterid>
+									<name>Gain(dB)</name>
+									<valuemin>-96</valuemin>
+									<valuemax>96</valuemax>
+									<value>-2</value>
+								</parameter>
+							</effect>
+						</filter>
+						<logginginfo>
+							<description/>
+							<scene/>
+							<shottake/>
+							<lognote/>
+							<good/>
+							<originalvideofilename/>
+							<originalaudiofilename/>
+						</logginginfo>
+						<colorinfo>
+							<lut/>
+							<lut1/>
+							<asc_sop/>
+							<asc_sat/>
+							<lut2/>
+						</colorinfo>
+					</clipitem>
+					<transitionitem>
+						<start>2022</start>
+						<end>2052</end>
+						<pproTicksIn>357740961177600</pproTicksIn>
+						<pproTicksOut>357995231193600</pproTicksOut>
+						<alignment>end-black</alignment>
+						<cutPointTicks>254270016000</cutPointTicks>
+						<rate>
+							<timebase>30</timebase>
+							<ntsc>TRUE</ntsc>
+						</rate>
+						<effect>
+							<name>Cross Fade (+3dB)</name>
+							<effectid>KGAudioTransCrossFade3dB</effectid>
+							<effecttype>transition</effecttype>
+							<mediatype>audio</mediatype>
+							<wipecode>0</wipecode>
+							<wipeaccuracy>100</wipeaccuracy>
+							<startratio>0</startratio>
+							<endratio>1</endratio>
+							<reverse>FALSE</reverse>
+						</effect>
+					</transitionitem>
+					<enabled>TRUE</enabled>
+					<locked>FALSE</locked>
+					<outputchannelindex>2</outputchannelindex>
+				</track>
+				</audio>
+		</media>
+		<timecode>
+			<rate>
+				<timebase>30</timebase>
+				<ntsc>TRUE</ntsc>
+			</rate>
+			<string>00;00;00;00</string>
+			<frame>0</frame>
+			<displayformat>DF</displayformat>
+		</timecode>
+			<labels>
+			<label2>Forest</label2>
+		</labels>
+		<logginginfo>
+			<description/>
+			<scene/>
+			<shottake/>
+			<lognote/>
+			<good/>
+			<originalvide/></logginginfo></sequence>
+</xmeml>
