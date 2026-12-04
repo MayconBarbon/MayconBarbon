@@ -13,11 +13,14 @@ Execute a finalização e exportação dos cortes do projeto Cris Médicos. Não
 - `CORTES PENDENTES — FINALIZADOS/RELATÓRIO.md`: contém os timecodes de origem, a lista de pendências e os itens a conferir no áudio.
 
 **Cortes a entregar (4 por médico; o 01 é o vídeo já aprovado, copie-o de `Export`):**
-- Dr. Humberto Passos (Cardiologista e intervencionista)
-  - 01: Coração partido (já aprovado)
-  - 02: Sinais de alerta do coração
-  - 03: Burnout, ansiedade e coração
+- Dr. Humberto Passos (Cardiologista e intervencionista): **já há DOIS aprovados**, `#Outubro/V1 - HUMBERTO.mp4` e `#Outubro/V4 - HUMBERTO.mp4`.
+  - Assista ao V4 para identificar o assunto. Provavelmente é a biografia "perdão e gratidão", Sequência 05, 18:00–18:54.
+  - 01: Coração partido (V1)
+  - 02: assunto do V4
+  - 03: Sinais de alerta do coração
   - 04: Atividade física – como começar
+  - Se o V4 tratar de um desses dois assuntos, troque-o por "Burnout, ansiedade e coração" (XML e SRT já estão na pasta).
+  - Não repita assunto.
 - Dra. Lenira Cristina Stella (Endocrinologia e Metabologia)
   - 01: Canetas (já aprovado)
   - 02: Obesidade é doença crônica
