@@ -11,6 +11,7 @@ Versão 1 · 05/12/2026 · para gravação de 07 a 09/12.
 - **[TELA: ...]** indica o que aparece na edição: slide, tela do celular, cena de apoio ou texto.
 - O roteiro funciona com **duas formas de gravar**: você na câmera, ou narração (voz do Gabriel) com slides e cenas. Ninguém diz o próprio nome; quem fala é "a equipe".
 - Nenhum evento é citado pelo nome (regra do projeto). Os casos são reais, contados de forma genérica.
+- **Toda aula tem um exemplo real**: um vídeo de cobertura que está na página de vendas ou no site, com o que destacar nele. Eu não consegui assistir a esses vídeos daqui (Instagram e Drive bloqueados), então os trechos exatos precisam ser escolhidos na edição.
 - Cada aula termina com um **exercício** e com o material de apoio que a pessoa já recebe na compra (os 2 checklists bônus) ou que pode comprar à parte.
 
 ### De onde veio cada aula (material que existe hoje)
@@ -41,6 +42,12 @@ Seja bem-vindo ao mini-curso do Storymaker Oficial. Nestas seis aulas, você vai
 Não precisa de câmera cara. Não precisa de experiência anterior. Precisa de um celular, de atenção e de vontade de praticar.
 
 Nesta primeira aula, a gente responde à pergunta mais importante: afinal, o que faz um storymaker?
+
+### Exemplo real na tela: Kokedama em 5 minutos (pequeno negócio) (~1:00)
+
+[TELA: vídeo do portfólio · Instagram: instagram.com/p/DadDsgCJ8RL · Mostrar 15 a 20 s do vídeo. Destacar na tela: "5 min de conversa · poucas cenas · entregue na hora".]
+
+Antes da teoria, olha este exemplo. Uma artesã que vende kokedamas numa feira. Cinco minutos de conversa, já pensando no que gravar, poucas cenas boas, edição no celular e entrega na hora. Isso já é trabalho de storymaker: ouvir, escolher e contar. Repara que não tem equipamento caro nenhum aqui.
 
 ### O que é storymaker (1:00–3:00)
 
@@ -147,6 +154,12 @@ Quer saber o que separa um storymaker profissional de alguém que só grava? Tud
 
 Nesta aula, você vai aprender a fazer o briefing: a conversa com o cliente que define o que gravar, quem precisa aparecer e como o conteúdo vai ser publicado.
 
+### Exemplo real na tela: Congresso de dois dias (CIDE 2026) (~1:00)
+
+[TELA: vídeo do portfólio · Instagram: instagram.com/cide.brasil/reel/DZbVCdtMLhh · Mostrar 15 a 20 s. Texto na tela: "Briefing → roteiro → 15 stories por dia".]
+
+Olha este congresso de dois dias. Nada do que você vê aqui foi improviso. Antes do evento, o briefing virou um roteiro com prioridades: quinze stories planejados por dia, um Reels final e um aftermovie. Quando tudo acontece ao mesmo tempo, é esse roteiro que deixa a equipe decidir rápido o que captar.
+
 ### Por que o briefing importa (0:45–2:15)
 
 [TELA: frase · "Saia da reunião com respostas, não com suposições"]
@@ -244,6 +257,12 @@ Na próxima aula, a gente pega essas respostas e transforma numa sequência de s
 [TELA: "Aula 3 · Olhar e sequência"]
 
 Você já viu stories de evento que são só uma coleção de imagens bonitas, sem ligação nenhuma? Nesta aula, você vai aprender a fazer o contrário: uma sequência em que cada imagem dá contexto para a próxima.
+
+### Exemplo real na tela: Aniversário infantil · cobertura mobile (~1:00)
+
+[TELA: vídeo do portfólio · Google Drive: link do vídeo na página /materiais/ · Mostrar 20 a 30 s pausando em 3 momentos: lugar, pessoas, momento principal. ⚠ Tem crianças: usar no curso só com autorização dos pais; não usar em anúncio.]
+
+Veja como esta festa infantil foi contada pelo celular, do bolo à última brincadeira. Repara na ordem: primeiro o lugar e a decoração, depois as pessoas, as brincadeiras, o momento do parabéns e o fechamento. E repara que um plano aberto nunca vem colado em outro plano aberto.
 
 ### Cada story tem uma função (0:45–2:00)
 
@@ -376,6 +395,12 @@ Três cuidados. Limpe a lente antes de começar: parece bobo, mas muda tudo. Pro
 
 Grave cenas curtas, de poucos segundos, e varie distância e assunto, como você aprendeu na aula passada.
 
+### Exemplo real na tela: Lançamento de livro (noite de autógrafos) (~1:00)
+
+[TELA: vídeo do portfólio · Google Drive: link do vídeo na página /materiais/ · Mostrar 15 a 20 s, de preferência um trecho com fala. Texto na tela: "Com fala, o áudio é metade da história".]
+
+Em eventos com fala, como este lançamento de livro, o áudio é metade da história. Uma noite de autógrafos contada do início ao fim: a chegada, a fala, a dedicatória, as pessoas. Se a fala não for ouvida, a história perde o sentido. Por isso, o que vem a seguir é tão importante.
+
 ### Áudio: uma fonte é nenhuma (4:00–6:30)
 
 [TELA: frase · "Se é uma câmera, leve duas. Se é um áudio, leve dois."]
@@ -462,6 +487,12 @@ Na próxima aula, a gente edita e entrega no mesmo dia.
 [TELA: "Aula 5 · Edição e entrega"]
 
 A cobertura só vale se a história chegar às pessoas no tempo certo. Nesta aula, você vai aprender a editar no ritmo do evento, publicar no fluxo combinado e fechar o dia com um Reels pronto.
+
+### Exemplo real na tela: Workshop de dois dias (gravado e editado no mesmo dia) (~1:00)
+
+[TELA: vídeo do portfólio · Google Drive: link do vídeo na página /materiais/ · Mostrar 20 s. Texto na tela: "Gravado e editado no mesmo dia". (Se possível, usar a versão leve do vídeo: o original no Drive tem 444 MB.)]
+
+Este é um workshop de dois dias, gravado e editado no mesmo dia. Repara no ritmo: cenas curtas, falas que entram no lugar certo, variação de planos. Isso só cabe no mesmo dia porque a edição já começa na captação: quem grava pensando na ordem, edita muito mais rápido.
 
 ### A ferramenta acelera, você decide (0:45–2:00)
 
@@ -565,6 +596,12 @@ Na última aula, a gente fala do primeiro trabalho, de quanto cobrar e de como a
 Você já sabe planejar, captar e editar. Agora, a pergunta que todo mundo faz: por onde começar a atender, e quanto cobrar?
 
 Vou ser honesto desde já: esta aula não promete renda. Ela mostra como pensar o trabalho inteiro, para você apresentar o seu serviço com clareza.
+
+### Exemplo real na tela: Salão de beleza do bairro (vídeo de unhas) (~1:00)
+
+[TELA: vídeo do portfólio · Site Storymaker Oficial: página do case do salão · Mostrar 15 a 20 s do vídeo de unhas (o mais dinâmico do case). Texto na tela: "1 dia de gravação → 2 a 3 meses de conteúdo".]
+
+Este vídeo saiu de uma colaboração de um dia num salão de beleza vizinho ao nosso escritório. Um dia de gravação virou conteúdo para o salão publicar por dois ou três meses. É exatamente o tipo de trabalho com que você pode começar.
 
 ### Comece pequeno (0:45–3:00)
 
