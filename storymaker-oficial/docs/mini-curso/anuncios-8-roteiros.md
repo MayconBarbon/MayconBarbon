@@ -7,7 +7,7 @@ Versão 1 · 05/12/2026 · adaptação dos roteiros C01 a C08 do plano da Revory
 
 | Ponto | No plano | Nesta versão | Por quê |
 |---|---|---|---|
-| Quem aparece | Fundador falando para a câmera | **Voz do Gabriel** + texto animado + **vídeos reais do portfólio** (opção com o fundador continua possível) | Regra atual: o fundador não grava nesta fase. A voz do Gabriel é a locução padrão DocMe |
+| Quem aparece | Fundador falando para a câmera | **Voz do Gabriel** + texto animado + **vídeos reais do portfólio** (opção com o fundador continua possível) | **Atualização 05/12/2026:** o fundador grava aulas e pode aparecer nos anúncios falando para a câmera (com a voz dele). A versão com o Gabriel fica para anúncios só com imagens |
 | Cenas de apoio | "Bastidores de evento" genéricos | **Os vídeos que estão na página** (kokedama, congresso, workshop, lançamento de livro, salão) | Prova real, e o anúncio combina com o que a pessoa vê ao clicar |
 | C04 | "Não é talento, é método" | "Na maioria das vezes, não é talento. É método." | Mesma frase suavizada que você aprovou para a página |
 | C06 | "Evento com 13 mil pessoas" | **Congresso de dois dias** e "+100 eventos" | O evento de 13 mil é infantil: imagens com crianças não entram em anúncio |

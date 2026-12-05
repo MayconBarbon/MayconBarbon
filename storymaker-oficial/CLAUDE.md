@@ -61,8 +61,9 @@ Antes de escrever títulos, textos do site, nomes de produtos, descrições, leg
 - O evento citado como "CID Brasil" se chama **CIDE** (CIDE 2026).
 
 - Nunca usar o nome pessoal do fundador. Assinatura: "Método desenvolvido pela DocMe Comunicação."
-- **A foto do fundador pode ser usada** em momentos-chave (site, e-books, perfil, convite da live), com a legenda "Fundador da DocMe Comunicação". Foto oficial: `site/assets/img/fundador.jpg` (retrato no estúdio). Ele **não grava aulas** nesta fase.
-- **Fase 2:** videoaulas com avatar de IA do fundador. O avatar com o rosto dele deve usar **a voz dele** (clonada com autorização), não a do Gabriel; a voz do Gabriel fica para narrações sem rosto.
+- **A foto do fundador pode ser usada** em momentos-chave (site, e-books, perfil, convite da live), com a legenda "Fundador da DocMe Comunicação". Foto oficial: `site/assets/img/fundador.jpg` (retrato no estúdio).
+- **Decisão do fundador (05/12/2026): ele grava as aulas**, com o próprio rosto, a própria voz e exemplos práticos reais das coberturas da DocMe. Aulas e anúncios em que ele aparece usam **a voz dele**; o Gabriel fica para narrações sem rosto (vinhetas, anúncios só com imagens). O nome pessoal continua fora dos materiais até o fundador decidir o contrário.
+- **Avatar de IA (opcional, depois):** se for usado, o avatar com o rosto dele deve usar **a voz dele** (clonada com autorização), não a do Gabriel; a voz do Gabriel fica para narrações sem rosto.
 - Não usar "Storymaker na Prática" (marca de terceiros).
 - Não prometer renda garantida. Não inventar dados, depoimentos ou métricas: usar `[PREENCHER]`.
 - Detalhes completos em `docs/briefing-mestre.md`.

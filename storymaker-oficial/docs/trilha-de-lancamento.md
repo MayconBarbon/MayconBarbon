@@ -17,7 +17,7 @@
 | Instagram | **Perfil novo da marca**, não o da DocMe. |
 | Produção | Eu (Claude) edito os 39 posts e revezo conteúdo, vendas e e-books; a DocMe envia os links e materiais. |
 | Termos de busca | Storymaker mobile, cobertura mobile, cobertura com celular, conteúdo em tempo real. Já aplicados no site e nos 11 artigos. |
-| Rosto | **Foto do fundador** em momentos-chave (site, e-books, perfil, convite da live), sem o nome pessoal; equipe, mãos e bastidores nos vídeos. Sem gravar aulas agora. Fase 2: videoaulas com avatar de IA. |
+| Rosto | **Foto do fundador** em momentos-chave (site, e-books, perfil, convite da live), sem o nome pessoal; equipe, mãos e bastidores nos vídeos. **Atualização 05/12/2026: o fundador grava as aulas com o rosto e exemplos reais.** |
 | Voz fixa | Gabriel (ElevenLabs, `WPgqgCVa3mD38JuyODU6`), a mesma dos vídeos Importway e SIMESPI. |
 | Venda | Plataforma de produtos digitais (Hotmart, Kiwify ou Eduzz), com taxas já aceitas. |
 | Faturamento | CNPJ da DocMe. Suporte: a pessoa de atendimento da DocMe. |
