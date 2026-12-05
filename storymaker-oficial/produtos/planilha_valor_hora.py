@@ -55,8 +55,8 @@ ws["A1"] = "Meu valor-hora de storymaker"; ws["A1"].font = TF
 ws["A2"] = "Storymaker Oficial · Método desenvolvido pela DocMe Comunicação."; ws["A2"].font = SF
 linhas = [
     "PARA QUE SERVE",
-    "Esta planilha não diz quanto você deve cobrar. Ela ajuda você a descobrir o seu valor a partir da vida que quer ter, das horas que quer trabalhar e do que precisa investir.",
-    "O Brasil é grande: o custo de vida em São Paulo é diferente do de uma cidade do interior do Nordeste. Por isso a conta é sua, com os seus números.",
+    "Esta planilha não diz quanto você deve cobrar e não julga nenhum valor. Ela ajuda você a descobrir de onde vem o seu preço: a vida que quer ter, as horas que quer trabalhar e o que precisa investir. Depois, você cobra o quanto quiser.",
+    "O Brasil é grande: o custo de vida muda de uma cidade para outra, e em muitos lugares o storymaker ainda é novidade. R$ 10 ou R$ 300 por hora podem estar certos, cada um no seu contexto. Por isso a conta é sua, com os seus números.",
     "",
     "COMO USAR (siga as abas na ordem)",
     "1. Vida ideal: quanto você precisa (ou quer) por mês para viver do jeito que deseja.",
@@ -71,7 +71,7 @@ linhas = [
     "",
     "LEMBRE",
     "• Hora vendida não é hora trabalhada: um evento de 3 horas pode exigir 8 ou 9 horas de trabalho no total.",
-    "• Se você já tem salário fixo, a aba 4 mostra dois valores: o que fecha a sua conta hoje e o valor de quem vive só do storymaker. Cobrar abaixo do segundo prende você num patamar baixo.",
+    "• Se você já tem salário fixo, a aba 4 mostra dois valores: o que fecha a sua conta hoje e o valor de quem viveria só do storymaker. Saber os dois ajuda a decidir onde quer chegar.",
     "• Imposto, taxas e preços de equipamento mudam: confira os valores atuais da sua cidade e do seu enquadramento (por exemplo, MEI) antes de preencher.",
     "• Os resultados são uma referência para pensar, não uma tabela de mercado nem uma promessa de renda.",
 ]
@@ -155,8 +155,8 @@ rows = [
     ("Reserva para trocar o equipamento (aba 2)", f"={RESERVA}", "calc", BRL, "O celular envelhece: guarde para o próximo."),
     ("Custos do trabalho por mês (aba 3)", f"={CUSTOS}", "calc", BRL, ""),
     ("Total que precisa entrar por mês", "=SUM(B7:B10)", "dest", BRL, "É isso que as suas horas precisam pagar."),
-    ("MEU VALOR-HORA MÍNIMO (hoje)", '=IFERROR(B11/B5,"preencha as horas")', "dest", BRL, "Abaixo disso, a conta da sua vida não fecha."),
-    ("Valor-hora de quem vive só do storymaker", f'=IFERROR(({VIDA}+B8+B9+B10)/B5,"preencha as horas")', "dest", BRL, "Mesmo com salário fixo, é o valor para mirar. Cobrar bem abaixo dele prende você num patamar baixo."),
+    ("MEU VALOR-HORA MÍNIMO (hoje)", '=IFERROR(B11/B5,"preencha as horas")', "dest", BRL, "É o valor que fecha a sua conta. Cobrar abaixo dele pode ser uma escolha (portfólio, abrir mercado), desde que você saiba."),
+    ("Valor-hora de quem vive só do storymaker", f'=IFERROR(({VIDA}+B8+B9+B10)/B5,"preencha as horas")', "dest", BRL, "Referência de quem viveria só do storymaker. Útil para saber onde você quer chegar."),
     ("Quanto cada evento precisa render, em média", '=IFERROR(B11/B6,"preencha os eventos")', "calc", BRL, "Total do mês dividido pelos eventos."),
 ]
 for i, (t, val, k, fmt, dica) in enumerate(rows, 5):
@@ -202,7 +202,7 @@ o[f"C{n+3}"].alignment = Alignment(wrap_text=True)
 o[f"A{n+5}"] = "Se o cliente ofereceu um valor, coloque aqui"; cel(o, f"B{n+5}", kind="in", fmt=BRL)
 o[f"A{n+6}"] = "Quanto você ganharia por hora de verdade com essa oferta"; cel(o, f"B{n+6}", f'=IF(OR(B{n+5}="",B{k}=0),"",(B{n+5}-B{n})/B{k})', "calc", BRL)
 o[f"A{n+7}"] = "Leitura"
-cel(o, f"B{n+7}", f'=IF(B{n+6}="","",IF(B{n+6}>=B{n+2},"Cobre o seu valor-hora","Abaixo do seu valor-hora: ajuste o escopo ou a proposta"))', "calc")
+cel(o, f"B{n+7}", f'=IF(B{n+6}="","",IF(B{n+6}>=B{n+2},"Cobre o seu valor-hora","Abaixo do seu valor-hora: aceitar é uma escolha sua, saiba a diferença"))', "calc")
 o.merge_cells(f"B{n+7}:C{n+7}")
 PRECO = f"'5. Orçamento do evento'!B{n+3}"
 CUSTEV = f"'5. Orçamento do evento'!B{n}"

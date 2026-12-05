@@ -2,7 +2,7 @@
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** quanto cobra um storymaker · como calcular valor hora de trabalho · quanto cobrar por hora trabalhada · como precificar serviço · calculadora valor hora freelancer · quanto cobrar por hora freelancer · como precificar serviço de social media
 
-**Duração:** ~11 a 13 min na edição · **Objetivo:** a pessoa aprende a calcular o próprio valor-hora a partir da vida que quer ter, das horas que quer trabalhar e do equipamento que precisa pagar. A aula **não diz quanto cobrar**: ensina a pensar.
+**Duração:** ~11 a 13 min na edição · **Objetivo:** a pessoa aprende a calcular o próprio valor-hora a partir da vida que quer ter, das horas que quer trabalhar e do equipamento que precisa pagar. A aula **não diz quanto cobrar** e não julga nenhum valor: ensina o raciocínio, e cada pessoa cobra o quanto quiser.
 **Material de apoio:** planilha *Meu valor-hora de storymaker* (6 abas).
 
 ### Abertura (0:00–1:00)
@@ -23,7 +23,13 @@ E as pessoas também são diferentes. Tem gente que precisa de trinta reais por 
 
 [TELA: frase · "O preço certo começa na sua vida, não no preço do vizinho"]
 
-Por isso, copiar o preço de outra pessoa é perigoso. Você pode estar cobrando de menos e trabalhando muito para pagar contas que não fecham. Ou cobrando de mais para o seu momento.
+E tem lugares onde o storymaker ainda é novidade. No Norte, no Nordeste, no interior de qualquer estado, muita gente nem ouviu falar da profissão. Lá, cobrar dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
+
+[TELA: frase · "Não existe valor certo ou errado. Existe valor pensado."]
+
+Para você ter uma ideia, na nossa equipe já cobramos trezentos reais por uma cobertura de storymaker e já cobramos mil e oitocentos por outra. Mesmo trabalho, mesmo método. Mudou o evento, o cliente, o tamanho da entrega e o momento.
+
+Então o objetivo desta aula não é te dizer se o seu preço está alto ou baixo. É fazer você saber de onde ele vem. Copiar o preço de outra pessoa sem fazer a sua conta é que é arriscado: você pode trabalhar muito para pagar contas que não fecham, sem perceber.
 
 ### Passo 1: qual é a sua vida ideal? (2:30–4:00)
 
@@ -103,25 +109,27 @@ E quando o equipamento estiver quitado, a parcela sai da conta. Mesmo trabalho, 
 
 Muita gente começa no storymaker à noite ou no fim de semana, mantendo um trabalho fixo. E aí pensa: como eu já tenho o meu salário, posso cobrar mais barato.
 
-Pode. Mas cuidado. Quem começa cobrando barato demora muito mais para chegar a um valor alto. O cliente se acostuma com aquele preço, e você fica preso num patamar baixo.
+Pode. A decisão é sua. Só vale saber de uma coisa: quem começa cobrando barato costuma demorar mais para chegar a um valor alto. O cliente se acostuma com aquele preço.
 
 [TELA: frase · "Melhor dar o vídeo de graça do que cobrar barato"]
 
-Na visão da nossa equipe, é melhor dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
+Uma preferência da nossa equipe, que você pode seguir ou não: a gente prefere dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
 
 [TELA: exemplo real · vídeo do salão de beleza (site, case do salão) · "Colaboração de um dia → portfólio"]
 
 Foi assim com o salão de beleza vizinho do nosso escritório: uma colaboração de um dia, combinada, que virou dez vídeos e cinquenta fotos para o salão e um ótimo exemplo para o portfólio.
 
-Depois de uma certa experiência, de um volume de vídeos e de uma qualidade que você consegue mostrar, aí sim você aplica o seu valor real. A planilha mostra os dois números: o valor que fecha a sua conta hoje e o valor de quem vive só do storymaker. Mire no segundo.
+Depois de uma certa experiência, de um volume de vídeos e de uma qualidade que você consegue mostrar, aí sim você aplica o seu valor real. A planilha mostra os dois números: o valor que fecha a sua conta hoje e o valor de quem viveria só do storymaker. Saber os dois ajuda a decidir onde você quer chegar.
 
 ### Teste de realidade (11:30–12:15)
 
 [TELA: "E se o meu valor-hora ficar alto demais para a minha cidade?"]
 
-E se o valor-hora ficar alto demais para a sua cidade? Então você tem três caminhos: trabalhar mais horas, rever a meta por um tempo, ou montar pacotes que entreguem mais valor. O que não dá é cobrar abaixo do seu custo. Aí você paga para trabalhar.
+E se o valor-hora ficar alto demais para a sua cidade? Então você tem caminhos: trabalhar mais horas, rever a meta por um tempo, montar pacotes que entreguem mais valor, ou cobrar menos para abrir o mercado.
 
-E quando um cliente oferecer um valor, coloque na planilha. Ela mostra quanto você ganharia por hora de verdade com aquela oferta. Se ficar abaixo do seu mínimo, ajuste o escopo ou a proposta.
+Você pode até aceitar um trabalho abaixo do seu custo, por escolha: para entrar num cliente, para montar portfólio, para aprender. Só faça sabendo. Nesse caso, a diferença está saindo do seu bolso, como um investimento.
+
+E quando um cliente oferecer um valor, coloque na planilha. Ela mostra quanto você ganharia por hora de verdade com aquela oferta. Aí a decisão de aceitar, negociar ou ajustar o escopo é sua, com os números na mão.
 
 ### Exercício e fechamento (12:15–13:00)
 
@@ -129,8 +137,8 @@ E quando um cliente oferecer um valor, coloque na planilha. Ela mostra quanto vo
 
 O exercício: abra a planilha e preencha, na ordem. A sua vida ideal. O seu equipamento. Os seus custos. As horas que você quer trabalhar. E o orçamento de um evento que você gostaria de fazer, contando todas as horas.
 
-No fim, você vai ter o seu valor-hora. Não o do vizinho, não o da internet. O seu.
+No fim, você vai ter o seu valor-hora. Não o do vizinho, não o da internet. O seu. E aí cobre o quanto quiser: dez, cem ou trezentos reais por hora. O importante é que seja uma decisão pensada.
 
 E lembre: esses números são uma referência para pensar, não uma promessa de renda. O resultado vem da sua prática, da sua cidade e dos seus clientes.
 
-**Na tela, resumo:** o preço começa na sua vida · vida ideal ÷ horas = valor-hora · evento de 3 h ≠ 3 h de trabalho · equipamento e custos entram na conta · melhor de graça do que barato · depois da experiência, valor real.
+**Na tela, resumo:** não existe valor certo, existe valor pensado · vida ideal ÷ horas = valor-hora · evento de 3 h ≠ 3 h de trabalho · equipamento e custos entram na conta · cobrar abaixo do custo é escolha, não acidente · você decide o seu preço.
