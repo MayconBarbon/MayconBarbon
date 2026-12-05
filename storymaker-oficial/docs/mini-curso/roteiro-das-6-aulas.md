@@ -726,13 +726,13 @@ Nesta aula, eu não vou te dar uma tabela de preço. Vou te ensinar a fazer a co
 
 [TELA: mapa do Brasil · "Custo de vida diferente em cada cidade"]
 
-O Brasil é muito grande. Morar em São Paulo custa uma coisa. Morar numa cidade do interior custa outra. O aluguel, a comida, o transporte, tudo muda. Então um valor que é ótimo numa cidade pode não pagar as contas em outra.
+O Brasil é muito grande. Morar numa capital custa uma coisa. Morar numa cidade do interior custa outra. O aluguel, a comida, o transporte, tudo muda. Então um valor que é ótimo numa cidade pode não pagar as contas em outra.
 
 E as pessoas também são diferentes. Tem gente que precisa de trinta reais por hora para fechar o mês. Tem gente que precisa de trezentos. As duas podem estar certas, porque cada uma tem a sua vida, a sua cidade e a sua meta.
 
 [TELA: frase · "O preço certo começa na sua vida, não no preço do vizinho"]
 
-E tem lugares onde o storymaker ainda é novidade. No Norte, no Nordeste, no interior de qualquer estado, muita gente nem ouviu falar da profissão. Lá, cobrar dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
+E tem lugares onde o storymaker ainda é novidade. Em muitas cidades do interior e em lugares menores, muita gente nem ouviu falar da profissão. Lá, cobrar dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
 
 [TELA: frase · "Não existe valor certo ou errado. Existe valor pensado."]
 
