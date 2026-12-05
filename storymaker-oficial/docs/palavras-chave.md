@@ -60,3 +60,41 @@ Repetir a cada lançamento e a cada mês. Conferir no Google Trends ("storymaker
 | imprevistos na gravação (sem buscas) | Perdeu uma cena importante? | Mantido pelo conteúdo e pelos links; "recuperar vídeo" tem outra intenção (desapagar arquivos do celular) |
 
 Ainda sem artigo: "storymaker profissão / vagas", "story maker ou storymaker", "storymaker casamento valor" (cuidado com a política de anúncios: esse artigo seria só orgânico).
+
+## Pesquisa profunda de 05/12/2026 (mini-curso)
+
+**Método:** 656 consultas no autocompletar do **Google** e 656 no da **busca do YouTube** (pt-BR, Brasil), 3.689 sugestões coletadas. Cada termo-semente foi expandido com as letras do alfabeto e com perguntas ("como ser", "o que é", "quanto ganha", "quanto cobra", "curso de", "para iniciantes", "como começar", "vale a pena", "valor", "dicas"). Sementes: storymaker, story maker, social maker, socialmaker, vídeo mobile, videomaker mobile, filmmaker mobile, vídeo em tempo real, conteúdo em tempo real, cobertura de evento com celular, stories de evento, social media para eventos, cobertura de eventos, CapCut, Reels, microfone e kit para celular, entre outras.
+**Limite:** o Google Trends recusou a consulta automática (erro 429). Não há dado de volume nem de tendência: a ordem abaixo é a frequência e a posição nas sugestões, não o número de buscas.
+
+### Termos fortes (aparecem no Google e no YouTube)
+
+| Tema | Termos usados nas aulas |
+|---|---|
+| O que é e como começar | storymaker o que é · como ser storymaker · storymaker como começar · storymaker iniciante · storymaker do zero (YouTube) · storymaker e videomaker · curso de storymaker · storymaker dicas |
+| Nichos | storymaker casamento · storymaker de casamento · storymaker evento · storymaker evento corporativo (YouTube) · storymaker igreja (YouTube) · storymaker instagram |
+| Preço | quanto cobra um storymaker · quanto cobra um storymaker de casamento · quanto cobra um storymaker por evento · storymaker valor · quanto ganha um storymaker · videomaker mobile quanto cobrar |
+| Vídeo com celular | videomaker mobile · filmmaker mobile · filmmaker celular · videomaker com celular · como gravar vídeo com celular · curso de videomaker mobile · equipamento para gravar com celular |
+| Kit e som | kit para gravar vídeo com celular · kit storymaker · kit videomaker mobile · microfone para celular · microfone para celular sem fio · microfone para celular lapela |
+| Edição | CapCut para iniciantes · curso de CapCut · como editar vídeo no celular · como fazer Reels no Instagram (para iniciantes) · Reels de eventos · storymaker edição · storymaker como editar |
+| Evento e tempo real | cobertura de eventos · cobertura de eventos redes sociais · social media para eventos · como fazer cobertura de um evento · cobertura de evento com celular · cobertura em tempo real · cobertura de eventos em tempo real · cobertura de stories em tempo real · storymaker em tempo real (YouTube) |
+
+### Alertas (intenção diferente)
+
+- **"social maker" / "socialmaker"**: as buscas são sobre **aplicativos** com esse nome (gerador de conversas falsas e ferramenta de envio de mensagens: "social maker app", "socialmaker login", "social maker apk"). Quase ninguém busca como profissão. Usar "socialmaker" só como nome do posicionamento, explicado na aula 1, e trabalhar SEO com **"social media para eventos"**.
+- **"vídeo mobile" / "video mobile"**: dominado por jogos (Mobile Legends) e buscas em hindi. O termo útil é **"videomaker mobile"** ou **"filmmaker mobile"**.
+- **"vídeo em tempo real"**: dominado por tradução de vídeo com IA, PCR em tempo real, satélite e transmissão de eleições. O termo útil é **"cobertura em tempo real"** / **"cobertura de eventos em tempo real"**.
+- **"quanto ganha um storymaker"**: busca real. Nas aulas (conteúdo do produto) é respondida com honestidade, sem número prometido. **Não usar em anúncio nem na página de vendas** (política da Meta).
+- **"storymaker na prática"**: marca de terceiros. Não usar.
+
+### Onde cada termo entrou
+
+| Aula | Novo título | Termos |
+|---|---|---|
+| 1 | Storymaker: o que é, o que faz e como começar | o que é, como ser, do zero, videomaker/filmmaker mobile, socialmaker, cobertura de eventos em tempo real |
+| 2 | Briefing: como fazer a cobertura de um evento | briefing storymaker, como fazer cobertura de um evento, social media para eventos |
+| 3 | Stories e Reels de evento que contam uma história | Reels de eventos, storymaker dicas, stories de evento |
+| 4 | Como gravar vídeo com celular: kit, microfone e imprevistos | como gravar vídeo com celular, kit para gravar vídeo com celular, microfone de lapela para celular, sem fio |
+| 5 | Como editar vídeo no celular: CapCut e Reels no mesmo dia | como editar vídeo no celular, CapCut para iniciantes, como fazer Reels no Instagram, cobertura de stories em tempo real |
+| 6 | Quanto cobra um storymaker: primeiro trabalho e proposta | quanto cobra um storymaker (de casamento, por evento), storymaker valor, quanto ganha um storymaker (com resposta honesta) |
+
+**Próxima pesquisa:** conferir no Google Trends, manualmente, "storymaker", "cobertura em tempo real", "social media para eventos" e "videomaker mobile" (últimos 12 meses, Brasil, por estado) e registrar aqui.

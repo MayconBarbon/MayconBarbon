@@ -160,3 +160,11 @@ Narração: "Ficou com dúvida? Precisa ter experiência? Não. Precisa de câme
 - **Narração:** Gabriel (ElevenLabs), conferida por transcrição, como na VSL. Posso gerar as 10 narrações assim que os textos forem aprovados.
 - **Montagem:** posso montar os 10 vídeos no mesmo estilo da VSL v3 e dos anúncios de 15 s, assim que tiver os arquivos dos vídeos do portfólio. Instagram e Drive não baixam daqui: anexe os vídeos aqui na conversa.
 - **Versão com o fundador:** se decidir aparecer, as mesmas falas servem para gravar em uma sessão de cerca de 2 horas; a montagem troca a abertura por você falando para a câmera.
+
+---
+
+## Palavras-chave para títulos e textos (pesquisa de 05/12/2026)
+
+Termos buscados que podem entrar nos títulos e textos dos anúncios: **como ser storymaker**, **storymaker do zero**, **storymaker iniciante**, **curso de storymaker**, **cobertura de evento com celular**, **cobertura em tempo real**, **como gravar vídeo com celular**, **CapCut para iniciantes**, **Reels de eventos**, **social media para eventos**.
+
+Não usar em anúncio: "quanto ganha um storymaker", "storymaker valor" e qualquer número de cachê (política da Meta); "storymaker na prática" (marca de terceiros). "Socialmaker" sozinho atrai quem procura o aplicativo com esse nome: usar junto com "storymaker".

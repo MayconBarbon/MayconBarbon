@@ -11,6 +11,7 @@ Versão 1 · 05/12/2026 · para gravação de 07 a 09/12.
 - **[TELA: ...]** indica o que aparece na edição: slide, tela do celular, cena de apoio ou texto.
 - O roteiro funciona com **duas formas de gravar**: você na câmera, ou narração (voz do Gabriel) com slides e cenas. Ninguém diz o próprio nome; quem fala é "a equipe".
 - Nenhum evento é citado pelo nome (regra do projeto). Os casos são reais, contados de forma genérica.
+- **Toda aula usa os termos mais buscados** sobre storymaker, vídeo com celular e cobertura em tempo real (pesquisa de 05/12/2026, ver `docs/palavras-chave.md`). Use a linha "Palavras-chave da aula" no título e na descrição de cada aula na Kiwify.
 - **Toda aula tem um exemplo real**: um vídeo de cobertura que está na página de vendas ou no site, com o que destacar nele. Eu não consegui assistir a esses vídeos daqui (Instagram e Drive bloqueados), então os trechos exatos precisam ser escolhidos na edição.
 - Cada aula termina com um **exercício** e com o material de apoio que a pessoa já recebe na compra (os 2 checklists bônus) ou que pode comprar à parte.
 
@@ -29,7 +30,9 @@ Versão 1 · 05/12/2026 · para gravação de 07 a 09/12.
 
 ---
 
-## AULA 1 — O que é storymaker e o que ele entrega
+## AULA 1 — Storymaker: o que é, o que faz e como começar
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** storymaker o que é · como ser storymaker · storymaker como começar · storymaker iniciante · storymaker do zero · storymaker e videomaker · videomaker mobile · filmmaker mobile · socialmaker · cobertura de eventos em tempo real
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** a pessoa entende o que é o trabalho, o que o cliente compra e por que dá para começar com o celular.
 
@@ -41,7 +44,7 @@ Seja bem-vindo ao mini-curso do Storymaker Oficial. Nestas seis aulas, você vai
 
 Não precisa de câmera cara. Não precisa de experiência anterior. Precisa de um celular, de atenção e de vontade de praticar.
 
-Nesta primeira aula, a gente responde à pergunta mais importante: afinal, o que faz um storymaker?
+Nesta primeira aula, a gente responde às perguntas que mais aparecem nas buscas: o que é storymaker, o que ele faz e como ser storymaker começando do zero.
 
 ### Exemplo real na tela: Kokedama em 5 minutos (pequeno negócio) (~1:00)
 
@@ -61,7 +64,7 @@ Repara: não é só gravar story. Gravar cenas bonitas qualquer pessoa com celul
 
 [TELA: cenas de apoio · celular gravando na vertical num evento]
 
-Na prática, a cobertura costuma ter três entregas:
+É a chamada cobertura de eventos em tempo real. Na prática, ela costuma ter três entregas:
 
 [TELA: lista · "Stories durante o evento · Reels no fim do dia · Aftermovie depois (quando combinado)"]
 
@@ -93,7 +96,9 @@ O aplicativo montou rápido. Mas só funcionou porque as quinze cenas eram boas 
 
 [TELA: lista · "Quem pode ser storymaker: fotógrafos · videomakers · social media · quem está começando"]
 
-Por isso esse trabalho combina com perfis diferentes. Fotógrafos já têm olhar de enquadramento e luz. Videomakers dominam a câmera e só precisam pensar no celular e no tempo real. Quem trabalha com redes sociais já entende o público. E quem está começando aprende tudo isso do jeito certo desde o início.
+Por isso esse trabalho combina com perfis diferentes. Fotógrafos já têm olhar de enquadramento e luz. Videomakers dominam a câmera e só precisam pensar no celular e no tempo real: é o que muita gente chama de videomaker mobile ou filmmaker mobile. Quem trabalha com redes sociais já entende o público. E quem está começando aprende tudo isso do jeito certo desde o início.
+
+Você também vai ver o nome socialmaker: é o social media que, além de planejar o conteúdo, vai para o evento, capta e edita. Storymaker, storymaker mobile, socialmaker: os nomes mudam, a base é a mesma que você vai aprender aqui.
 
 ### Quem contrata um storymaker (extra · ~1:30)
 
@@ -141,7 +146,9 @@ Na próxima aula, a gente começa o método pelo passo que quase todo mundo pula
 
 ---
 
-## AULA 2 — Briefing: ouvir antes de gravar
+## AULA 2 — Briefing: como fazer a cobertura de um evento
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** briefing storymaker · como fazer cobertura de um evento · cobertura de eventos redes sociais · social media para eventos · storymaker evento · storymaker casamento
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** conduzir um briefing e sair dele com objetivo, canais, pessoas prioritárias, o que não pode faltar e quem aprova.
 **Material de apoio:** Checklist de pré-produção (bônus) · Modelo de briefing (à parte) · Checklist *Seu evento é amanhã* (gratuito).
@@ -152,7 +159,7 @@ Na próxima aula, a gente começa o método pelo passo que quase todo mundo pula
 
 Quer saber o que separa um storymaker profissional de alguém que só grava? Tudo começa antes do evento.
 
-Nesta aula, você vai aprender a fazer o briefing: a conversa com o cliente que define o que gravar, quem precisa aparecer e como o conteúdo vai ser publicado.
+Nesta aula, você vai aprender a fazer o briefing: a conversa com o cliente que define o que gravar, quem precisa aparecer e como o conteúdo vai ser publicado. É a resposta para uma dúvida muito comum: como fazer a cobertura de um evento sem se perder.
 
 ### Exemplo real na tela: Congresso de dois dias (CIDE 2026) (~1:00)
 
@@ -238,7 +245,7 @@ E se te chamarem hoje para um evento amanhã? Respira. Um briefing de quinze a t
 
 [TELA: "Exercício da aula 2"]
 
-O exercício: escolha um evento real, de um conhecido, ou imagine um. Faça as perguntas desta aula e preencha. No mínimo: objetivo, canal, lista A/B/C, o que não pode faltar e quem aprova.
+Seja um casamento, um evento corporativo ou a social media de um evento pequeno, o briefing é o mesmo. O exercício: escolha um evento real, de um conhecido, ou imagine um. Faça as perguntas desta aula e preencha. No mínimo: objetivo, canal, lista A/B/C, o que não pode faltar e quem aprova.
 
 Use o checklist de pré-produção que veio de bônus para conferir se não esqueceu nada.
 
@@ -248,7 +255,9 @@ Na próxima aula, a gente pega essas respostas e transforma numa sequência de s
 
 ---
 
-## AULA 3 — Olhar e sequência que conta uma história
+## AULA 3 — Stories e Reels de evento que contam uma história
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** reels de eventos · storymaker dicas · cobertura de eventos redes sociais · stories de evento · storymaker 15 anos · storymaker igreja
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** montar uma sequência de stories com começo, meio e fim, variando planos.
 
@@ -256,7 +265,7 @@ Na próxima aula, a gente pega essas respostas e transforma numa sequência de s
 
 [TELA: "Aula 3 · Olhar e sequência"]
 
-Você já viu stories de evento que são só uma coleção de imagens bonitas, sem ligação nenhuma? Nesta aula, você vai aprender a fazer o contrário: uma sequência em que cada imagem dá contexto para a próxima.
+Você já viu stories de evento que são só uma coleção de imagens bonitas, sem ligação nenhuma? Nesta aula, você vai aprender a fazer o contrário: uma sequência em que cada imagem dá contexto para a próxima. São as dicas de storymaker que mais fazem diferença nos stories e nos Reels de evento.
 
 ### Exemplo real na tela: Aniversário infantil · cobertura mobile (~1:00)
 
@@ -306,7 +315,7 @@ A regra é intercalar.
 
 [TELA: exemplo errado (aberto + aberto + aberto) × certo (aberto + médio + detalhe)]
 
-Uma cena mostra o salão. A próxima, as pessoas chegando. A seguinte, o brinde ou uma comida de perto. Essa variação faz o vídeo respirar e deixa a sequência fácil de acompanhar. E uma dica: depois de um fechado, vale um fechado de outro assunto, para não ficar repetitivo.
+Uma cena mostra o salão. A próxima, as pessoas chegando. A seguinte, o brinde ou uma comida de perto. Essa variação faz o vídeo respirar e deixa a sequência fácil de acompanhar, tanto nos stories quanto nos Reels de evento. E uma dica: depois de um fechado, vale um fechado de outro assunto, para não ficar repetitivo.
 
 ### Exemplo: festa de 15 anos em três capítulos (extra · ~1:30)
 
@@ -362,7 +371,9 @@ Na próxima aula, a gente fala de captação: vertical, áudio e o que fazer qua
 
 ---
 
-## AULA 4 — Captação: vertical, áudio e imprevistos
+## AULA 4 — Como gravar vídeo com celular: kit, microfone e imprevistos
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** como gravar vídeo com celular · kit para gravar vídeo com celular · kit storymaker · kit videomaker mobile · microfone para celular · microfone de lapela para celular · microfone para celular sem fio · filmmaker celular
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** montar o kit, captar com segurança, garantir o áudio e reagir a imprevistos sem perder a história.
 **Material de apoio:** Checklist de áudio (bônus) · Checklist de pré-produção (bônus) · Checklist de cobertura (à parte).
@@ -371,13 +382,13 @@ Na próxima aula, a gente fala de captação: vertical, áudio e o que fazer qua
 
 [TELA: "Aula 4 · Captação"]
 
-Você planejou, sabe a sequência. Agora é hora de gravar. Nesta aula: o kit para começar, como gravar na vertical, por que o áudio precisa de backup e o que fazer quando o evento muda.
+Você planejou, sabe a sequência. Agora é hora de gravar. Nesta aula: como gravar vídeo com celular, o kit para começar, o microfone, por que o áudio precisa de backup e o que fazer quando o evento muda.
 
 ### O kit para começar (0:45–2:30)
 
 [TELA: kit simples na mesa · "Celular · power bank · cabo e carregador · microfone · estabilizador (se tiver)"]
 
-Para começar, qualquer celular serve. Estabilizador e microfone ajudam e são baratos.
+Muita gente pesquisa "kit para gravar vídeo com celular" antes de qualquer coisa. A verdade: para começar, qualquer celular serve. Estabilizador e microfone ajudam e são baratos.
 
 O que não pode faltar: celular carregado e com memória livre, power bank carregado, cabo e carregador, microfone testado e o aplicativo de edição atualizado.
 
@@ -413,7 +424,7 @@ A regra da nossa equipe é a redundância: se é uma câmera, leve duas; se é u
 
 [TELA: "Fonte principal: microfone em quem fala · Backup: gravador na mesa de som ou num ponto seguro"]
 
-A **fonte principal** pode ser um microfone de lapela em quem vai falar. O **backup** pode ser um gravador ligado à saída da mesa de som ou posicionado num ponto seguro.
+A **fonte principal** pode ser um microfone de lapela para celular, com fio ou sem fio, em quem vai falar. O **backup** pode ser um gravador ligado à saída da mesa de som ou posicionado num ponto seguro.
 
 Mas atenção: converse antes com o técnico de som. Nada de ligar na mesa sem combinar. Em igreja, siga as regras de quem cuida do espaço.
 
@@ -477,7 +488,9 @@ Na próxima aula, a gente edita e entrega no mesmo dia.
 
 ---
 
-## AULA 5 — Edição e entrega no mesmo dia
+## AULA 5 — Como editar vídeo no celular: CapCut e Reels no mesmo dia
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** como editar vídeo no celular · CapCut para iniciantes · curso de CapCut · como fazer Reels no Instagram · Reels de eventos · storymaker edição · cobertura em tempo real · cobertura de stories em tempo real
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** editar rápido no celular, publicar no fluxo combinado e fechar o Reels final com legenda.
 **Material de apoio:** Checklist de pós-produção (à parte).
@@ -486,7 +499,7 @@ Na próxima aula, a gente edita e entrega no mesmo dia.
 
 [TELA: "Aula 5 · Edição e entrega"]
 
-A cobertura só vale se a história chegar às pessoas no tempo certo. Nesta aula, você vai aprender a editar no ritmo do evento, publicar no fluxo combinado e fechar o dia com um Reels pronto.
+A cobertura só vale se a história chegar às pessoas no tempo certo. Nesta aula, você vai aprender como editar vídeo no celular no ritmo do evento, publicar no fluxo combinado e fechar o dia com um Reels pronto. Se você nunca abriu o CapCut, fique tranquilo: aqui é CapCut para iniciantes, sem complicação.
 
 ### Exemplo real na tela: Workshop de dois dias (gravado e editado no mesmo dia) (~1:00)
 
@@ -498,7 +511,7 @@ Este é um workshop de dois dias, gravado e editado no mesmo dia. Repara no ritm
 
 [TELA: tela do CapCut ou dos modelos do Instagram]
 
-Você pode editar no CapCut, que tem modo automático e modelos prontos, ou nos modelos do próprio Instagram. As duas formas funcionam.
+Você pode editar no CapCut, que tem modo automático e modelos prontos, ou fazer o Reels direto no Instagram, usando os modelos do próprio aplicativo. As duas formas funcionam.
 
 Mas lembra do assistente das quinze cenas? O editor automático montou em segundos porque as cenas eram boas e variadas. A ferramenta não escolhe por você. Ela trabalha com o que você captou e com a ordem que você pensou.
 
@@ -506,7 +519,7 @@ Mas lembra do assistente das quinze cenas? O editor automático montou em segund
 
 [TELA: gravação de tela · importar cenas → ordenar → cortar → texto → exportar 9:16]
 
-Durante o evento, faça edições curtas, de uns trinta segundos, por bloco da sequência.
+É isso que faz a cobertura de stories em tempo real funcionar: durante o evento, faça edições curtas, de uns trinta segundos, por bloco da sequência.
 
 O passo a passo é simples:
 
@@ -584,7 +597,9 @@ Na última aula, a gente fala do primeiro trabalho, de quanto cobrar e de como a
 
 ---
 
-## AULA 6 — Do primeiro trabalho à proposta
+## AULA 6 — Quanto cobra um storymaker: primeiro trabalho e proposta
+
+**Palavras-chave da aula (pesquisa de 05/12/2026):** quanto cobra um storymaker · quanto cobra um storymaker de casamento · quanto cobra um storymaker por evento · storymaker valor · videomaker mobile quanto cobrar · quanto ganha um storymaker
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** começar pequeno com segurança, calcular o tempo real do trabalho e montar uma proposta de uma página.
 **Material de apoio:** Planilha de custos e horas e Modelo de contrato (no Kit Lançamento ou à parte).
@@ -593,7 +608,7 @@ Na última aula, a gente fala do primeiro trabalho, de quanto cobrar e de como a
 
 [TELA: "Aula 6 · Do primeiro trabalho à proposta"]
 
-Você já sabe planejar, captar e editar. Agora, a pergunta que todo mundo faz: por onde começar a atender, e quanto cobrar?
+Você já sabe planejar, captar e editar. Agora, a pergunta que todo mundo faz, e que é uma das mais buscadas sobre o assunto: quanto cobra um storymaker? E por onde começar a atender?
 
 Vou ser honesto desde já: esta aula não promete renda. Ela mostra como pensar o trabalho inteiro, para você apresentar o seu serviço com clareza.
 
@@ -649,7 +664,7 @@ E dois combinados que evitam prejuízo: sinal antes do evento e hora extra combi
 
 [TELA: "Caso real de uma pessoa da equipe · não é promessa"]
 
-Um caso real: no início, um integrante da nossa equipe cobrava cento e cinquenta reais por trabalho. Com prática, estudo e melhorando a edição, passou a contar histórias com mais intenção, e o cachê chegou a quinhentos.
+E quanto ganha um storymaker? A resposta honesta: depende do evento, da cidade, das horas, da equipe e do que você entrega. Não existe tabela única, nem para storymaker de casamento, nem por evento. Um caso real: no início, um integrante da nossa equipe cobrava cento e cinquenta reais por trabalho. Com prática, estudo e melhorando a edição, passou a contar histórias com mais intenção, e o cachê chegou a quinhentos.
 
 Esse é o percurso de uma pessoa. Não é promessa nem tabela de mercado: cada trabalho, cliente, cidade e profissional tem sua realidade. O que o caso mostra é que o valor percebido vem do que você entrega e de como você explica o seu processo.
 
