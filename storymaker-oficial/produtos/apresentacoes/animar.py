@@ -57,6 +57,9 @@ def timing(groups, sp_ids):
 
 
 def process(xml):
+    # pptxgenjs grava um <a:pPr> no meio do parágrafo quando um item com marcador mistura
+    # negrito e texto normal; esse pPr extra apaga o marcador. Remove só os que vêm depois de um run.
+    xml = re.sub(r'(</a:r>)<a:pPr\b[^>]*?(?:/>|>.*?</a:pPr>)', r'\1', xml)
     if "<p:transition" not in xml:
         xml = xml.replace("</p:clrMapOvr>", "</p:clrMapOvr>" + TRANS, 1)
     if "<p:timing" in xml:

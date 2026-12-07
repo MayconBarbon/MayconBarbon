@@ -6,7 +6,7 @@
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
-const { build } = require("./build.js");
+const { build, duracao } = require("./build.js");
 
 const HERE = __dirname;
 const ASSETS = process.env.SM_ASSETS || path.join(HERE, "assets");
@@ -72,7 +72,7 @@ async function htmlParaPdf(html, out) {
 
 function roteiro(L, nome) {
   const m = L.meta; let total = 0;
-  const md = [`# Roteiro de gravação — ${m.rotulo}: ${m.titulo}`, "", `Apresentação: \`${nome}.pptx\` · ${L.slides.length} slides · ${m.duracao || ""}`, "", "Método desenvolvido pela DocMe Comunicação.", ""];
+  const md = [`# Roteiro de gravação — ${m.rotulo}: ${m.titulo}`, "", `Apresentação: \`${nome}.pptx\` · ${L.slides.length} slides · ${duracao(L).texto}`, "", "Método desenvolvido pela DocMe Comunicação.", ""];
   const html = [];
   L.slides.forEach((s, i) => {
     const n = s.notes || {}; total += seg(n.tempo);
@@ -92,7 +92,7 @@ function roteiro(L, nome) {
     .tela{background:#fdf1ea;padding:4pt 8pt;border-radius:4pt;margin:4pt 0}
     dl{display:grid;grid-template-columns:120pt 1fr;gap:3pt 10pt;margin:4pt 0}dt{font-weight:700;color:#6e6d73}dd{margin:0}
     footer{color:#6e6d73;font-size:9pt;margin-top:14pt}</style>
-    <h1>Roteiro de gravação · <b>${esc(m.rotulo)}</b></h1><p class="meta">${esc(m.titulo)} · ${L.slides.length} slides · ${esc(m.duracao || "")} · tempo somado das notas: ${fmt(total)}</p>
+    <h1>Roteiro de gravação · <b>${esc(m.rotulo)}</b></h1><p class="meta">${esc(m.titulo)} · ${L.slides.length} slides · ${esc(duracao(L).texto)} · tempo somado das notas: ${fmt(total)}</p>
     ${html.join("")}<footer>Método desenvolvido pela DocMe Comunicação.</footer></html>`;
   return { md: md.join("\n"), html: doc, total };
 }

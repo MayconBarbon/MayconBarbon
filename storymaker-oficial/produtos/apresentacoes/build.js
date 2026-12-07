@@ -160,6 +160,16 @@ function notesText(n, s) {
   return L.join("\n\n");
 }
 
+// ---------- duração: soma do "tempo" das notas ----------
+function segundos(t) { // "40 s", "1 min", "1 min 30 s", "1min30"
+  if (!t) return 0; let x = 0; const m = /(\d+)\s*min/.exec(t), k = /(\d+)\s*s\b/.exec(t), r = /min\s*(\d+)(?!\s*s)/.exec(t);
+  if (m) x += 60 * +m[1]; if (k) x += +k[1]; else if (r) x += +r[1]; return x;
+}
+function duracao(L) { // o texto da capa passa a usar o tempo somado das notas
+  const tot = L.slides.reduce((a, s) => a + segundos(s.notes && s.notes.tempo), 0), min = Math.round(tot / 60);
+  return { tot, min, texto: (L.meta.duracao || "").replace(/cerca de \d+ minutos/, `cerca de ${min} minutos`) };
+}
+
 // ---------- montagem ----------
 async function build(lessonFile, out) {
   const L = require(path.resolve(lessonFile));
@@ -205,7 +215,7 @@ async function build(lessonFile, out) {
         sl.addText(runs(s.title), o({}, { x: M - 0.05, y: 2.2, w: W - 2 * M, h: 3.3, fontFace: F.head, fontSize: s.titleSize || 88, bold: true, color: C.grafite, margin: 0, valign: "middle", lineSpacingMultiple: 0.88 }));
         sl.addText(s.subtitle || "", o(T.body, { x: M, y: 5.65, w: 8.5, h: 0.7, fontSize: 18, color: C.muted }));
         sl.addText("Método desenvolvido pela DocMe Comunicação", o(T.small, { x: M, y: H - 0.65, w: 6, h: 0.3, fontSize: 10 }));
-        sl.addText(meta.duracao || "", o(T.small, { x: W - M - 4, y: H - 0.65, w: 4, h: 0.3, fontSize: 10, align: "right" }));
+        sl.addText(duracao(L).texto, o(T.small, { x: W - M - 4, y: H - 0.65, w: 4, h: 0.3, fontSize: 10, align: "right" }));
         break;
       }
       case "declaracao": { // frase grande + imagem opcional (celular ou foto)
@@ -491,8 +501,10 @@ async function build(lessonFile, out) {
           const hl = s.destaque && s.destaque.includes(i);
           sl.addShape(pres.shapes.OVAL, { x: x - 0.17, y: y - 0.17, w: 0.34, h: 0.34, fill: { color: hl ? C.laranja : C.branco }, line: { color: C.laranja, width: 2 }, ...R(i + 1) });
           const tw = Math.min(2.0, (x1 - x0) / (n - 1) - 0.05);
-          sl.addText(it.titulo, o({}, { x: x - tw / 2, y: y - 1.0, w: tw, h: 0.7, fontFace: F.head, fontSize: 13, bold: true, color: hl ? C.laranja : C.grafite, align: "center", valign: "bottom", margin: 0, ...R(i + 1) }));
-          if (it.texto) sl.addText(runs(it.texto), o(T.small, { x: x - tw / 2, y: y + 0.35, w: tw, h: 1.0, fontSize: 11, align: "center", ...R(i + 1) }));
+          const tx = Math.max(M, Math.min(x - tw / 2, W - M - tw)); // nas pontas, o texto não passa da margem
+          const al = tx > x - tw / 2 + 0.01 ? "left" : tx < x - tw / 2 - 0.01 ? "right" : "center";
+          sl.addText(it.titulo, o({}, { x: tx, y: y - 1.0, w: tw, h: 0.7, fontFace: F.head, fontSize: 13, bold: true, color: hl ? C.laranja : C.grafite, align: al, valign: "bottom", margin: 0, ...R(i + 1) }));
+          if (it.texto) sl.addText(runs(it.texto), o(T.small, { x: tx, y: y + 0.35, w: tw, h: 1.0, fontSize: 11, align: al, ...R(i + 1) }));
         }
         if (s.legenda) sl.addText(runs(s.legenda), o(T.body, { x: M, y: 5.35, w: W - 2 * M, h: 0.9, fontSize: 16 }));
         break;
@@ -557,4 +569,4 @@ async function build(lessonFile, out) {
 if (require.main === module) {
   build(process.argv[2], process.argv[3]).then(r => console.log("ok", process.argv[3], r.slides, "slides")).catch(e => { console.error(e); process.exit(1); });
 }
-module.exports = { build };
+module.exports = { build, duracao, segundos };
