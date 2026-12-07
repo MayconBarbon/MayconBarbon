@@ -501,10 +501,11 @@ async function build(lessonFile, out) {
           const hl = s.destaque && s.destaque.includes(i);
           sl.addShape(pres.shapes.OVAL, { x: x - 0.17, y: y - 0.17, w: 0.34, h: 0.34, fill: { color: hl ? C.laranja : C.branco }, line: { color: C.laranja, width: 2 }, ...R(i + 1) });
           const tw = Math.min(2.0, (x1 - x0) / (n - 1) - 0.05);
-          const tx = Math.max(M, Math.min(x - tw / 2, W - M - tw)); // nas pontas, o texto não passa da margem
-          const al = tx > x - tw / 2 + 0.01 ? "left" : tx < x - tw / 2 - 0.01 ? "right" : "center";
-          sl.addText(it.titulo, o({}, { x: tx, y: y - 1.0, w: tw, h: 0.7, fontFace: F.head, fontSize: 13, bold: true, color: hl ? C.laranja : C.grafite, align: al, valign: "bottom", margin: 0, ...R(i + 1) }));
-          if (it.texto) sl.addText(runs(it.texto), o(T.small, { x: tx, y: y + 0.35, w: tw, h: 1.0, fontSize: 11, align: al, ...R(i + 1) }));
+          // nas pontas a caixa encolhe até a margem (não invade a vizinha nem passa da borda)
+          const lft = Math.max(M, x - tw / 2), rgt = Math.min(W - M, x + tw / 2), tx = lft, tww = rgt - lft;
+          const al = lft > x - tw / 2 + 0.01 ? "left" : rgt < x + tw / 2 - 0.01 ? "right" : "center";
+          sl.addText(it.titulo, o({}, { x: tx, y: y - 1.0, w: tww, h: 0.7, fontFace: F.head, fontSize: 13, bold: true, color: hl ? C.laranja : C.grafite, align: al, valign: "bottom", margin: 0, ...R(i + 1) }));
+          if (it.texto) sl.addText(runs(it.texto), o(T.small, { x: tx, y: y + 0.35, w: tww, h: 1.0, fontSize: n > 6 ? 10 : 11, align: al, ...R(i + 1) }));
         }
         if (s.legenda) sl.addText(runs(s.legenda), o(T.body, { x: M, y: 5.35, w: W - 2 * M, h: 0.9, fontSize: 16 }));
         break;

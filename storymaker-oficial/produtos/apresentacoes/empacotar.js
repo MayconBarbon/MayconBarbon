@@ -41,7 +41,7 @@ function slideTitulo(s) {
 function midia(s) { // o que aparece na tela, para o roteiro
   const out = [];
   if (s.video) out.push(`Vídeo embutido: ${s.video}.mp4${s.fonte ? ` — ${s.fonte.titulo} (${s.fonte.detalhe})` : ""}`);
-  else if (s.frame) out.push(`Imagem: ${s.frame}${s.fonte ? ` — ${s.fonte.titulo} (${s.fonte.detalhe})` : ""}`);
+  else if (s.frame) out.push(`Imagem: frames/${nomeCopia(path.basename(s.frame))}${s.fonte ? ` — ${s.fonte.titulo} (${s.fonte.detalhe})` : ""}`);
   if (s.frames) out.push("Frames: " + s.frames.map(f => `${f.label || ""} ${f.tc ? "(" + f.tc + ")" : ""}`.trim()).join(" · ") + (s.fonte ? ` — ${s.fonte}` : ""));
   if (s.type === "material") out.push(`Material: ${s.nome} — ${s.onde} [${s.selo}]`);
   if (s.type === "pagina") out.push(`Página na tela: ${s.rodape || s.pagina}`);
@@ -108,7 +108,7 @@ function materiais(L, nome) {
   lin.push("", "## Vídeos e frames", "", "| Slide | O que é | Arquivo e minutagem | Link do vídeo completo |", "|---|---|---|---|");
   for (const s of vids) {
     const i = L.slides.indexOf(s) + 1;
-    if (s.video || s.frame) lin.push(`| ${i} | ${s.fonte ? s.fonte.titulo : limpa(s.title)} | ${s.video ? `videos/${s.video}.mp4 · ` : ""}${s.fonte ? s.fonte.detalhe : s.frame} | ${(s.fonte && s.fonte.link) || "—"} |`);
+    if (s.video || s.frame) lin.push(`| ${i} | ${s.fonte ? s.fonte.titulo : limpa(s.title)} | ${s.video ? `videos/${s.video}.mp4 · ` : ""}${s.fonte ? s.fonte.detalhe : "frames/" + nomeCopia(path.basename(s.frame))} | ${(s.fonte && s.fonte.link) || "—"} |`);
     if (s.frames) lin.push(`| ${i} | ${limpa(s.title)} | ${s.frames.map(f => `${path.basename(f.src)} (${f.tc || "—"})`).join(", ")}${s.fonte ? " · " + s.fonte : ""} | — |`);
   }
   for (const s of L.slides) if (s.image && /^frames\//.test(s.image.src)) lin.push(`| ${L.slides.indexOf(s) + 1} | ${limpa(s.title || s.text)} | ${s.image.caption || s.image.src} | — |`);

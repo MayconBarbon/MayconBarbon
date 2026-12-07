@@ -1,0 +1,276 @@
+{
+ "frames": {
+  "wk-0003": {
+   "video": "workshop",
+   "t": 3,
+   "tc": "00:03",
+   "desc": "Sala do workshop, plano aberto"
+  },
+  "wk-0012": {
+   "video": "workshop",
+   "t": 12,
+   "tc": "00:12",
+   "desc": "Detalhe: material na mesa"
+  },
+  "wk-0015": {
+   "video": "workshop",
+   "t": 15,
+   "tc": "00:15",
+   "desc": "Grupo na mesa (plano médio)"
+  },
+  "wk-0030": {
+   "video": "workshop",
+   "t": 30,
+   "tc": "00:30",
+   "desc": "Fala de uma participante"
+  },
+  "wk-0036": {
+   "video": "workshop",
+   "t": 36,
+   "tc": "00:36",
+   "desc": "Demonstração com tablet"
+  },
+  "wk-0039": {
+   "video": "workshop",
+   "t": 39,
+   "tc": "00:39",
+   "desc": "Participante anotando"
+  },
+  "wk-0042": {
+   "video": "workshop",
+   "t": 42,
+   "tc": "00:42",
+   "desc": "Detalhe: material da dinâmica"
+  },
+  "wk-0057": {
+   "video": "workshop",
+   "t": 57,
+   "tc": "00:57",
+   "desc": "Depoimento de participante"
+  },
+  "wk-0124": {
+   "video": "workshop",
+   "t": 84,
+   "tc": "01:24",
+   "desc": "Depoimento de participantes em dupla"
+  },
+  "wk-0203": {
+   "video": "workshop",
+   "t": 123,
+   "tc": "02:03",
+   "desc": "Sala inteira, plano aberto"
+  },
+  "wk-0245": {
+   "video": "workshop",
+   "t": 165,
+   "tc": "02:45",
+   "desc": "Fala final da palestrante"
+  },
+  "lv-0002": {
+   "video": "lancamento-livro",
+   "t": 2,
+   "tc": "00:02",
+   "desc": "Autora com o livro (plano médio)"
+  },
+  "lv-0004": {
+   "video": "lancamento-livro",
+   "t": 4,
+   "tc": "00:04",
+   "desc": "Detalhe: os livros"
+  },
+  "lv-0006": {
+   "video": "lancamento-livro",
+   "t": 6,
+   "tc": "00:06",
+   "desc": "Atração: músico ao piano"
+  },
+  "lv-0008": {
+   "video": "lancamento-livro",
+   "t": 8,
+   "tc": "00:08",
+   "desc": "Emoção: abraço na chegada"
+  },
+  "lv-0016": {
+   "video": "lancamento-livro",
+   "t": 16,
+   "tc": "00:16",
+   "desc": "Detalhe: leitura do livro"
+  },
+  "lv-0034": {
+   "video": "lancamento-livro",
+   "t": 34,
+   "tc": "00:34",
+   "desc": "Fala ao microfone"
+  },
+  "lv-0040": {
+   "video": "lancamento-livro",
+   "t": 40,
+   "tc": "00:40",
+   "desc": "Depoimento da autora com lapela"
+  },
+  "lv-0050": {
+   "video": "lancamento-livro",
+   "t": 50,
+   "tc": "00:50",
+   "desc": "Duas falas no palco, microfone de mão"
+  },
+  "lv-0056": {
+   "video": "lancamento-livro",
+   "t": 56,
+   "tc": "00:56",
+   "desc": "Palco e plateia, plano aberto"
+  },
+  "lv-0072": {
+   "video": "lancamento-livro",
+   "t": 72,
+   "tc": "01:12",
+   "desc": "Convidados no salão, plano aberto"
+  },
+  "lv-0076": {
+   "video": "lancamento-livro",
+   "t": 76,
+   "tc": "01:16",
+   "desc": "Detalhe: dedicatória"
+  },
+  "lv-0084": {
+   "video": "lancamento-livro",
+   "t": 84,
+   "tc": "01:24",
+   "desc": "Encerramento: foto com convidadas"
+  },
+  "an-0006": {
+   "video": "aniversario",
+   "t": 6,
+   "tc": "00:06",
+   "desc": "Depoimento da mãe"
+  },
+  "an-0021": {
+   "video": "aniversario",
+   "t": 21,
+   "tc": "00:21",
+   "desc": "O lugar: ambientação com neon"
+  },
+  "an-0039": {
+   "video": "aniversario",
+   "t": 39,
+   "tc": "00:39",
+   "desc": "Atração: brinquedos"
+  },
+  "an-0045": {
+   "video": "aniversario",
+   "t": 45,
+   "tc": "00:45",
+   "desc": "Depoimento da avó"
+  },
+  "an-0130": {
+   "video": "aniversario",
+   "t": 90,
+   "tc": "01:30",
+   "desc": "Depoimento do pai"
+  },
+  "an-0224": {
+   "video": "aniversario",
+   "t": 144,
+   "tc": "02:24",
+   "desc": "Detalhe: doces"
+  },
+  "an-0230": {
+   "video": "aniversario",
+   "t": 150,
+   "tc": "02:30",
+   "desc": "Pessoas: família reunida"
+  },
+  "an-0232": {
+   "video": "aniversario",
+   "t": 152,
+   "tc": "02:32",
+   "desc": "Momento principal: parabéns (criança: uso só com autorização)"
+  },
+  "sa-0000": {
+   "video": "salao",
+   "t": 0,
+   "tc": "00:00",
+   "desc": "Abertura: atendimento no salão"
+  },
+  "sa-0002": {
+   "video": "salao",
+   "t": 2,
+   "tc": "00:02",
+   "desc": "Texto na tela: o serviço"
+  },
+  "sa-0005": {
+   "video": "salao",
+   "t": 5,
+   "tc": "00:05",
+   "desc": "Detalhe: ferramenta"
+  },
+  "sa-0014": {
+   "video": "salao",
+   "t": 14,
+   "tc": "00:14",
+   "desc": "Plano fechado: esmalte"
+  },
+  "sa-0016": {
+   "video": "salao",
+   "t": 16,
+   "tc": "00:16",
+   "desc": "Assinatura do salão no fim"
+  },
+  "sa-0003": {
+   "video": "salao",
+   "t": 3,
+   "tc": "00:03",
+   "desc": "Profissional sorrindo + texto do serviço"
+  },
+  "sa-0007": {
+   "video": "salao",
+   "t": 7,
+   "tc": "00:07",
+   "desc": "Atendimento (plano médio das mãos)"
+  },
+  "sa-0012": {
+   "video": "salao",
+   "t": 12,
+   "tc": "00:12",
+   "desc": "Detalhe técnico: ferramenta na cutícula"
+  },
+  "sa-0015": {
+   "video": "salao",
+   "t": 15,
+   "tc": "00:15",
+   "desc": "Resultado: mão pronta"
+  },
+  "sa-0021": {
+   "video": "salao",
+   "t": 21,
+   "tc": "00:21",
+   "desc": "Chamada final: Reserve já seu horário"
+  }
+ },
+ "clips": {
+  "clip-workshop": {
+   "video": "workshop",
+   "start": "00:24",
+   "end": "00:44",
+   "desc": "Workshop: depoimento, detalhes e grupo"
+  },
+  "clip-lancamento": {
+   "video": "lancamento-livro",
+   "start": "00:34",
+   "end": "00:52",
+   "desc": "Lançamento: falas ao microfone e depoimento com lapela"
+  },
+  "clip-aniversario": {
+   "video": "aniversario",
+   "start": "02:21",
+   "end": "02:41",
+   "desc": "Aniversário: decoração, doces, parabéns e família"
+  },
+  "clip-salao": {
+   "video": "salao",
+   "start": "00:00",
+   "end": "00:22",
+   "desc": "Salão: vídeo completo de unhas"
+  }
+ }
+}
