@@ -8,38 +8,42 @@ Este é o padrão de todas as apresentações do curso Storymaker Oficial. Méto
 |---|---|
 | `Template mestre — Storymaker Oficial.pptx` | O template editável: paleta, tipografia, regras e um exemplo de cada modelo de slide (capa, objetivos, cards, equação, fluxo, linha do tempo, comparação, vídeo no celular, sequência de frames, estudo de caso, material, página com zoom, artigos, tabela, números, galeria, citação, exercício, resumo, encerramento). Cada slide tem nas notas como usar o modelo. |
 | `Template mestre — Storymaker Oficial.pdf` | O mesmo template em PDF, para consulta rápida (é o guia de identidade visual). |
-| `Fontes/` | Sora (títulos) e Inter (texto). |
+| `Fontes/` | Poppins (títulos) e Public Sans (texto), as mesmas fontes da apresentação da DocMe. |
 
 ## Formato
 
 - 16:9, Full HD (13,33 × 7,5 polegadas; exporta em 1920 × 1080).
-- Fundo branco. Sem fundos escuros e sem degradês.
-- Logo Storymaker Oficial no canto superior direito, identificação da aula no canto superior esquerdo, número do slide no canto inferior direito e a assinatura "Método desenvolvido pela DocMe Comunicação" no rodapé. Tudo isso está no layout: não precisa repetir em cada slide.
+- **Visual da apresentação da DocMe, com a logo do Storymaker Oficial:** fundo escuro com textura de tecido, arcos finos laranja e branco no canto, títulos em maiúsculas com uma parte em laranja e outra em branco.
+- Três layouts: **capa** (arcos grandes no canto superior esquerdo, logo no canto superior direito), **conteúdo** (arcos pequenos no canto superior direito) e **laranja** (frase de impacto, título grande em branco).
+- No layout de conteúdo: identificação da aula no canto superior esquerdo, logo Storymaker Oficial no rodapé à esquerda, assinatura "Método desenvolvido pela DocMe Comunicação" e número do slide no rodapé à direita. Tudo isso está no layout: não precisa repetir em cada slide.
+- Cartões no estilo da DocMe: retângulo escuro com um fio laranja no topo. O cartão em destaque é laranja escuro com texto branco.
 
 ## Cores
 
 | Cor | Código | Uso |
 |---|---|---|
-| Laranja | `#E7570C` | Cor principal: destaques, números, ícones. Títulos grandes sobre laranja em branco. |
-| Laranja escuro | `#C2410C` | Fundo para texto branco pequeno (selos, etiquetas, etapa destacada, cabeçalho de tabela). |
-| Terracota | `#9A3412` | Caixa do exercício. |
-| Grafite | `#2B2A30` | Todo o texto. Nunca preto. |
-| Creme | `#FDF1EA` | Cartão de resultado, estratégia, boa prática. |
-| Cinza claro | `#F4F3F1` | Cartões e caixas neutras. |
+| Fundo | `#1B1A1F` | Fundo de todos os slides (com textura). Só fundo, nunca letra. |
+| Cartão | `#26252B` | Cartões e caixas, com fio laranja no topo. |
+| Laranja | `#E7570C` | Cor principal: destaques, números, ícones, arcos e o slide de frase. |
+| Laranja escuro | `#C2410C` | Cartão em destaque, selos, etiquetas e cabeçalho de tabela, com texto branco. |
+| Terracota | `#9A3412` | Caixa do exercício, com texto branco. |
+| Branco | `#FFFFFF` | Títulos e texto sobre o fundo escuro; títulos grandes sobre o laranja. |
 
-Texto pequeno sobre o laranja `#E7570C`: grafite escuro `#1F1E24`. O `#1B1A1F` só aparece como fundo (o celular ilustrado).
+Texto pequeno sobre o laranja `#E7570C`: grafite escuro `#1F1E24`. Letras nunca pretas.
 
 ## Tipografia
 
-- **Sora** (600, 700, 800): capa (88 pt), títulos (32 pt), destaques e números.
-- **Inter** (regular a bold): texto (16 pt), sobretítulos em caixa alta (10 pt, espaçados) e legendas.
+- **Poppins ExtraBold** em maiúsculas: capa, títulos (30 pt, diminui até caber em duas linhas), números e frase de impacto.
+- **Poppins Bold:** títulos de cartões e frases de abertura.
+- **Public Sans** (regular a bold): texto (16 pt), sobretítulos em caixa alta laranja (10 pt, espaçados) e legendas.
+- A logo Storymaker Oficial entra como imagem (versão com "Storymaker" em branco para o fundo escuro): não depende de fonte instalada.
 
 ### Instalar as fontes
 
 - **Windows:** abra cada arquivo da pasta `Fontes` e clique em "Instalar" (ou selecione todos, botão direito, "Instalar para todos os usuários").
 - **Mac:** abra cada arquivo e clique em "Instalar fonte" (Catálogo de Fontes).
 - Depois feche e abra o PowerPoint de novo. Sem as fontes instaladas, o PowerPoint troca por outra e o texto pode mudar de tamanho.
-- Sora e Inter são fontes livres (SIL Open Font License 1.1), as mesmas do Google Fonts.
+- Poppins e Public Sans são fontes livres (SIL Open Font License 1.1), as mesmas do Google Fonts.
 
 ## Animações
 
@@ -54,7 +58,7 @@ Texto pequeno sobre o laranja `#E7570C`: grafite escuro `#1F1E24`. O `#1B1A1F` s
 
 ## Google Slides e Canva
 
-- **Google Slides:** suba o `.pptx` no Google Drive e abra com o Google Slides. Sora e Inter já existem no Google Slides. Confira os vídeos: o Google Slides costuma não manter vídeo embutido de PPTX; nesse caso, insira o vídeo pelo Drive (os arquivos estão na pasta `videos/` de cada aula). As animações por clique podem mudar.
+- **Google Slides:** suba o `.pptx` no Google Drive e abra com o Google Slides. Poppins e Public Sans já existem no Google Slides. Confira os vídeos: o Google Slides costuma não manter vídeo embutido de PPTX; nesse caso, insira o vídeo pelo Drive (os arquivos estão na pasta `videos/` de cada aula). As animações por clique podem mudar.
 - **Canva:** o Canva importa PPTX (arraste o arquivo para a página inicial). A importação pode trocar fontes, perder animações e vídeos: revise slide a slide antes de usar. Por isso a versão de referência continua sendo o PPTX.
 
 ## Como editar ou criar uma aula nova

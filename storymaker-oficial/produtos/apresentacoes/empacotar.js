@@ -84,11 +84,11 @@ function roteiro(L, nome) {
   });
   md.splice(4, 0, `Tempo somado das notas: **${fmt(total)}**`, "");
   const doc = `<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
-    body{font-family:Inter,sans-serif;color:#2b2a30;font-size:10.5pt;line-height:1.45}
-    h1{font-family:Sora,sans-serif;font-size:20pt;margin:0 0 4pt}h1 b{color:#e7570c}
+    body{font-family:"Public Sans",sans-serif;color:#2b2a30;font-size:10.5pt;line-height:1.45}
+    h1{font-family:Poppins,sans-serif;font-size:20pt;margin:0 0 4pt}h1 b{color:#e7570c}
     .meta{color:#6e6d73;margin:0 0 14pt}
     section{break-inside:avoid;border-top:1px solid #e7e5e1;padding:8pt 0}
-    h2{font-family:Sora,sans-serif;font-size:12.5pt;margin:0 0 4pt}h2 span{color:#e7570c;margin-right:8pt}
+    h2{font-family:Poppins,sans-serif;font-size:12.5pt;margin:0 0 4pt}h2 span{color:#e7570c;margin-right:8pt}
     .tela{background:#fdf1ea;padding:4pt 8pt;border-radius:4pt;margin:4pt 0}
     dl{display:grid;grid-template-columns:120pt 1fr;gap:3pt 10pt;margin:4pt 0}dt{font-weight:700;color:#6e6d73}dd{margin:0}
     footer{color:#6e6d73;font-size:9pt;margin-top:14pt}</style>

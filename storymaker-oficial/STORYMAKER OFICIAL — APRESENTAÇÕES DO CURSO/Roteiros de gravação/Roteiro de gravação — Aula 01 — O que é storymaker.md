@@ -44,7 +44,7 @@ Método desenvolvido pela DocMe Comunicação.
 
 ## Slide 6 — Cinco minutos de conversa, poucas cenas e entrega na hora
 
-- **Na tela:** Imagem: img/artesa-flor-cachepo.jpg — Vídeo: Kokedama em 5 minutos (pequeno negócio) (Instagram · mostrar 15 a 20 s · minutagem a definir na edição)
+- **Na tela:** Imagem: frames/pequeno-negocio-kokedama.jpg — Vídeo: Kokedama em 5 minutos (pequeno negócio) (Instagram · mostrar 15 a 20 s · minutagem a definir na edição)
 - **Tempo:** 1 min
 - **O que explicar:** Isso já é trabalho de storymaker: ouvir, escolher e contar.
 - **Experiência real:** Conte o que você perguntou à artesã antes de gravar e por que escolheu aquelas cenas.

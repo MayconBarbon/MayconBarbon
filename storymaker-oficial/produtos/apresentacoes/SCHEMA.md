@@ -1,6 +1,6 @@
 # Apresentações do curso — formato dos arquivos de aula
 
-Cada aula é um módulo em `aulas/<id>.js` que exporta `{ meta, slides }`. O `build.js` monta o PPTX com o template mestre (fundo branco, Sora nos títulos, Inter no texto, logo no canto, numeração e a assinatura "Método desenvolvido pela DocMe Comunicação"). Referência completa: `aulas/aula-01.js`.
+Cada aula é um módulo em `aulas/<id>.js` que exporta `{ meta, slides }`. O `build.js` monta o PPTX com o template mestre no visual da apresentação da DocMe (fundo escuro com textura, arcos laranja e branco, títulos em Poppins ExtraBold maiúsculo, texto em Public Sans, logo do Storymaker Oficial, numeração e a assinatura "Método desenvolvido pela DocMe Comunicação"). Referência completa: `aulas/aula-01.js`.
 
 ```bash
 S=<scratchpad>
@@ -47,7 +47,7 @@ Chaves possíveis (todas texto; use só as que servem): `tempo`, `introduzir`, `
 | `tabela` | `eyebrow`, `title`, `cabecalho[]`, `linhas[][]`, `colW[]` (soma 12.03), `nota?` | tabelas curtas |
 | `numeros` | `eyebrow`, `title`, `items[]: {valor, texto}` (2–4), `nota?` | números de destaque |
 | `galeria` | `eyebrow`, `title`, `items[]: {src, label, pos?}` (até 6), `legenda?` | portfólio |
-| `citacao` | `text`, `autor?`, `size?` | frase de impacto |
+| `citacao` | `text`, `autor?`, `size?` (até 36) | frase de impacto (slide laranja, título em branco) |
 | `exercicio` | `eyebrow?`, `title`, `passos[]` (3–4), `entrega`, `material?`, `icon?` | exercício ligado ao checklist |
 | `resumo` | `eyebrow`, `title`, `items[]` (4–6) | resumo |
 | `encerramento` | `eyebrow` ("Próxima aula" ou "Fim do curso"), `title`, `sub?` | fechamento |
@@ -65,7 +65,7 @@ Animações: elementos dos tipos `objetivos`, `cards`, `equacao`, `fluxo`, `linh
 - Não inventar páginas, capítulos, links, números ou experiências. Se faltar, usar `[PREENCHER]` na nota e registrar a pendência.
 - Sem promessa de renda. Valores só onde o roteiro da aula já usa, com o aviso de que são referência e não promessa.
 - Crianças: o vídeo do aniversário só vai para o curso com autorização dos pais; nunca em anúncio.
-- Letras nunca pretas; o `build.js` já aplica as cores da marca.
+- Letras nunca pretas; o `build.js` já aplica as cores da marca. Fontes: Poppins e Public Sans instaladas (estão na pasta 00 da entrega).
 
 ## Gerar tudo (pasta de entrega)
 
