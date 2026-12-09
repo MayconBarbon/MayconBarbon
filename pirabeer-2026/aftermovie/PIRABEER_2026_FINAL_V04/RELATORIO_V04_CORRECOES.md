@@ -24,7 +24,7 @@ Os tempos abaixo são da V04 (min:seg).
 | 7 | PassaChopp: incluir take do copo | Enquanto o Paulo fala do PassaChopp (00:47–00:50) entram dois takes: copo entregue no balcão do PassaChopp, com as cartelas (D27#17), e copo erguido com a cartela na mesa (D27#19). **Ver pendência 1** |
 | 8 | Tirar o take de 2:00 (fumante) | Retirado (D29#27) e bloqueado para não voltar em versões futuras |
 | 9 | Tirar a moça loira de top branco | Retirada (D28#0, abertura do Dia 2) e bloqueada. O Dia 2 agora abre na banda com sax |
-| 10 | Fechar com o logo do Estado | Feito. A régua enviada (SP pra Todos · Secretaria de Turismo e Viagens · Governo do Estado de São Paulo) entra na assinatura a partir de 02:09, abaixo dos logos do PiraBeer e da Prefeitura, **sem nenhuma alteração**: o arquivo é usado inteiro, numa faixa da mesma cor do fundo dele (cinza-claro), para não haver recorte. Arquivo em `08_IDENTIDADE_VISUAL/governo_sp_turismo_regua.jpg` |
+| 10 | Fechar com o logo do Estado | Feito. A régua enviada (SP pra Todos · Secretaria de Turismo e Viagens · Governo do Estado de São Paulo) entra na assinatura a partir de 02:09, abaixo dos logos do PiraBeer e da Secretaria de Turismo de Piracicaba (esta agora com a mesma largura do logo do 4º PiraBeer), **sem nenhuma alteração**: o arquivo é usado inteiro, numa faixa da mesma cor do fundo dele (cinza-claro), para não haver recorte. Arquivo em `08_IDENTIDADE_VISUAL/governo_sp_turismo_regua.jpg` |
 
 ## Outros ajustes decorrentes
 

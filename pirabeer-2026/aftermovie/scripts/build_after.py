@@ -321,7 +321,8 @@ def comp_endcard(s, prev_path):
     pb = Image.open(os.path.join(LOGOS, 'pirabeer_4ed_branco_transparente.png')).convert('RGBA')
     st = Image.open(os.path.join(LOGOS, 'secretaria-turismo_branco.png')).convert('RGBA')
     pb = pb.resize((640, round(pb.height * 640 / pb.width)), Image.LANCZOS)
-    st = st.resize((500, round(st.height * 500 / st.width)), Image.LANCZOS)
+    sw = s.get('st_w', 500)   # V04: largura visível da marca da Secretaria = largura visível do logo 4º PiraBeer
+    st = st.resize((sw, round(st.height * sw / st.width)), Image.LANCZOS)
     gap = 120; tot = pb.height + gap + st.height; y0 = (H - tot) / 2 - 40
     pba = np.asarray(pb).astype(np.float32) / 255; sta = np.asarray(st).astype(np.float32) / 255
     items = [(pba, 0.25, y0), (sta, 0.75, y0 + pb.height + gap)]

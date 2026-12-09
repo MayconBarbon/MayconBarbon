@@ -117,6 +117,7 @@ _TL, _END, DELS, INS = _build()
 for _t, _d in _TL:
     if _d['kind'] == 'endcard':   # V04: régua do Governo do Estado (arquivo enviado pelo cliente, sem alteração)
         _d['regua'] = 'governo_sp_turismo_regua.jpg'
+        _d['st_w'] = 672   # 1414/1600 visível x 672 = 594 px = largura visível do 4º PiraBeer (1120/1206 x 640)
 
 
 def T(x, inside='start'):
