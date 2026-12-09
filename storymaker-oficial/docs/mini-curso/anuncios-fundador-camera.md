@@ -1,5 +1,7 @@
 # Anúncios com o fundador falando para a câmera
 
+> **Substituído em 09/12/2026 por `anuncios-janeiro-2027.md`** (os 8 roteiros refeitos com o fundador na câmera, regras Google ABCD e políticas Meta/Google). Use este arquivo só como histórico.
+
 **Storymaker Oficial · Método desenvolvido pela DocMe Comunicação.**
 Versão 1 · 05/12/2026 · substitui a narração do Gabriel nos anúncios em que o fundador aparece. A versão com o Gabriel (`anuncios-8-roteiros.md`) fica para anúncios só com imagens.
 

@@ -167,7 +167,7 @@ A página está pronta em `site/oferta/` (headline, VSL, para quem é, o que est
 ## 6. Regras de mídia (Revory)
 
 - **Verba:** R$ 1.000 líquidos (~R$ 1.138 com os impostos da Meta). Brasil, 22 a 45 anos, **excluindo Piracicaba**.
-- **Fase 1 · 08 a 10/01 · R$ 110/dia (R$ 330):** 1 campanha de Vendas, 1 conjunto aberto, 4 criativos fortes. Ninguém mexe por 48 h.
+- **Fase 1 · 08 a 10/01 · R$ 110/dia (R$ 330):** 1 campanha de Vendas, 1 conjunto aberto, 4 criativos fortes (C01, C04, C03 e C05, roteiros em `docs/mini-curso/anuncios-janeiro-2027.md`). Remarketing R01 e R02 para quem visitou a página. Ninguém mexe por 48 h.
 - **Corte de segurança · 10/01 à noite:** gastou R$ 330 com menos de 6 vendas → pausar e diagnosticar (criativo, página ou checkout).
 - **Fase 2 · 11 a 13/01 · R$ 140/dia (R$ 420):** desligar os 2 piores criativos; subir 2 variações de gancho (3 primeiros segundos) do vencedor.
 - **Fase 3 · 14 e 15/01 · R$ 125/dia (R$ 250):** manter vencedores + remarketing R$ 40/dia com R01 (vídeo de 15 s seu) e R02 (estático de garantia).

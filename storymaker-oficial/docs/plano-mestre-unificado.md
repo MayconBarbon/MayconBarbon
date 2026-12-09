@@ -19,7 +19,7 @@ A janela de 15 a 22/12 foi descartada: CPM inflacionado do pré-Natal e perfil a
 | 10 a 20/12 | Maycon | Ajustar slides e teleprompters; gravar as 6 aulas + bônus + 4 anúncios na câmera; coletar autorizações escritas de uso de imagem em anúncio; subir tudo na Kiwify. |
 | 15/12 a 07/01 | Maycon | Aquecer o Instagram oficial (4 posts por semana na câmera) e publicar 2 vídeos de busca no YouTube ("quanto cobra um storymaker" e "kit storymaker"). |
 | 04 a 07/01 | Revory + Maycon | Publicar a página de oferta (oferta.storymakeroficial.com.br), instalar Pixel e UTMs, compra-teste (Pix e cartão), aprovar anúncios. |
-| 08 a 10/01 (fase 1) | Revory | Validação, R$ 110/dia (R$ 330): 1 campanha de Vendas, 1 conjunto aberto (Brasil, 22 a 45 anos, sem Piracicaba), 4 criativos. Ninguém mexe por 48 h. |
+| 08 a 10/01 (fase 1) | Revory | Validação, R$ 110/dia (R$ 330): 1 campanha de Vendas, 1 conjunto aberto (Brasil, 22 a 45 anos, sem Piracicaba), 4 criativos (C01, C04, C03, C05 · `anuncios-janeiro-2027.md`). Ninguém mexe por 48 h. |
 | 10/01 à noite | Revory + Maycon | Corte de segurança: R$ 330 gastos com menos de 6 vendas → pausar e diagnosticar (criativo, página ou checkout). |
 | 11 a 13/01 (fase 2) | Revory | Otimização, R$ 140/dia (R$ 420): desligar os 2 piores criativos; 2 variações de gancho do vencedor. |
 | 14 e 15/01 (fase 3) | Revory | Fechamento, R$ 125/dia (R$ 250): vencedores + remarketing R$ 40/dia (R01 vídeo de 15 s, R02 estático de garantia). |
