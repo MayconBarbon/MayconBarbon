@@ -114,6 +114,9 @@ def _build():
 
 
 _TL, _END, DELS, INS = _build()
+for _t, _d in _TL:
+    if _d['kind'] == 'endcard':   # V04: régua do Governo do Estado (arquivo enviado pelo cliente, sem alteração)
+        _d['regua'] = 'governo_sp_turismo_regua.jpg'
 
 
 def T(x, inside='start'):

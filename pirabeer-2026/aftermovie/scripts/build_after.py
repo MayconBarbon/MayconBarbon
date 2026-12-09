@@ -324,6 +324,16 @@ def comp_endcard(s, prev_path):
     st = st.resize((500, round(st.height * 500 / st.width)), Image.LANCZOS)
     gap = 120; tot = pb.height + gap + st.height; y0 = (H - tot) / 2 - 40
     pba = np.asarray(pb).astype(np.float32) / 255; sta = np.asarray(st).astype(np.float32) / 255
+    items = [(pba, 0.25, y0), (sta, 0.75, y0 + pb.height + gap)]
+    if s.get('regua'):   # V04: régua de logos do Governo do Estado, exatamente como enviada, numa faixa da mesma cor do fundo do arquivo
+        rg = Image.open(os.path.join(LOGOS, s['regua'])).convert('RGB')
+        rw = 1000; rg = rg.resize((rw, round(rg.height * rw / rg.width)), Image.LANCZOS)
+        rga = np.asarray(rg).astype(np.float32) / 255
+        bgc = np.median(np.concatenate([rga[:2].reshape(-1, 3), rga[-2:].reshape(-1, 3)]), axis=0)
+        ph = rga.shape[0] + 56
+        plate = np.ones((ph, W, 4), np.float32); plate[..., :3] = bgc
+        plate[28:28 + rga.shape[0], (W - rw) // 2:(W - rw) // 2 + rw, :3] = rga
+        items.append((plate, 1.25, H - 330 - ph / 2))
     bub = bubbles_layer(46, seed=7)
     out = []
     for j in range(n):
@@ -335,7 +345,7 @@ def comp_endcard(s, prev_path):
         b = bub(t, 0.55 * a_in)
         fr = fr * (1 - b[..., 3:4]) + b[..., :3] * b[..., 3:4]
         lay = np.zeros((H, W, 4), np.float32)
-        for img, ts, yy0 in ((pba, 0.25, y0), (sta, 0.75, y0 + pb.height + gap)):
+        for img, ts, yy0 in items:
             q = ease_out((t - ts) / 0.8, 3)
             if q <= 0:
                 continue

@@ -24,7 +24,7 @@ Os tempos abaixo são da V04 (min:seg).
 | 7 | PassaChopp: incluir take do copo | Enquanto o Paulo fala do PassaChopp (00:47–00:50) entram dois takes: copo entregue no balcão do PassaChopp, com as cartelas (D27#17), e copo erguido com a cartela na mesa (D27#19). **Ver pendência 1** |
 | 8 | Tirar o take de 2:00 (fumante) | Retirado (D29#27) e bloqueado para não voltar em versões futuras |
 | 9 | Tirar a moça loira de top branco | Retirada (D28#0, abertura do Dia 2) e bloqueada. O Dia 2 agora abre na banda com sax |
-| 10 | Fechar com o logo do Estado | **Pendente**: aguardando o arquivo do logo do Governo do Estado (ver pendência 2) |
+| 10 | Fechar com o logo do Estado | Feito. A régua enviada (SP pra Todos · Secretaria de Turismo e Viagens · Governo do Estado de São Paulo) entra na assinatura a partir de 02:09, abaixo dos logos do PiraBeer e da Prefeitura, **sem nenhuma alteração**: o arquivo é usado inteiro, numa faixa da mesma cor do fundo dele (cinza-claro), para não haver recorte. Arquivo em `08_IDENTIDADE_VISUAL/governo_sp_turismo_regua.jpg` |
 
 ## Outros ajustes decorrentes
 
@@ -36,6 +36,6 @@ Os tempos abaixo são da V04 (min:seg).
 
 ## Pendências
 
-1. **Copo do PassaChopp.** Nos brutos não encontrei um copo-lembrança específico do PassaChopp (procurei em todo o vídeo de 27/11, onde está o PassaChopp). Os copos que aparecem são das cervejarias ou genéricos. Os dois takes usados mostram o copo no balcão do PassaChopp. Se houver outro take com o copo-lembrança, basta indicar o vídeo e o minuto para eu trocar.
-2. **Logo do Governo do Estado.** A assinatura da V04 ainda é a da V03. Assim que o arquivo chegar (de preferência PNG com fundo transparente, SVG ou PDF vetorial), ele entra na assinatura sem alteração, na régua de logos.
+1. **Copo do PassaChopp.** Os vídeos do copo (IMG_7916, IMG_7917 e copy_4E94DA0C, pasta #1.1 Pirabeer do Drive) não puderam ser baixados pelo conector do Drive (limite de 10 MB por arquivo). Assim que forem anexados, o take do copo entra no lugar de um dos dois takes atuais do PassaChopp.
+2. **Régua do Governo do Estado:** o arquivo recebido é JPG com fundo cinza-claro; por isso entra numa faixa clara. Se houver versão PNG transparente ou vetorial, ela pode ficar direto sobre a imagem.
 3. **Caminhos no Premiere:** iguais à V03 (ver `LEIA-ME.md`).
