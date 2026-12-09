@@ -1,8 +1,8 @@
 # Roteiro de gravação — Bônus 01: Financeiro: como calcular o seu valor-hora de storymaker
 
-Apresentação: `Bônus 01 — Valor-hora.pptx` · 26 slides · Aula bônus · cerca de 19 minutos
+Apresentação: `Bônus 01 — Valor-hora.pptx` · 27 slides · Aula bônus · cerca de 22 minutos
 
-Tempo somado das notas: **19 min 05 s**
+Tempo somado das notas: **22 min 05 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -184,12 +184,21 @@ Método desenvolvido pela DocMe Comunicação.
 - **Pergunta ao aluno:** "Qual foi o seu valor-hora mínimo? Ele te surpreendeu?"
 - **Cuidado:** Feche com o aviso do roteiro: "esses números são uma referência para pensar, não uma promessa de renda. O resultado vem da sua prática, da sua cidade e dos seus clientes."
 
-## Slide 25 — O que você aprendeu
+## Slide 25 — Agora, na planilha
+
+- **Na tela:** Material: Planilha Meu valor-hora de storymaker — O arquivo está nesta pasta da aula · Excel, Google Planilhas ou celular [BÔNUS DO CURSO]
+- **Tempo:** 3 min
+- **O que explicar:** Mostre as cores: laranja-claro você preenche, cinza a planilha calcula, laranja é o resultado principal. No fim, mude as horas do mês e mostre o valor-hora mudando junto.
+- **Ação na gravação:** Clique no botão: a planilha abre no Excel (o arquivo precisa estar na mesma pasta desta apresentação, como está na pasta da aula bônus). Grave a tela e preencha um exemplo, na ordem: vida ideal, equipamento, custos do trabalho, horas por mês, valor-hora e orçamento de um evento.
+- **Transição:** "Agora é a sua vez: faça a sua conta antes de mandar o próximo orçamento."
+- **Cuidado:** Diga que os números são de exemplo. O resultado é referência para pensar o preço, não tabela de mercado nem promessa de renda.
+
+## Slide 26 — O que você aprendeu
 
 - **Tempo:** 30 s
 - **O que explicar:** Repasse os seis pontos sem repetir explicações. É o resumo "na tela" do roteiro.
 
-## Slide 26 — Você decide o seu preço
+## Slide 27 — Você decide o seu preço
 
 - **Tempo:** 20 s
 - **Como introduzir:** Frase final: "No fim, você tem o seu valor-hora. Não o do vizinho, não o da internet. O seu. Agora é prática."

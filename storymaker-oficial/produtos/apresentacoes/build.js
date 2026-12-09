@@ -87,10 +87,11 @@ async function rounded(src, w, h, r = 0.18, at = null, pos = "attention") {
   });
 }
 // celular: moldura grafite + tela arredondada
+const PH = 0.91 * 16 / 9 + 0.09; // altura/largura do celular: tela 9:16 + borda
 async function phone(src, w, at = null, pos = "attention") {
-  const h = w * 2.04;
+  const h = w * PH;
   const wp = Math.round(w * DPI), hp = Math.round(h * DPI);
-  const b = Math.round(wp * 0.045), r = Math.round(wp * 0.17), rs = Math.round(wp * 0.13);
+  const b = Math.round(wp * 0.045), r = Math.round(wp * 0.15), rs = Math.round(wp * 0.11);
   const sw = wp - 2 * b, sh = hp - 2 * b;
   return cached(key("ph2", src, w, atKey(at), pos), "jpg", async () => {
     let screen;
@@ -107,9 +108,21 @@ async function phone(src, w, at = null, pos = "attention") {
     return sobre(await sharp(body).composite(layers).png().toBuffer(), at);
   });
 }
+// moldura vazada (PNG transparente) que vai POR CIMA do vídeo: arredonda os cantos da tela
+async function phoneMoldura(w) {
+  const h = w * PH, wp = Math.round(w * DPI), hp = Math.round(h * DPI);
+  const b = Math.round(wp * 0.045), r = Math.round(wp * 0.15), rs = Math.round(wp * 0.11);
+  const sw = wp - 2 * b, sh = hp - 2 * b, rr = (x, y, w2, h2, k) => `M${x + k} ${y} H${x + w2 - k} A${k} ${k} 0 0 1 ${x + w2} ${y + k} V${y + h2 - k} A${k} ${k} 0 0 1 ${x + w2 - k} ${y + h2} H${x + k} A${k} ${k} 0 0 1 ${x} ${y + h2 - k} V${y + k} A${k} ${k} 0 0 1 ${x + k} ${y} Z`;
+  const full = await sharp(Buffer.from(`<svg width="${wp + 40}" height="${hp + 40}"><path fill-rule="evenodd" fill="#2e2d33" stroke="#4a4950" stroke-width="2" d="${rr(20, 20, wp, hp, r)} ${rr(20 + b, 20 + b, sw, sh, rs)}"/></svg>`)).png().toBuffer();
+  // só os 4 cantos (o meio fica livre para clicar no vídeo)
+  const c = 20 + b + rs + 4, out = [];
+  for (const [i, [left, top]] of [[0, 0], [wp + 40 - c, 0], [0, hp + 40 - c], [wp + 40 - c, hp + 40 - c]].entries())
+    out.push({ path: await cached(key("phm2", w, i), "png", async () => sharp(full).extract({ left, top, width: c, height: c }).png().toBuffer()), dx: left / DPI, dy: top / DPI, s: c / DPI });
+  return out;
+}
 function phoneGeom(x, y, w) { // posição da tela dentro do PNG do celular (para o vídeo)
   const pad = 20 / DPI, b = w * 0.045;
-  return { img: { x: x - pad, y: y - pad, w: w + 40 / DPI, h: w * 2.04 + 40 / DPI }, screen: { x: x + b, y: y + b, w: w - 2 * b, h: w * 2.04 - 2 * b } };
+  return { img: { x: x - pad, y: y - pad, w: w + 40 / DPI, h: w * PH + 40 / DPI }, screen: { x: x + b, y: y + b, w: w - 2 * b, h: w * PH - 2 * b } };
 }
 // documento (capa/página de PDF) com sombra suave
 async function doc(src, w, h, at = null) {
@@ -310,7 +323,7 @@ async function build(lessonFile, out) {
         sl.addText(runs(s.text), o(T.frase, { x: M, y: 1.55, w: hasImg ? 7.4 : W - 2 * M - 1, h: 3.2, fontSize: s.size || 34, lineSpacingMultiple: 1.05 }));
         if (s.sub) sl.addText(runs(s.sub), o(T.body, { x: M, y: 4.95, w: hasImg ? 7.2 : 10, h: 1.4, fontSize: 17, color: C.suave }));
         if (hasImg) {
-          if (s.image.phone) { const pw = 2.35; const g = phoneGeom(W - M - pw - 0.4, 1.05, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
+          if (s.image.phone) { const pw = 2.75; const g = phoneGeom(W - M - pw - 0.3, 1.05, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
           else { const iw = s.image.w || 3.6, ih = s.image.h || 4.8; sl.addImage({ path: await rounded(s.image.src, iw, ih, 0.2, at(W - M - iw, 1.15), s.image.pos), x: W - M - iw, y: 1.15, w: iw, h: ih }); }
           if (s.image.caption || VID) sl.addText([...(s.image.caption ? [{ text: s.image.caption + (VID ? "\n" : "") }] : []), ...(VID ? [linkRun()] : [])], o(T.small, { x: W - M - 5.2, y: VID ? 6.08 : 6.25, w: 5.2, h: VID ? 0.6 : 0.4, fontSize: 10, align: "right" }));
         }
@@ -401,13 +414,14 @@ async function build(lessonFile, out) {
       case "exemplo": { // celular com vídeo ou frame + o que observar
         eyebrow(s.eyebrow || "Exemplo real", 0.98);
         title(s.title, 1.25, 7.6);
-        const pw = 2.45, px = W - M - pw - 0.35, py = 0.95;
+        const pw = 2.85, px = W - M - pw - 0.25, py = 0.95;
         const g = phoneGeom(px, py, pw);
         const poster = s.video ? `clips/${s.video}.jpg` : s.frame;
         sl.addImage({ path: await phone(poster, pw, at(g.img.x, g.img.y)), ...g.img });
         if (s.video) {
           const clip = asset(`clips/${s.video}.mp4`);
           sl.addMedia({ type: "video", path: clip, cover: "image/jpeg;base64," + fs.readFileSync(asset(`clips/${s.video}.jpg`)).toString("base64"), ...g.screen });
+          for (const k of await phoneMoldura(pw)) sl.addImage({ path: k.path, x: g.img.x + k.dx, y: g.img.y + k.dy, w: k.s, h: k.s, altText: "Canto da moldura do celular" });
         }
         let y = 2.4;
         if (s.observe) {
@@ -465,7 +479,7 @@ async function build(lessonFile, out) {
         }
         if (hasImg) {
           const iw = 3.45, ih = 4.12;
-          if (s.image.phone) { const pw = 2.0; const g = phoneGeom(W - M - pw - 0.65, 2.25, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
+          if (s.image.phone) { const pw = 2.3; const g = phoneGeom(W - M - pw - 0.55, 2.25, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
           else sl.addImage({ path: await rounded(s.image.src, iw, ih, 0.16, at(W - M - iw, 2.3), s.image.pos), x: W - M - iw, y: 2.3, w: iw, h: ih });
           if (s.image.caption || VID) sl.addText([...(s.image.caption ? [{ text: s.image.caption + (VID ? "\n" : "") }] : []), ...(VID ? [linkRun()] : [])], o(T.small, { x: W - M - iw - 1, y: 6.47, w: iw + 1, h: VID ? 0.42 : 0.3, fontSize: 9.5, align: "right" }));
         }
@@ -508,6 +522,11 @@ async function build(lessonFile, out) {
           sl.addText(runs(s.uso), o(T.body, { x: M + 0.75, y: 5.45 + du, w: 6.0, h: 0.8, fontSize: 13, valign: "middle" }));
         }
         if (s.link) sl.addText([{ text: s.link.replace("https://", ""), options: { hyperlink: { url: s.link }, color: C.laranja } }], o(T.small, { x: M, y: 6.45 + du, w: 6.9, h: 0.3, fontSize: 10.5 }));
+        if (s.botao) { // botão clicável (ex.: abrir o arquivo da planilha que está na mesma pasta)
+          const by = s.uso ? 6.42 + du : 5.5;
+          sl.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y: by, w: 6.9, h: 0.46, rectRadius: 0.08, fill: { color: C.laranjaEsc }, line: { type: "none" }, hyperlink: { url: s.botao.url, tooltip: s.botao.dica || "Abrir" } });
+          sl.addText([{ text: s.botao.texto, options: { hyperlink: { url: s.botao.url, tooltip: s.botao.dica || "Abrir" }, color: C.branco, bold: true } }], o({}, { x: M, y: by, w: 6.9, h: 0.46, fontFace: F.body, fontSize: 13, color: C.branco, align: "center", valign: "middle", margin: 0 }));
+        }
         break;
       }
       case "pagina": { // página real do PDF com ampliação

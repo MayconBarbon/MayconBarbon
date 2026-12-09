@@ -357,6 +357,23 @@ module.exports = {
       },
     },
     {
+      type: "material", eyebrow: "Na prática",
+      title: "Agora, ==na planilha==",
+      nome: "Planilha Meu valor-hora de storymaker", onde: "O arquivo está nesta pasta da aula · Excel, Google Planilhas ou celular",
+      capa: "pages/planilha-meu-valor-hora-p01.jpg", pagina: "pages/planilha-meu-valor-hora-p06.jpg", paginaRotulo: "Aba 5 · orçamento do evento",
+      selo: "BÔNUS DO CURSO",
+      resumo: "Demonstração: um exemplo preenchido do começo ao fim, aba por aba, até aparecerem o valor-hora e o preço mínimo do evento.",
+      uso: "**Clique no botão** para abrir a planilha e preencher junto com o aluno.",
+      botao: { texto: "► Abrir a planilha (Planilha Meu valor-hora de storymaker.xlsx)", url: encodeURI("Planilha Meu valor-hora de storymaker.xlsx"), dica: "Abrir a planilha" },
+      notes: {
+        tempo: "3 min",
+        acao: "Clique no botão: a planilha abre no Excel (o arquivo precisa estar na mesma pasta desta apresentação, como está na pasta da aula bônus). Grave a tela e preencha um exemplo, na ordem: vida ideal, equipamento, custos do trabalho, horas por mês, valor-hora e orçamento de um evento.",
+        explicar: "Mostre as cores: laranja-claro você preenche, cinza a planilha calcula, laranja é o resultado principal. No fim, mude as horas do mês e mostre o valor-hora mudando junto.",
+        cuidado: "Diga que os números são de exemplo. O resultado é referência para pensar o preço, não tabela de mercado nem promessa de renda.",
+        transicao: "\"Agora é a sua vez: faça a sua conta antes de mandar o próximo orçamento.\"",
+      },
+    },
+    {
       type: "resumo", eyebrow: "Resumo", title: "O que você aprendeu",
       items: [
         "Não existe valor certo: existe **valor pensado**",
