@@ -119,7 +119,7 @@ module.exports = {
       type: "comparacao", eyebrow: "Modelo · comparação", title: "Imagem solta × sequência com intenção",
       esquerda: { titulo: "Só imagens bonitas", tom: "errado", imagens: [{ src: "frames/wk-0003.jpg", label: "Sala" }, { src: "frames/wk-0203.jpg", label: "Sala de novo" }], itens: ["Mesmo plano repetido", "Sem começo, meio e fim"] },
       direita: { titulo: "Sequência que conta", tom: "certo", imagens: [{ src: "frames/wk-0003.jpg", label: "Aberto" }, { src: "frames/wk-0042.jpg", label: "Detalhe" }, { src: "frames/wk-0057.jpg", label: "Fala" }], itens: ["Aberto, detalhe e gente", "Cada cena tem função"] },
-      legenda: "Comparações lado a lado com frames reais. Fonte: workshop.mp4 (workshop de dois dias), 00:03, 00:42, 00:57 e 02:03.",
+      legenda: "Comparações lado a lado com frames reais: workshop.mp4 · 00:03, 00:42, 00:57 e 02:03.",
       notes: n("Duas colunas, com ou sem imagens. tom certo/errado muda as cores e o ícone."),
     },
     {

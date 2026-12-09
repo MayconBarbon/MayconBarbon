@@ -131,7 +131,7 @@ module.exports = {
     },
     {
       type: "pagina", title: "Os nove blocos, ==na ordem do e-book==",
-      pagina: "pages/ebook-02-p09.jpg", zoom: [0.09, 0.11, 0.82, 0.25],
+      pagina: "pages/ebook-02-p09.jpg", zoom: [0.09, 0.115, 0.82, 0.265],
       texto: "Cada bloco prepara o seguinte. Do objetivo à entrega, você sai da reunião com o mapa da cobertura.",
       rodape: "E-book Do briefing à história · capítulo 2 · página 9",
       notes: {

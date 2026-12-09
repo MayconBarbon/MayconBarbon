@@ -1,12 +1,12 @@
 // Monta a pasta "STORYMAKER OFICIAL — APRESENTAÇÕES DO CURSO" a partir dos módulos de aula.
 // Uso: NODE_PATH=<node_modules> SM_ASSETS=<assets> node empacotar.js [ids...]
 //   sem ids: template-mestre, aula-01..06, bonus-01 (os que existirem)
-// Para cada aula: PPTX (com transições e revelação progressiva), PDF, roteiro de gravação (MD + PDF),
+// Para cada aula: PPTX (com transições e revelação progressiva), PDF, roteiro de gravação (MD + PDF), texto da aula (MD + PDF),
 // vídeos e frames usados, lista de materiais e links. Gera também matriz.json para a planilha.
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
-const { build, duracao } = require("./build.js");
+const { build, duracao, videoDe } = require("./build.js");
 
 const HERE = __dirname;
 const ASSETS = process.env.SM_ASSETS || path.join(HERE, "assets");
@@ -112,13 +112,13 @@ function materiais(L, nome) {
   lin.push("", "## Vídeos e frames", "", "| Slide | O que é | Arquivo e minutagem | Link do vídeo completo |", "|---|---|---|---|");
   for (const s of vids) {
     const i = L.slides.indexOf(s) + 1;
-    if (s.video || s.frame) lin.push(`| ${i} | ${s.fonte ? s.fonte.titulo : limpa(s.title)} | ${s.video ? `videos/${s.video}.mp4 · ` : ""}${s.fonte ? s.fonte.detalhe : "frames/" + nomeCopia(path.basename(s.frame))} | ${(s.fonte && s.fonte.link) || "—"} |`);
-    if (s.frames) lin.push(`| ${i} | ${limpa(s.title)} | ${s.frames.map(f => `${path.basename(f.src)} (${f.tc || "—"})`).join(", ")}${s.fonte ? " · " + s.fonte : ""} | — |`);
+    if (s.video || s.frame) lin.push(`| ${i} | ${s.fonte ? s.fonte.titulo : limpa(s.title)} | ${s.video ? `videos/${s.video}.mp4 · ` : ""}${s.fonte ? s.fonte.detalhe : "frames/" + nomeCopia(path.basename(s.frame))} | ${(videoDe(s) || {}).url || "—"} |`);
+    if (s.frames) lin.push(`| ${i} | ${limpa(s.title)} | ${s.frames.map(f => `${path.basename(f.src)} (${f.tc || "—"})`).join(", ")}${s.fonte ? " · " + s.fonte : ""} | ${(videoDe(s) || {}).url || "—"} |`);
   }
-  for (const s of L.slides) if (s.image && /^frames\//.test(s.image.src)) lin.push(`| ${L.slides.indexOf(s) + 1} | ${limpa(s.title || s.text)} | ${s.image.caption || s.image.src} | — |`);
+  for (const s of L.slides) if (s.image && /^frames\//.test(s.image.src)) lin.push(`| ${L.slides.indexOf(s) + 1} | ${limpa(s.title || s.text)} | ${s.image.caption || s.image.src} | ${(videoDe(s) || {}).url || "—"} |`);
   lin.push("", "## Artigos do site", "");
   for (const a of arts) lin.push(`- [${a.titulo}](${a.url})`);
-  lin.push("", "## No PPTX e no PDF", "", `- \`${nome}.pptx\`: vídeos tocam dentro do slide (pasta \`videos/\` tem as cópias).`, `- \`${nome}.pdf\`: no lugar do vídeo, use o QR code ou o link do slide.`, "");
+  lin.push("", "## No PPTX e no PDF", "", `- \`${nome}.pptx\`: vídeos tocam dentro do slide (pasta \`videos/\` tem as cópias).`, `- \`${nome}.pdf\`: no lugar do vídeo, clique no link \"► Assistir ao vídeo\" do slide (ou use o QR code, quando houver).`, "");
   return { md: lin.join("\n"), mats, arts, vids };
 }
 
@@ -147,6 +147,12 @@ async function empacota(id) {
   await htmlParaPdf(r.html, rot + ".pdf");
   mk(path.join(ROOT, DIRS.roteiros));
   for (const ext of [".md", ".pdf"]) fs.copyFileSync(rot + ext, path.join(ROOT, DIRS.roteiros, path.basename(rot) + ext));
+  // texto da aula: a fala completa, separada de docs/mini-curso/roteiro-das-6-aulas.md
+  const tx = JSON.parse(execFileSync("python3", [path.join(HERE, "texto_aula.py"), m.tipo === "bonus" ? "bonus" : String(+m.numero)]).toString());
+  const txt = path.join(dir, `Texto da aula para gravação — ${nome}`);
+  fs.writeFileSync(txt + ".md", tx.md);
+  await htmlParaPdf(tx.html, txt + ".pdf");
+  for (const ext of [".md", ".pdf"]) fs.copyFileSync(txt + ext, path.join(ROOT, DIRS.roteiros, path.basename(txt) + ext));
   // vídeos, frames e imagens usados
   const files = usados(L); // (o template também recebe as imagens que usa)
   for (const f of files) {

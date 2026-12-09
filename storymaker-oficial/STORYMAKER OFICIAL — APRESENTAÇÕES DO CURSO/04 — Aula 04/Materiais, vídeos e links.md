@@ -14,7 +14,7 @@
 | Slide | O que é | Arquivo e minutagem | Link do vídeo completo |
 |---|---|---|---|
 | 8 | Vídeo: Lançamento de livro (noite de autógrafos) | videos/clip-lancamento.mp4 · lancamento-livro.mp4 · trecho 00:34–00:52 · vídeo completo no Drive | https://drive.google.com/file/d/1DO8NUObWF1CBNUZWhwQBii-xsJ4UvoXI/view |
-| 9 | Onde o som decide se a cena entra | lv-0072.jpg (lancamento-livro.mp4 · 01:12), lv-0034.jpg (lancamento-livro.mp4 · 00:34), lv-0050.jpg (lancamento-livro.mp4 · 00:50), lv-0040.jpg (lancamento-livro.mp4 · 00:40), lv-0076.jpg (lancamento-livro.mp4 · 01:16) | — |
+| 9 | Onde o som decide se a cena entra | lv-0072.jpg (lancamento-livro.mp4 · 01:12), lv-0034.jpg (lancamento-livro.mp4 · 00:34), lv-0050.jpg (lancamento-livro.mp4 · 00:50), lv-0040.jpg (lancamento-livro.mp4 · 00:40), lv-0076.jpg (lancamento-livro.mp4 · 01:16) | https://drive.google.com/file/d/1DO8NUObWF1CBNUZWhwQBii-xsJ4UvoXI/view |
 
 ## Artigos do site
 
@@ -25,4 +25,4 @@
 ## No PPTX e no PDF
 
 - `Aula 04 — Kit, áudio e imprevistos.pptx`: vídeos tocam dentro do slide (pasta `videos/` tem as cópias).
-- `Aula 04 — Kit, áudio e imprevistos.pdf`: no lugar do vídeo, use o QR code ou o link do slide.
+- `Aula 04 — Kit, áudio e imprevistos.pdf`: no lugar do vídeo, clique no link "► Assistir ao vídeo" do slide (ou use o QR code, quando houver).

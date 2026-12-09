@@ -91,6 +91,11 @@ def main(src, dst=None):
                 xml, n = process(data.decode("utf-8"))
                 total += n
                 data = xml.encode("utf-8")
+            elif re.match(r"ppt/theme/theme\d+\.xml$", item.filename):  # links em laranja, não no azul padrão
+                xml = data.decode("utf-8")
+                xml = re.sub(r"(<a:hlink>\s*<a:srgbClr val=\")[0-9A-Fa-f]{6}", r"\g<1>E7570C", xml)
+                xml = re.sub(r"(<a:folHlink>\s*<a:srgbClr val=\")[0-9A-Fa-f]{6}", r"\g<1>F0915C", xml)
+                data = xml.encode("utf-8")
             zout.writestr(item, data)
     shutil.move(tmp, dst)
     print(f"animar: {dst} · {total} grupos de revelação")

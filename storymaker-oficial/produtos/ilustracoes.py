@@ -47,6 +47,10 @@ def metodo():
     return fig(svg, "O Método DocMe em seis passos: dois antes do evento, três durante e um depois.")
 
 
+QUEBRA = {"Público e espaço": ("Público e", "espaço"), "Não pode faltar": ("Não pode", "faltar"),
+          "Gosto e referências": ("Gosto e", "referências"), "Mudanças e prazos": ("Mudanças e", "prazos")}
+
+
 def blocos():
     nomes = ["Objetivo", "Público e espaço", "Publicação", "Programação", "Pessoas",
              "Não pode faltar", "Gosto e referências", "Mudanças e prazos", "Entrega"]
@@ -57,7 +61,12 @@ def blocos():
         out.append(_box(x, y, 128, 52, CR if i % 2 else B, 12, L))
         out.append(f'<circle cx="{x+22}" cy="{y+26}" r="13" fill="{L}"/>')
         out.append(_t(x + 22, y + 31, str(i + 1), 13, B, 800))
-        out.append(_t(x + 42, y + 31, n, 11.5, G, 600, "start"))
+        if n in QUEBRA:  # nome longo: segunda palavra na linha de baixo, para caber na caixa
+            a, b = QUEBRA[n]
+            out.append(f'<text x="{x+42}" y="{y+23}" font-size="11.5" fill="{G}" font-weight="600" style="{FONT}">'
+                       f'<tspan x="{x+42}">{a}</tspan><tspan x="{x+42}" dy="14">{b}</tspan></text>')
+        else:
+            out.append(_t(x + 42, y + 31, n, 11.5, G, 600, "start"))
     svg = f'<svg viewBox="0 0 430 205" role="img" aria-label="Os nove blocos do roteiro de briefing">{"".join(out)}</svg>'
     return fig(svg, "O roteiro de briefing em nove blocos. Siga a ordem: cada bloco prepara o seguinte.")
 

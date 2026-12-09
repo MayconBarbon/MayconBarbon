@@ -16,7 +16,7 @@
 | Slide | O que é | Arquivo e minutagem | Link do vídeo completo |
 |---|---|---|---|
 | 5 | Vídeo: congresso de dois dias (portfólio DocMe) | Perfil do evento no Instagram: @cide.brasil · mostrar 15 a 20 s · minutagem a definir na edição | https://www.instagram.com/cide.brasil/reel/DZbVCdtMLhh/ |
-| 2 | Tudo começa antes do evento. Começa numa conversa. | Workshop de dois dias · workshop.mp4 · 00:39 | — |
+| 2 | Tudo começa antes do evento. Começa numa conversa. | Workshop de dois dias · workshop.mp4 · 00:39 | https://drive.google.com/file/d/1UwI8WC2gYbtXWOg1BK1brZL7M5h91pNz/view |
 
 ## Artigos do site
 
@@ -27,4 +27,4 @@
 ## No PPTX e no PDF
 
 - `Aula 02 — Briefing.pptx`: vídeos tocam dentro do slide (pasta `videos/` tem as cópias).
-- `Aula 02 — Briefing.pdf`: no lugar do vídeo, use o QR code ou o link do slide.
+- `Aula 02 — Briefing.pdf`: no lugar do vídeo, clique no link "► Assistir ao vídeo" do slide (ou use o QR code, quando houver).

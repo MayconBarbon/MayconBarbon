@@ -29,7 +29,10 @@ const W = 13.333, H = 7.5, M = 0.65;
 const DPI = 160;
 
 // ---------- utilidades de imagem ----------
-function key(...a) { return crypto.createHash("md5").update(JSON.stringify(a)).digest("hex").slice(0, 16); }
+function key(...a) { // inclui tamanho e data dos arquivos usados: trocar a imagem invalida o cache
+  const st = a.map(x => { try { if (typeof x === "string" && /\.(jpe?g|png|webp)$/i.test(x)) { const t = fs.statSync(asset(x)); return [t.size, Math.round(t.mtimeMs)]; } } catch {} return null; });
+  return crypto.createHash("md5").update(JSON.stringify([a, st])).digest("hex").slice(0, 16);
+}
 function asset(p) { return path.isAbsolute(p) ? p : path.join(ASSETS, p); }
 async function cached(k, ext, fn) {
   const f = path.join(CACHE, k + "." + ext);
@@ -194,9 +197,25 @@ function lines(arr, base = {}, gap = 10) { // array de strings → parágrafos
 }
 
 // ---------- notas do apresentador ----------
+// ---------- vídeos: link clicável em todo slide que mostra vídeo ou frames de vídeo ----------
+const VIDEOS = {
+  wk: { nome: "workshop.mp4", url: "https://drive.google.com/file/d/1UwI8WC2gYbtXWOg1BK1brZL7M5h91pNz/view" },
+  lv: { nome: "lancamento-livro.mp4", url: "https://drive.google.com/file/d/1DO8NUObWF1CBNUZWhwQBii-xsJ4UvoXI/view" },
+  an: { nome: "aniversario.mp4", url: "https://drive.google.com/file/d/1te6QaN_UHfWkvrhM9ymQHC4IYRNbJo-C/view" },
+  sa: { nome: "reel-3.mp4", url: "https://storymakeroficial.com.br/assets/video/salao/reel-3.mp4" },
+};
+const CLIPS = { "clip-workshop": "wk", "clip-lancamento": "lv", "clip-aniversario": "an", "clip-salao": "sa" };
+function videoDe(s) { // { nome, url } do vídeo mostrado no slide (link explícito do slide tem prioridade)
+  if (s.fonte && typeof s.fonte === "object" && s.fonte.link) return { nome: s.fonte.titulo.replace(/^Vídeo:\s*/, ""), url: s.fonte.link };
+  if (s.video && CLIPS[s.video]) return VIDEOS[CLIPS[s.video]];
+  const m = JSON.stringify({ ...s, notes: undefined }).match(/frames\/(wk|lv|an|sa)-/);
+  return m ? VIDEOS[m[1]] : null;
+}
 function notesText(n, s) {
   if (!n) return "";
   const L = [];
+  const v = videoDe(s);
+  if (v) L.push(`► VÍDEO PARA DAR PLAY: ${v.url}`);
   if (n.tempo) L.push(`⏱ ${n.tempo}`);
   const lab = [["introduzir", "COMO INTRODUZIR"], ["explicar", "O QUE EXPLICAR"], ["exemplos", "EXEMPLOS PARA CITAR"], ["experiencia", "EXPERIÊNCIA REAL (documentada)"], ["reforcar", "REFORCE"], ["acao", "AÇÃO NA GRAVAÇÃO"], ["pergunta", "PERGUNTA AO ALUNO"], ["transicao", "TRANSIÇÃO"], ["cuidado", "CUIDADO"]];
   for (const [k, l] of lab) if (n[k]) L.push(`${l}: ${Array.isArray(n[k]) ? n[k].join(" · ") : n[k]}`);
@@ -260,6 +279,8 @@ async function build(lessonFile, out) {
     };
     const eyebrow = (t, y = 0.95) => { if (t) sl.addText(t.toUpperCase(), o(T.eyebrow, { x: M, y, w: 8, h: 0.22 })); };
     const head = () => { eyebrow(s.eyebrow, 0.98); title(s.title, 1.25, s.titleW || W - 2 * M); };
+    const VID = videoDe(s);
+    const linkRun = (txt = "► Assistir ao vídeo") => ({ text: `${txt} (${VID.nome})`, options: { bold: true, color: C.laranja, underline: { style: "sng" }, hyperlink: { url: VID.url, tooltip: "Abrir o vídeo" } } });
     const fonte = (txt, x = M, y = H - 0.95, w = 8) => { if (txt) sl.addText(txt, o(T.small, { x, y, w, h: 0.3, fontSize: 10, italic: true })); };
     // cartão no estilo da DocMe: retângulo escuro com fio laranja no topo (hl = cartão laranja escuro)
     const card = (x, y, w, h, g, { hl = false, fio = C.laranja, fill } = {}) => {
@@ -291,7 +312,7 @@ async function build(lessonFile, out) {
         if (hasImg) {
           if (s.image.phone) { const pw = 2.35; const g = phoneGeom(W - M - pw - 0.4, 1.05, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
           else { const iw = s.image.w || 3.6, ih = s.image.h || 4.8; sl.addImage({ path: await rounded(s.image.src, iw, ih, 0.2, at(W - M - iw, 1.15), s.image.pos), x: W - M - iw, y: 1.15, w: iw, h: ih }); }
-          if (s.image.caption) sl.addText(s.image.caption, o(T.small, { x: W - M - 4.2, y: 6.25, w: 4.2, h: 0.4, fontSize: 10, align: "right" }));
+          if (s.image.caption || VID) sl.addText([...(s.image.caption ? [{ text: s.image.caption + (VID ? "\n" : "") }] : []), ...(VID ? [linkRun()] : [])], o(T.small, { x: W - M - 5.2, y: VID ? 6.08 : 6.25, w: 5.2, h: VID ? 0.6 : 0.4, fontSize: 10, align: "right" }));
         }
         break;
       }
@@ -374,7 +395,7 @@ async function build(lessonFile, out) {
             sl.addText(lines(col.itens, { fontSize: 15, bullet: { indent: 14 } }, 10), o(T.body, { x: x + 0.3, y: y + 1.05, w: cw - 0.6, h: 2.7, ...R(i + 1) }));
           }
         }
-        if (s.legenda) sl.addText(runs(s.legenda), o(T.body, { x: M, y: 6.55, w: W - 2 * M, h: 0.4, fontSize: 13, color: C.suave }));
+        if (s.legenda || VID) sl.addText([...(s.legenda ? runs(s.legenda + (VID ? "  " : "")) : []), ...(VID ? [linkRun()] : [])], o(T.body, { x: M, y: 6.52, w: W - 2 * M, h: 0.4, fontSize: 13, color: C.suave }));
         break;
       }
       case "exemplo": { // celular com vídeo ou frame + o que observar
@@ -403,7 +424,7 @@ async function build(lessonFile, out) {
         if (src) {
           const qy = H - 1.5;
           if (src.link) sl.addImage({ path: await qr(src.link), x: px - 1.3, y: qy - 0.15, w: 0.95, h: 0.95 });
-          sl.addText([{ text: src.titulo + "\n", options: { bold: true, color: C.branco } }, { text: src.detalhe, options: { color: C.suave, ...(src.link ? { hyperlink: { url: src.link } } : {}) } }], o(T.small, { x: M, y: qy, w: px - M - 1.5, h: 0.75, fontSize: 10, valign: "middle" }));
+          sl.addText([{ text: src.titulo + "\n", options: { bold: true, color: C.branco } }, { text: src.detalhe, options: { color: C.suave, ...(src.link ? { hyperlink: { url: src.link } } : {}) } }, ...(!src.link && VID ? [{ text: "\n" }, linkRun()] : [])], o(T.small, { x: M, y: !src.link && VID ? qy - 0.1 : qy, w: px - M - 1.5, h: !src.link && VID ? 0.9 : 0.75, fontSize: 10, valign: "middle" }));
         }
         break;
       }
@@ -427,7 +448,7 @@ async function build(lessonFile, out) {
           sl.addText(f.label || "", o({}, { x, y: y + fh + 0.32, w: fw, h: 0.5, fontFace: F.head, fontSize: 11.5, bold: true, color: C.branco, margin: 0, valign: "top", ...R(i + 1) }));
         }
         if (s.legenda) sl.addText(runs(s.legenda), o(T.body, { x: M, y: H - 1.25, w: W - 2 * M - 1, h: 0.55, fontSize: 14, color: C.suave }));
-        if (s.fonte) fonte(s.fonte, M, H - 0.8, W - 2 * M - 1);
+        if (s.fonte || VID) sl.addText([...(s.fonte ? [{ text: s.fonte + (VID ? "  ·  " : ""), options: { italic: true } }] : []), ...(VID ? [linkRun()] : [])], o(T.small, { x: M, y: H - 0.8, w: W - 2 * M - 1, h: 0.3, fontSize: 10 }));
         break;
       }
       case "caso": { // estudo de caso
@@ -446,7 +467,7 @@ async function build(lessonFile, out) {
           const iw = 3.45, ih = 4.12;
           if (s.image.phone) { const pw = 2.0; const g = phoneGeom(W - M - pw - 0.65, 2.25, pw); sl.addImage({ path: await phone(s.image.src, pw, at(g.img.x, g.img.y), s.image.pos), ...g.img }); }
           else sl.addImage({ path: await rounded(s.image.src, iw, ih, 0.16, at(W - M - iw, 2.3), s.image.pos), x: W - M - iw, y: 2.3, w: iw, h: ih });
-          if (s.image.caption) sl.addText(s.image.caption, o(T.small, { x: W - M - iw, y: 6.5, w: iw, h: 0.3, fontSize: 9.5, align: "right" }));
+          if (s.image.caption || VID) sl.addText([...(s.image.caption ? [{ text: s.image.caption + (VID ? "\n" : "") }] : []), ...(VID ? [linkRun()] : [])], o(T.small, { x: W - M - iw - 1, y: 6.47, w: iw + 1, h: VID ? 0.42 : 0.3, fontSize: 9.5, align: "right" }));
         }
         break;
       }
@@ -496,6 +517,20 @@ async function build(lessonFile, out) {
         sl.addImage({ path: await doc(s.pagina, pw, ph, at(pg.x, pg.y)), ...pg });
         const [rx, ry, rw, rh] = s.zoom;
         sl.addShape(RECT, { x: M + 0.1 + rx * pw, y: 2.15 + ry * ph, w: rw * pw, h: rh * ph, fill: { type: "none" }, line: { color: C.laranja, width: 2.25 } });
+        if (s.prints) { // prova real: prints das publicações no lugar da ampliação
+          const x0 = M + pw + 0.9, iw = 1.95, ih = iw * 1.5, gp = 0.3;
+          for (const [i, p] of s.prints.entries()) {
+            const x = x0 + i * (iw + gp);
+            sl.addImage({ path: await rounded(p.src, iw, ih, 0.14, at(x, 2.15), p.pos), x, y: 2.15, w: iw, h: ih, ...R(i + 1) });
+            sl.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: x + 0.12, y: 2.27, w: 0.2 + p.tag.length * 0.085, h: 0.3, rectRadius: 0.06, fill: { color: p.alerta ? C.grafite : C.laranjaEsc }, line: { type: "none" }, ...R(i + 1) });
+            sl.addText(p.tag.toUpperCase(), o({}, { x: x + 0.12, y: 2.27, w: 0.2 + p.tag.length * 0.085, h: 0.3, fontFace: F.body, fontSize: 8.5, bold: true, color: C.branco, align: "center", valign: "middle", margin: 0, charSpacing: 1, ...R(i + 1) }));
+            sl.addText([{ text: p.valor + "\n", options: { fontFace: F.title, fontSize: 22, color: C.laranja } }, { text: p.label, options: { fontSize: 11, color: C.suave } }], o(T.body, { x, y: 2.25 + ih, w: iw + 0.2, h: 0.85, ...R(i + 1) }));
+          }
+          const tx = x0 + s.prints.length * (iw + gp) + 0.1;
+          sl.addText(runs(s.texto || ""), o(T.body, { x: tx, y: 2.2, w: W - M - tx, h: 3.4, fontSize: 15 }));
+          if (s.rodape) fonte(s.rodape, x0, H - 1.0, 7.5);
+          break;
+        }
         const zw = 5.0, zh = zw * (rh * ph) / (rw * pw);
         const zh2 = Math.min(zh, 3.0), zw2 = zh2 < zh ? zw * zh2 / zh : zw;
         sl.addImage({ path: await crop(s.pagina, s.zoom, zw2, zh2, at(M + pw + 0.9, 2.15)), x: M + pw + 0.9, y: 2.15, w: zw2, h: zh2 });
@@ -595,7 +630,7 @@ async function build(lessonFile, out) {
           sl.addImage({ path: await rounded(it.src, fw, fh, 0.14, at(x, y), it.pos), x, y, w: fw, h: fh, ...R(i + 1) });
           sl.addText(it.label, o({}, { x, y: y + fh + 0.1, w: fw, h: 0.55, fontFace: F.head, fontSize: 11.5, bold: true, color: C.branco, margin: 0, valign: "top", ...R(i + 1) }));
         }
-        if (s.legenda) sl.addText(runs(s.legenda), o(T.body, { x: M, y: H - 1.15, w: W - 2 * M, h: 0.5, fontSize: 14, color: C.suave }));
+        if (s.legenda || VID) sl.addText([...(s.legenda ? runs(s.legenda + (VID ? "  " : "")) : []), ...(VID ? [linkRun()] : [])], o(T.body, { x: M, y: H - 1.15, w: W - 2 * M, h: 0.5, fontSize: 14, color: C.suave }));
         break;
       }
       case "paleta": { // identidade: cores com código e uso
@@ -644,4 +679,4 @@ async function build(lessonFile, out) {
 if (require.main === module) {
   build(process.argv[2], process.argv[3]).then(r => console.log("ok", process.argv[3], r.slides, "slides")).catch(e => { console.error(e); process.exit(1); });
 }
-module.exports = { build, duracao, segundos };
+module.exports = { build, duracao, segundos, videoDe };
