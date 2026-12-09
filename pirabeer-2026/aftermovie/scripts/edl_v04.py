@@ -40,8 +40,8 @@ OPS = {
     36.05: ('repl', [(1.0, _S('D27', 28.65, 'D27#12', 1.0))]),    # D27#17 vai para o PassaChopp
     38.05: ('repl', [(1.0, _S('D27', 50.45, 'D27#22', 1.0, note='Cachorro Magro (estande)'))]),  # D27#19 vai para o PassaChopp
     40.55: ('del',),                                      # Roda de Groove: fica 1 take de palco (+ abertura)
-    52.55: ('repl', [(1.0, _S('D27', 40.70, 'D27#17', 1.0, track='V2', note='PassaChopp: copo entregue no balcão com as cartelas')),
-                     (1.35, _S('D27', 44.80, 'D27#19', 0.9, track='V2', note='PassaChopp: copo erguido com a cartela na mesa'))]),
+    52.55: ('repl', [(1.0, _S('C1', 0.0, 'C1', 0.8, track='V2', note='PassaChopp: copo-lembrança 4º PiraBeer e cartela em close')),
+                     (1.35, _S('C2', 1.2, 'C2', 1.0, track='V2', note='PassaChopp: copo, sacola e cartela'))]),
     54.90: ('dur', 4.75),                                 # Ana em quadro até o fim da fala (sai a aérea de transição 1)
     57.30: ('del',),
     59.05: ('del',),                                      # moça loira de top branco

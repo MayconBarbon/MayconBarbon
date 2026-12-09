@@ -4,7 +4,7 @@ Sequência: **PIRABEER_2026_AFTER_MOVIE_OFICIAL_V04**. Formato 1080×1920 (9:16)
 
 ## Como abrir no Premiere Pro
 
-**Caminho mais simples (já pronto):** extraia tudo em `C:\Claude\pirabeer2026\`, de modo que fique `C:\Claude\pirabeer2026\PIRABEER_2026_FINAL_V04\`, coloque os 5 originais (`27.11 - Dia 1.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV`, `IMG_6098.MOV`) em `PIRABEER_2026_FINAL_V04\00_MIDIA_ORIGINAL\` e importe `01_XML/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V04_C_CLAUDE.xml`.
+**Caminho mais simples (já pronto):** extraia tudo em `C:\Claude\pirabeer2026\`, de modo que fique `C:\Claude\pirabeer2026\PIRABEER_2026_FINAL_V04\`, coloque os 5 originais (`27.11 - Dia 1.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV`, `IMG_6098.MOV`) em `PIRABEER_2026_FINAL_V04\00_MIDIA_ORIGINAL\` (os 2 vídeos do copo, `IMG_7917.MOV` e `copy_4E94DA0C-F527-40E5-A596-69579938EBC5.MOV`, já vêm nessa pasta) e importe `01_XML/PIRABEER_2026_AFTER_MOVIE_OFICIAL_V04_C_CLAUDE.xml`.
 
 **Em qualquer outra pasta:**
 
@@ -14,7 +14,7 @@ Sequência: **PIRABEER_2026_AFTER_MOVIE_OFICIAL_V04**. Formato 1080×1920 (9:16)
 
 **Mídia usada no XML:**
 
-- Dos 7 originais do Drive, só **5** estão no XML, todos em `00_MIDIA_ORIGINAL`: `27.11 - Dia 1.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV` e `IMG_6098.MOV`.
+- Dos 7 originais do Drive, **5** estão no XML (`27.11 - Dia 1.MOV`, `29.11 - Dia 3.MOV`, `IMG_6096.MOV`, `IMG_6097.MOV`, `IMG_6098.MOV`); além deles, os 2 vídeos do copo do PassaChopp (`IMG_7917.MOV` e `copy_4E94DA0C-F527-40E5-A596-69579938EBC5.MOV`) já vêm em `00_MIDIA_ORIGINAL`. No XML do F:, esses dois apontam para `claude\PIRABEER_2026_FINAL_V04\00_MIDIA_ORIGINAL\`.
 - Os dias 26 e 28 usam as cópias com a **marca gravada padronizada** (mesma posição, escala e opacidade da marca-d'água; sem desfoque), que seguem na pasta:
   - `04_VFX/fontes_marca_padronizada/26.11 - Chamada_MARCA-PADRAO.mp4`
   - `04_VFX/fontes_marca_padronizada/28.11 - Dia 2_MARCA-PADRAO.mp4`

@@ -114,11 +114,11 @@ def src_media(key):
         rel = '04_VFX/hopflyers/IMG_9971_HopFlyers_SDR.mp4'
         return media(rel, os.path.join(OUT, rel))
     rel = f'00_MIDIA_ORIGINAL/{ORIG[key]}'
-    return media(rel, os.path.join(ROOT, 'brutos', ORIG[key]), rot=key in ('P', 'A', 'K'))
+    return media(rel, os.path.join(ROOT, 'brutos', ORIG[key]), rot=key in ('P', 'A', 'K', 'C2'))
 
 
 def scale_for(key):
-    return 50.0 if key in ('D29', 'P', 'A', 'K') else 100.0
+    return 50.0 if key in ('D29', 'P', 'A', 'K', 'C1', 'C2') else 100.0
 
 
 def main():

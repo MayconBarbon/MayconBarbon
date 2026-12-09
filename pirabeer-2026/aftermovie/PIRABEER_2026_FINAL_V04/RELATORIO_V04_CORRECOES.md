@@ -21,7 +21,7 @@ Os tempos abaixo são da V04 (min:seg).
 | 4 | Logo aparecendo como sombra no segundo 20 | O take da tenda (D29#6) começava no fim da vinheta do vídeo original, com o logo PiraBeer sumindo. Agora começa 0,35 s depois, já sem logo (conferido quadro a quadro), e em velocidade normal |
 | 5 | Fala sobre bandas sem imagem do falante | Retirada a voz do Paulo "As bandas tão incríveis" da troca Dia 2 → Dia 3 |
 | 6 | Menos aéreas | Saíram 2 aéreas (a do Parque sobre o Paulo e a da transição Dia 1 → Dia 2), e a da transição Dia 2 → Dia 3 ficou 1 s mais curta. Ficaram: abertura, marcador de localização, transição Dia 2 → Dia 3, encerramento e fundo da assinatura |
-| 7 | PassaChopp: incluir take do copo | Enquanto o Paulo fala do PassaChopp (00:47–00:50) entram dois takes: copo entregue no balcão do PassaChopp, com as cartelas (D27#17), e copo erguido com a cartela na mesa (D27#19). **Ver pendência 1** |
+| 7 | PassaChopp: incluir take do copo | Enquanto o Paulo fala do PassaChopp (00:48–00:50) entram os vídeos enviados: o copo-lembrança do 4º PiraBeer com a cartela do PassaChopp em close (`copy_4E94DA0C…MOV`, início do arquivo) e três pessoas mostrando copo, sacola e cartela no balcão (`IMG_7917.MOV`, 1,2–2,55 s). Os dois arquivos estão em `00_MIDIA_ORIGINAL/` desta pasta. O `IMG_7915.MOV` (copo entregue no balcão) foi recebido e não precisou entrar |
 | 8 | Tirar o take de 2:00 (fumante) | Retirado (D29#27) e bloqueado para não voltar em versões futuras |
 | 9 | Tirar a moça loira de top branco | Retirada (D28#0, abertura do Dia 2) e bloqueada. O Dia 2 agora abre na banda com sax |
 | 10 | Fechar com o logo do Estado | Feito. A régua enviada (SP pra Todos · Secretaria de Turismo e Viagens · Governo do Estado de São Paulo) entra na assinatura a partir de 02:09, abaixo dos logos do PiraBeer e da Secretaria de Turismo de Piracicaba (esta agora com a mesma largura do logo do 4º PiraBeer), **sem nenhuma alteração**: o arquivo é usado inteiro, numa faixa da mesma cor do fundo dele (cinza-claro), para não haver recorte. Arquivo em `08_IDENTIDADE_VISUAL/governo_sp_turismo_regua.jpg` |
@@ -36,6 +36,5 @@ Os tempos abaixo são da V04 (min:seg).
 
 ## Pendências
 
-1. **Copo do PassaChopp.** Os vídeos do copo (IMG_7916, IMG_7917 e copy_4E94DA0C, pasta #1.1 Pirabeer do Drive) não puderam ser baixados pelo conector do Drive (limite de 10 MB por arquivo). Assim que forem anexados, o take do copo entra no lugar de um dos dois takes atuais do PassaChopp.
-2. **Régua do Governo do Estado:** o arquivo recebido é JPG com fundo cinza-claro; por isso entra numa faixa clara. Se houver versão PNG transparente ou vetorial, ela pode ficar direto sobre a imagem.
-3. **Caminhos no Premiere:** iguais à V03 (ver `LEIA-ME.md`).
+1. **Régua do Governo do Estado:** o arquivo recebido é JPG com fundo cinza-claro; por isso entra numa faixa clara. Se houver versão PNG transparente ou vetorial, ela pode ficar direto sobre a imagem.
+2. **Caminhos no Premiere:** iguais à V03 (ver `LEIA-ME.md`).
