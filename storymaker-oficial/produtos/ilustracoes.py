@@ -176,16 +176,17 @@ def bestseller():
 
 def barras():
     out = [_t(10, 20, "Visualizações", 11, C, 600, "start")]
-    dados = [("No dia", "vídeo publicado no fim do evento", 10000, L), ("Depois", "aftermovie, uma semana depois", 1500, C)]
+    dados = [("No dia", "vídeo publicado no fim do evento", 9500, L), ("Depois", "aftermovie, uma semana depois", 1700, C)]  # prints de 09/12/2026: 9.488 e 1.710
     for i, (rot, sub, v, cor) in enumerate(dados):
         y = 36 + i * 70
-        w = 300 * v / 10000
+        w = 270 * v / 9500
         out.append(_t(10, y + 14, rot, 13, G, 800, "start"))
         out.append(_t(10, y + 30, sub, 9.5, C, 500, "start"))
-        out.append(f'<rect x="10" y="{y+38}" width="300" height="18" rx="9" fill="#efeef1"/>')
+        out.append(f'<rect x="10" y="{y+38}" width="270" height="18" rx="9" fill="#efeef1"/>')
         out.append(f'<rect x="10" y="{y+38}" width="{max(w, 18)}" height="18" rx="9" fill="{cor}"/>')
-        out.append(_t(322, y + 52, f"{v:,}".replace(",", "."), 18, G, 800, "start"))
-    svg = f'<svg viewBox="0 0 430 180" role="img" aria-label="10 mil visualizações no dia contra 1.500 no aftermovie">{"".join(out)}</svg>'
+        out.append(_t(292, y + 32, "aproximadamente", 9.5, C, 600, "start"))
+        out.append(_t(292, y + 54, f"{v:,}".replace(",", "."), 18, G, 800, "start"))
+    svg = f'<svg viewBox="0 0 430 180" role="img" aria-label="Aproximadamente 9.500 visualizações no dia contra aproximadamente 1.700 no aftermovie">{"".join(out)}</svg>'
     return fig(svg, "Evento infantil: dois vídeos, duas propostas. O horário de publicação não é a única explicação para a diferença.")
 
 

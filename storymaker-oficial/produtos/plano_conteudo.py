@@ -133,7 +133,7 @@ P = [
   "Nossos clientes chegam por indicação. Quando perguntam se damos conta, mostramos eventos que eles conhecem. Atendimento começa antes da reunião.","Planilha e contrato no link","como conseguir clientes videomaker, como conseguir os primeiros clientes na fotografia"),
  (13,"Qua","Carrossel","Prova","Todos","Antes e depois: stories do dia x aftermovie",
   "Mesmo evento nos dois formatos; o que cada um entrega",
-  "No dia: 10 mil visualizações. Uma semana depois: 1.500. Dois vídeos com propostas diferentes.","Leia o artigo 11","aftermovie evento"),
+  "No dia: aproximadamente 9,5 mil visualizações. Uma semana depois: aproximadamente 1,7 mil. Dois vídeos com propostas diferentes.","Leia o artigo 11","aftermovie evento"),
  (13,"Sex","Reels","Oferta","Todos","Os materiais do método DocMe, num só lugar",
   "Todos os produtos na tela; pacote; link",
   "Do briefing ao contrato: tudo o que usamos na prática.","Link na bio","storymaker curso"),

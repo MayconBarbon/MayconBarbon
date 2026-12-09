@@ -242,7 +242,7 @@ module.exports = {
     {
       type: "pagina", title: "No dia e depois: ==um alimenta o outro==",
       pagina: "pages/ebook-02-p33.jpg", zoom: [0.09, 0.62, 0.82, 0.22],
-      texto: "Num evento infantil grande, o vídeo do dia teve 10 mil visualizações; o aftermovie, uma semana depois, 1.500. É um caso, não uma garantia.",
+      texto: "Num evento infantil grande, o vídeo do dia teve aproximadamente 9,5 mil visualizações; o aftermovie, uma semana depois, aproximadamente 1,7 mil. É um caso, não uma garantia.",
       rodape: "E-book Do briefing à história · capítulo 10 · página 33",
       notes: {
         tempo: "25 s",

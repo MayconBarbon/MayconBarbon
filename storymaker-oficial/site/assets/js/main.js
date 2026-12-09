@@ -88,8 +88,8 @@
           '<div class="cmp__track"><div class="cmp__fill" style="--w:' + (v / max * 100).toFixed(1) + '%"></div></div><p>' + sub + "</p></div>";
       };
       compara.innerHTML =
-        bar("No dia", "Vídeo publicado no encerramento do evento. Visualizações.", ref.comparativo.dia, "cmp--dia") +
-        bar("Depois", "Aftermovie publicado uma semana depois. Visualizações.", ref.comparativo.depois, "cmp--depois") +
+        bar("No dia", "Vídeo publicado no encerramento do evento. Visualizações, aproximadamente.", ref.comparativo.dia, "cmp--dia") +
+        bar("Depois", "Aftermovie publicado uma semana depois. Visualizações, aproximadamente.", ref.comparativo.depois, "cmp--depois") +
         '<a class="link-seta" href="case.html?id=' + encodeURIComponent(ref.id) + '">Ver o case completo</a>';
     }
   }

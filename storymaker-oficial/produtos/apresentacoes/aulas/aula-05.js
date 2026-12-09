@@ -227,8 +227,8 @@ module.exports = {
     {
       type: "numeros", eyebrow: "No dia e depois", title: "Duas entregas, ==uma alimenta a outra==",
       items: [
-        { valor: "10 mil", texto: "visualizações do **vídeo do dia**, publicado no fim do evento" },
-        { valor: "1.500", texto: "visualizações do **aftermovie**, publicado uma semana depois" },
+        { valor: "9,5 mil", texto: "visualizações, aproximadamente, do **vídeo do dia**, publicado no fim do evento" },
+        { valor: "1,7 mil", texto: "visualizações, aproximadamente, do **aftermovie**, publicado uma semana depois" },
         { valor: "5 × 30 s", texto: "edições curtas do dia que viram **matéria-prima** do vídeo final" },
       ],
       nota: "Caso de um evento infantil (e-book, cap. 10, p. 33). São números de um caso, não garantia: vários fatores influenciam o resultado.",

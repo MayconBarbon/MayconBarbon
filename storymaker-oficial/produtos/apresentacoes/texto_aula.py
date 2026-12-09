@@ -48,7 +48,27 @@ def texto_da_aula(qual):
     table{{border-collapse:collapse;font-size:10.5pt;margin:6pt 0 10pt}} td,th{{border:1px solid #e7e5e1;padding:4pt 6pt;text-align:left}}
     hr{{border:0;border-top:1px solid #e7e5e1;margin:16pt 0}} blockquote{{margin:6pt 0;padding:4pt 10pt;background:#f6f5f3;border-radius:3pt}}
     </style>{corpo_html}</html>"""
-    return {"titulo": titulo, "md": md, "html": html}
+    return {"titulo": titulo, "md": md, "html": html, "tp": teleprompter(titulo, corpo)}
+
+
+def teleprompter(titulo, corpo):
+    """Só a fala, para o teleprompter: sem TELA, palavras-chave, tabelas nem anexos. Cada bloco vira um marcador curto."""
+    corpo = corpo.split("\n## Anexo")[0]
+    out = [titulo.replace("AULA", "Aula", 1), ""]
+    for linha in corpo.splitlines():
+        l = linha.strip()
+        if not l or l.startswith(("[TELA", "|", ">", "---")) or re.match(r"\*\*(Palavras-chave|Duração|Material|Na tela)", l):
+            continue
+        if l.startswith("#"):
+            nome = re.sub(r"\s*\([^)]*\d:\d\d[^)]*\)\s*$", "", l.lstrip("#").strip())
+            nome = re.sub(r"\s*\(~?\d:\d\d\)\s*$", "", nome)
+            out += ["", f"[ {nome.upper()} ]", ""]
+            continue
+        l = re.sub(r"^[-*]\s+|^\d+\.\s+", "", l)
+        l = re.sub(r"\[TELA:[^\]]*\]", "", l).replace("**", "").replace("*", "").strip()
+        if l:
+            out += [l, ""]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
 
 
 if __name__ == "__main__":

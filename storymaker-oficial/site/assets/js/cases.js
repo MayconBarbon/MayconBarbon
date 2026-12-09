@@ -211,7 +211,7 @@ window.CASES = [
     id: "dia-das-criancas",
     instagram: [{"rotulo": "Dia das Crianças 2025", "url": "https://www.instagram.com/p/DPuHhbqDkrs/"}],
     titulo: "Dia das Crianças no Engenho",
-    chamada: "No dia: 10 mil visualizações. Uma semana depois: 1.500.",
+    chamada: "No dia: aproximadamente 9,5 mil visualizações. Uma semana depois: aproximadamente 1,7 mil.",
     categoria: "Festivais e comunitários",
     local: "Engenho [CONFIRMAR local completo]",
     ano: "2025",
@@ -223,11 +223,11 @@ window.CASES = [
     planejamento: "Prioridades: brincadeiras, crianças, interação e as personalidades.",
     mudou: "",
     reacao: "",
-    noDia: "Vídeo publicado no fim do evento: 10 mil visualizações.",
-    aftermovie: "Aftermovie publicado uma semana depois: 1.500 visualizações.",
+    noDia: "Vídeo publicado no fim do evento: aproximadamente 9,5 mil visualizações.",
+    aftermovie: "Aftermovie publicado uma semana depois: aproximadamente 1,7 mil visualizações.",
     resultado: "Os dois vídeos tinham propostas diferentes. O do dia acompanhou o momento do evento; o aftermovie trouxe a visão completa. A diferença de alcance não tem uma causa única.",
     aprendizado: "A internet valoriza o que é rápido e na hora. Planeje o vídeo do dia como entrega principal quando o público é ativo no Instagram e no TikTok.",
-    comparativo: { dia: 10000, depois: 1500 }
+    comparativo: { dia: 9500, depois: 1700 }
   },
   {
     id: "festa-do-frango",

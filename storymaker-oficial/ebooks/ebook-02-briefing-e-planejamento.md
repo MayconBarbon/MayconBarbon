@@ -652,8 +652,8 @@ No **evento infantil**, com **13 mil pessoas** e **10 personalidades**, a DocMe 
 
 | Vídeo | Quando foi postado | Visualizações |
 |---|---|---|
-| Vídeo do dia | No final do evento | 10 mil |
-| Aftermovie | Uma semana depois | 1.500 |
+| Vídeo do dia | No final do evento | aproximadamente 9.500 |
+| Aftermovie | Uma semana depois | aproximadamente 1.700 |
 
 [PREENCHER COM MATERIAL DA DOCME: data do evento, canal/perfil de publicação e duração de cada vídeo]
 

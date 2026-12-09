@@ -14,7 +14,7 @@ const ROOT = path.resolve(HERE, "../../STORYMAKER OFICIAL — APRESENTAÇÕES DO
 const SKILL = process.env.PPTX_SKILL || (() => { try { return execFileSync("bash", ["-c", "ls -d /root/.claude/skills/synced/*/pptx | head -1"]).toString().trim(); } catch { return ""; } })();
 const DIRS = {
   "00": "00 — Identidade visual e template mestre", bonus: "BÔNUS", demais: "07 — Demais aulas",
-  materiais: "Materiais complementares", exemplos: "Exemplos audiovisuais", roteiros: "Roteiros de gravação", pdfs: "Apresentações em PDF",
+  materiais: "Materiais complementares", exemplos: "Exemplos audiovisuais", roteiros: "Roteiros de gravação", pdfs: "Apresentações em PDF", tp: "Textos para o teleprompter (aula por aula)",
 };
 // nomes genéricos para as cópias das fotos (o nome do arquivo original pode trazer cliente ou evento)
 const GENERICO = {
@@ -153,6 +153,10 @@ async function empacota(id) {
   fs.writeFileSync(txt + ".md", tx.md);
   await htmlParaPdf(tx.html, txt + ".pdf");
   for (const ext of [".md", ".pdf"]) fs.copyFileSync(txt + ext, path.join(ROOT, DIRS.roteiros, path.basename(txt) + ext));
+  // só a fala, em texto simples, para o teleprompter (TP)
+  const tpNome = `Teleprompter — ${nome}.txt`;
+  fs.writeFileSync(path.join(dir, tpNome), tx.tp);
+  fs.copyFileSync(path.join(dir, tpNome), path.join(mk(path.join(ROOT, DIRS.tp)), tpNome));
   // vídeos, frames e imagens usados
   const files = usados(L); // (o template também recebe as imagens que usa)
   for (const f of files) {
