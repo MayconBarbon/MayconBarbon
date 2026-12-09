@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 4 — Como gravar vídeo com celular: kit, microfone e imprevistos
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como gravar vídeo com celular · kit para gravar vídeo com celular · kit storymaker · kit videomaker mobile · microfone para celular · microfone de lapela para celular · microfone para celular sem fio · filmmaker celular
 

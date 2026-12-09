@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 1 — Storymaker: o que é, o que faz e como começar
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** storymaker o que é · como ser storymaker · storymaker como começar · storymaker iniciante · storymaker do zero · storymaker e videomaker · videomaker mobile · filmmaker mobile · socialmaker · cobertura de eventos em tempo real
 

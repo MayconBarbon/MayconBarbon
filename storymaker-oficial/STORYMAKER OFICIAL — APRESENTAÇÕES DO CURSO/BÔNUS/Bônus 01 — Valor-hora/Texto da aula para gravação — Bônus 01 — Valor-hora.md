@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA BÔNUS — Financeiro: como calcular o seu valor-hora de storymaker
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** quanto cobra um storymaker · como calcular valor hora de trabalho · quanto cobrar por hora trabalhada · como precificar serviço · calculadora valor hora freelancer · quanto cobrar por hora freelancer · como precificar serviço de social media
 

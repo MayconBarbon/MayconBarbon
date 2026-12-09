@@ -32,7 +32,7 @@ def texto_da_aula(qual):
     titulo = corpo.splitlines()[0][3:].strip()
     corpo = "\n".join(corpo.splitlines()[1:]).strip()
     md = (f"# Texto da aula para gravação — {titulo}\n\n"
-          "O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. "
+          "O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. "
           "Os blocos marcados com \"(extra)\" podem ser cortados se a aula ficar longa.\n\n"
           f"{corpo}\n\n---\n\nMétodo desenvolvido pela DocMe Comunicação.\n")
     corpo_html = markdown.markdown(md, extensions=["tables", "sane_lists"])

@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 2 — Briefing: como fazer a cobertura de um evento
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** briefing storymaker · como fazer cobertura de um evento · cobertura de eventos redes sociais · social media para eventos · storymaker evento · storymaker casamento
 

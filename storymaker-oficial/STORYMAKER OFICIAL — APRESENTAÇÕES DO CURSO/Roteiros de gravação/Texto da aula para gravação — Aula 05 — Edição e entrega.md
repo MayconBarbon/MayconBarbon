@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 5 — Como editar vídeo no celular: CapCut e Reels no mesmo dia
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como editar vídeo no celular · CapCut para iniciantes · curso de CapCut · como fazer Reels no Instagram · Reels de eventos · storymaker edição · cobertura em tempo real · cobertura de stories em tempo real
 

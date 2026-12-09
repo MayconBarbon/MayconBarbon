@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 6 — Quanto cobra um storymaker: primeiro trabalho e proposta
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** quanto cobra um storymaker · quanto cobra um storymaker de casamento · quanto cobra um storymaker por evento · storymaker valor · videomaker mobile quanto cobrar · quanto ganha um storymaker
 

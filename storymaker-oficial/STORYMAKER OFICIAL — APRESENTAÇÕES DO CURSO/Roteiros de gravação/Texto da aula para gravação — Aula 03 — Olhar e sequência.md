@@ -1,6 +1,6 @@
 # Texto da aula para gravação — AULA 3 — Stories e Reels de evento que contam uma história
 
-O texto em parágrafos é para falar (teleprompter ou guia). **[TELA: ...]** indica o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
+O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA** indicam o que aparece na edição. Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 
 **Palavras-chave da aula (pesquisa de 05/12/2026):** reels de eventos · storymaker dicas · cobertura de eventos redes sociais · stories de evento · storymaker 15 anos · storymaker igreja
 
