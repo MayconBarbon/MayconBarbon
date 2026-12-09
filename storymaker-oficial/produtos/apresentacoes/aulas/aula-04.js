@@ -212,7 +212,7 @@ module.exports = {
         tempo: "1 min",
         experiencia: "Caso documentado no e-book (cap. 9, p. 31) e no roteiro da aula. Conte com as suas palavras: \"a mãe da noiva que atrasou\". [PREENCHER: detalhes do casamento, se puder ser contado, sem citar nomes — o próprio e-book deixa esse espaço em aberto.]",
         explicar: "Pressionar não ajuda. Deixe pronta, no roteiro previsto, uma lista de conteúdos de espera: detalhes da decoração, pessoas B e C da lista, convidados interagindo, bastidores (com consentimento), atrações que já estão funcionando.",
-        cuidado: "A foto é só de apoio. Não diga que é o casamento do caso.",
+        cuidado: "A foto é só de apoio (uso autorizado pelo casal). Não diga que é o casamento do caso.",
         transicao: "\"E quando não é um atraso, mas a programação inteira que muda?\"",
       },
     },

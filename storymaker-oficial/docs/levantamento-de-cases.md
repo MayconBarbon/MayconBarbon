@@ -41,10 +41,10 @@ Depois de preencher, os dados vão para `site/assets/js/cases.js`.
 | 14 | **Dia de Doar** | Teve storymaker. | "Dia de Doar 2025" | Links |
 | 15 | **Workshop Karla Corrente** | 2 dias de storymaker, gravado e editado no mesmo dia. | Pasta "Karla Corrente" (Workshop, Workshop2); "Depoimento - Karla Corrente 1 e 2.mov"; "Vídeo editado workshop.mov" | Autorização para usar os depoimentos (podem ir para a fileira de clientes) |
 | 16 | **Casamento da Aninha** | Teve storymaker. | "#Casamento Aninha Barros" (2024) | Confirmar nome e autorização |
-| 17 | **Casamento Carol Sampaio** (Para Sempre) | Mais de 30 stories, inclusive fotos únicas (pamonha, caldo de cana). | Não encontrado pelo nome | Tudo |
+| 17 | **Casamento Carol Sampaio** (Para Sempre) | Mais de 30 stories, inclusive fotos únicas (pamonha, caldo de cana). Uso da foto autorizado pelo casal (confirmado pelo fundador em 09/12/2026); foto usada na aula 04 do curso. | Não encontrado pelo nome | Material e links |
 | 18 | **Casamento com atraso** | Mãe da noiva atrasou ~1h; equipe seguiu produzindo. | — | Qual casamento foi |
 | 19 | **PiraBeer 2024** | Teve storymaker. | Não encontrado pelo nome | Material e links (nome confirmado: PiraBeer) |
-| 20 | **Inauguração da clínica da Débora** (SP) | Provável storymaker. | "FOTOS DEBORA E CIBELE" (2024) talvez relacionado | Confirmar nome, grafia e se teve storymaker |
+| 20 | **Inauguração da clínica da Débora** (SP) | Teve storymaker (confirmado pelo fundador em 09/12/2026). Foto usada na aula 02 do curso. | "FOTOS DEBORA E CIBELE" (2024) talvez relacionado | Confirmar nome e grafia |
 | 21 | **Artesã da flor no cachepô** | Vídeo feito em 5 min de conversa, editado no CapCut e entregue na hora; ela adorou e sempre reposta. Exemplo de **nível básico**. | — | Encontrar o vídeo, nome dela e autorização |
 
 ## Casos novos que aparecem nos 11 artigos do blog

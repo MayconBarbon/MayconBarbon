@@ -9,6 +9,8 @@ module.exports = {
     titulo: "Financeiro: como calcular o seu valor-hora de storymaker",
     duracao: "Aula bônus · cerca de 13 minutos",
     proxima: "Fim do curso",
+    // arquivos que vão junto com a aula (copiados pelo empacotar.js para a pasta da aula e para "Materiais complementares")
+    anexos: [{ arquivo: "../pdf/planilha-meu-valor-hora.xlsx", nome: "Planilha Meu valor-hora de storymaker.xlsx", selo: "BÔNUS DO CURSO" }],
   },
   slides: [
     {
@@ -193,7 +195,7 @@ module.exports = {
       type: "equacao", eyebrow: "Juntando tudo", title: "O total que as suas horas precisam pagar",
       items: [{ icon: "FiHome", texto: "Vida ideal" }, { icon: "FiSmartphone", texto: "Parcelas e reserva" }, { icon: "FiWifi", texto: "Custos do trabalho" }],
       resultado: "Total do mês",
-      legenda: "Total do mês ÷ horas que você quer trabalhar = **valor-hora mínimo**. No exemplo da aula, os R$1.500 viram quase R$1.800 por mês e, com 10 horas, o valor-hora sobe de R$150 para quase R$180.",
+      legenda: "Total do mês ÷ horas que você quer trabalhar = **valor-hora mínimo**. No exemplo da aula, os R$1.500 viram quase R$1.800 por mês e, com 10 horas, o valor-hora sobe de R$150 para quase R$180. Exemplo da aula: referência, não promessa.",
       notes: {
         tempo: "1 min",
         explicar: "Some a vida ideal, as parcelas do equipamento, a reserva para trocar e os custos do trabalho. Divida pelas horas que você quer trabalhar no mês. Esse é o seu valor-hora mínimo.",
@@ -293,23 +295,24 @@ module.exports = {
     {
       type: "material", eyebrow: "Material de apoio",
       title: "Sua conta, ==aba por aba==",
-      nome: "Planilha Meu valor-hora de storymaker", onde: "Excel · 6 abas, na ordem da aula · aba 5: orçamento",
+      nome: "Planilha Meu valor-hora de storymaker", onde: "Excel · Leia primeiro + 6 abas, na ordem da aula",
       capa: "pages/planilha-meu-valor-hora-p01.jpg", pagina: "pages/planilha-meu-valor-hora-p06.jpg", paginaRotulo: "Aba 5 · orçamento do evento",
-      selo: "EM DESENVOLVIMENTO",
+      selo: "BÔNUS DO CURSO",
       resumo: "Vida ideal, equipamento, custos, valor-hora, orçamento do evento e quando o equipamento se paga. Não diz quanto cobrar: mostra de onde vem o seu preço.",
-      uso: "**Quando usar:** no exercício desta aula e sempre que um cliente oferecer um valor.",
+      uso: "**Vem com esta aula.** Use no exercício e sempre que um cliente oferecer um valor.",
       notes: {
         tempo: "40 s",
         acao: "Mostre a aba \"Leia primeiro\" (à esquerda) e a aba 5 (à direita). As imagens são a planilha real, em branco.",
         explicar: "Cores: laranja-claro você preenche, cinza a planilha calcula, laranja é o resultado principal. Os resultados são referência para pensar, não tabela de mercado nem promessa de renda (aviso da própria planilha).",
-        cuidado: "Se a planilha vira bônus do curso ou produto à parte ainda é decisão do fundador. Até decidir, o selo fica \"EM DESENVOLVIMENTO\" e a gravação não deve dizer como a pessoa recebe a planilha [PREENCHER: decisão do fundador e forma de entrega].",
+        reforcar: "A planilha é bônus do curso e vem junto com esta aula: baixe o arquivo \"Planilha Meu valor-hora de storymaker.xlsx\" logo abaixo do vídeo. Abre no Excel, no Google Planilhas e no app de planilhas do celular.",
+        cuidado: "Na plataforma do curso, anexe o arquivo da planilha à aula bônus (ele está na pasta da aula).",
         transicao: "\"Para orçar um evento específico, com equipe e hora extra, tem outra planilha.\"",
       },
     },
     {
       type: "material", eyebrow: "Aprofunde seu conhecimento",
       title: "Orce cada ==evento==",
-      nome: "Planilha de custos e horas", onde: "Excel · abas de custos, pacotes, equipe e margem, hora extra",
+      nome: "Planilha de custos e horas", onde: "Excel · custos de cobertura, pacotes de serviço, equipe e margem, hora extra",
       capa: "pages/planilha-de-custos-e-horas-p01.jpg", pagina: "pages/planilha-de-custos-e-horas-p02.jpg", paginaRotulo: "Aba Custos de cobertura",
       selo: "VENDIDO À PARTE",
       resumo: "Monta o orçamento de um evento com todas as horas reais, compara pacotes, confere se a equipe cabe no contrato e calcula a hora extra.",
@@ -319,7 +322,7 @@ module.exports = {
         tempo: "40 s",
         acao: "Mostre a aba \"Custos de cobertura\": as horas já vêm com um exemplo (briefing 1 h, pré-produção que soma cerca de 3 h, deslocamento, evento, edição, envio, revisões) e os valores em reais ficam para você definir.",
         explicar: "A diferença: a planilha Meu valor-hora descobre o SEU valor-hora; a de custos e horas usa esse valor para orçar UM evento, com equipe, margem e hora extra.",
-        cuidado: "Material vendido à parte (também no Kit Lançamento). As abas Pacotes, Equipe e margem e Hora extra trazem exemplos de valores da DocMe: se mostrar, diga que são exemplos da prática, não tabela de preço.",
+        cuidado: "Material vendido à parte (também no Kit Lançamento). As abas Pacotes de serviço, Equipe e margem e Hora extra trazem exemplos de valores da DocMe: se mostrar, diga que são exemplos da prática, não tabela de preço.",
         transicao: "\"Para ler depois.\"",
       },
     },
@@ -344,7 +347,7 @@ module.exports = {
         "Se um cliente já ofereceu um valor, **coloque na planilha** e compare.",
       ],
       entrega: "O seu valor-hora mínimo e o preço mínimo de um evento.",
-      material: "Planilha Meu valor-hora de storymaker, abas 1 a 5.",
+      material: "Planilha Meu valor-hora de storymaker (vem com esta aula), abas 1 a 5.",
       icon: "FiDollarSign",
       notes: {
         tempo: "45 s",

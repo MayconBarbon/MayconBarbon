@@ -67,7 +67,7 @@ module.exports = {
         "Stories planejados por dia, um Reels final e um aftermovie",
       ],
       estrategia: "**Estratégia:** transformar as respostas do briefing num roteiro com prioridades, antes do evento. Quando tudo acontece ao mesmo tempo, é ele que deixa a equipe decidir rápido o que captar.",
-      fonte: { titulo: "Vídeo: congresso de dois dias (portfólio DocMe)", detalhe: "Instagram · mostrar 15 a 20 s · minutagem a definir na edição", link: "https://www.instagram.com/cide.brasil/reel/DZbVCdtMLhh/" },
+      fonte: { titulo: "Vídeo: congresso de dois dias (portfólio DocMe)", detalhe: "Perfil do evento no Instagram: @cide.brasil · mostrar 15 a 20 s · minutagem a definir na edição", link: "https://www.instagram.com/cide.brasil/reel/DZbVCdtMLhh/" },
       notes: {
         tempo: "1 min",
         acao: "Mostre 15 a 20 segundos do Reels do congresso (Instagram, não pôde ser baixado daqui). Escolha o trecho na edição e anote a minutagem no roteiro. Texto na tela sugerido: \"Briefing → roteiro → 15 stories por dia\".",
@@ -159,7 +159,7 @@ module.exports = {
       type: "declaracao", eyebrow: "Bloco 6 · O que não pode faltar",
       text: "\"Em que vocês ==mais investiram==?\"",
       sub: "Se o cliente gastou na decoração, ela precisa estar nos stories. E pergunte o contrário: o que ele não quer que apareça.",
-      image: { src: "img/clinica-sp.jpg", w: 4.6, h: 4.8, pos: "center", caption: "Inauguração de clínica · cobertura DocMe" },
+      image: { src: "img/clinica-sp.jpg", w: 4.6, h: 4.8, pos: "center", caption: "Inauguração de clínica · cobertura storymaker da DocMe" },
       notes: {
         tempo: "30 s",
         explicar: "Essa pergunta é de ouro. Estrutura, decoração, cenografia, atrações, marcas e patrocinadores: tudo em que o cliente investiu vira prioridade no roteiro.",

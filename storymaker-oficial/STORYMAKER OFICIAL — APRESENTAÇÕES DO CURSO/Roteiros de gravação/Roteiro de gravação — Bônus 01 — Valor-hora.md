@@ -153,21 +153,22 @@ Método desenvolvido pela DocMe Comunicação.
 
 ## Slide 21 — Sua conta, aba por aba
 
-- **Na tela:** Material: Planilha Meu valor-hora de storymaker — Excel · 6 abas, na ordem da aula · aba 5: orçamento [EM DESENVOLVIMENTO]
+- **Na tela:** Material: Planilha Meu valor-hora de storymaker — Excel · Leia primeiro + 6 abas, na ordem da aula [BÔNUS DO CURSO]
 - **Tempo:** 40 s
 - **O que explicar:** Cores: laranja-claro você preenche, cinza a planilha calcula, laranja é o resultado principal. Os resultados são referência para pensar, não tabela de mercado nem promessa de renda (aviso da própria planilha).
+- **Reforce:** A planilha é bônus do curso e vem junto com esta aula: baixe o arquivo "Planilha Meu valor-hora de storymaker.xlsx" logo abaixo do vídeo. Abre no Excel, no Google Planilhas e no app de planilhas do celular.
 - **Ação na gravação:** Mostre a aba "Leia primeiro" (à esquerda) e a aba 5 (à direita). As imagens são a planilha real, em branco.
 - **Transição:** "Para orçar um evento específico, com equipe e hora extra, tem outra planilha."
-- **Cuidado:** Se a planilha vira bônus do curso ou produto à parte ainda é decisão do fundador. Até decidir, o selo fica "EM DESENVOLVIMENTO" e a gravação não deve dizer como a pessoa recebe a planilha [PREENCHER: decisão do fundador e forma de entrega].
+- **Cuidado:** Na plataforma do curso, anexe o arquivo da planilha à aula bônus (ele está na pasta da aula).
 
 ## Slide 22 — Orce cada evento
 
-- **Na tela:** Material: Planilha de custos e horas — Excel · abas de custos, pacotes, equipe e margem, hora extra [VENDIDO À PARTE]
+- **Na tela:** Material: Planilha de custos e horas — Excel · custos de cobertura, pacotes de serviço, equipe e margem, hora extra [VENDIDO À PARTE]
 - **Tempo:** 40 s
 - **O que explicar:** A diferença: a planilha Meu valor-hora descobre o SEU valor-hora; a de custos e horas usa esse valor para orçar UM evento, com equipe, margem e hora extra.
 - **Ação na gravação:** Mostre a aba "Custos de cobertura": as horas já vêm com um exemplo (briefing 1 h, pré-produção que soma cerca de 3 h, deslocamento, evento, edição, envio, revisões) e os valores em reais ficam para você definir.
 - **Transição:** "Para ler depois."
-- **Cuidado:** Material vendido à parte (também no Kit Lançamento). As abas Pacotes, Equipe e margem e Hora extra trazem exemplos de valores da DocMe: se mostrar, diga que são exemplos da prática, não tabela de preço.
+- **Cuidado:** Material vendido à parte (também no Kit Lançamento). As abas Pacotes de serviço, Equipe e margem e Hora extra trazem exemplos de valores da DocMe: se mostrar, diga que são exemplos da prática, não tabela de preço.
 
 ## Slide 23 — No site Storymaker Oficial
 

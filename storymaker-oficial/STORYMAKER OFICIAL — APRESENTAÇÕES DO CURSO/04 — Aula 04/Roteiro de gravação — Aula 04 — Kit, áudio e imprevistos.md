@@ -112,7 +112,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **O que explicar:** Pressionar não ajuda. Deixe pronta, no roteiro previsto, uma lista de conteúdos de espera: detalhes da decoração, pessoas B e C da lista, convidados interagindo, bastidores (com consentimento), atrações que já estão funcionando.
 - **Experiência real:** Caso documentado no e-book (cap. 9, p. 31) e no roteiro da aula. Conte com as suas palavras: "a mãe da noiva que atrasou". [PREENCHER: detalhes do casamento, se puder ser contado, sem citar nomes — o próprio e-book deixa esse espaço em aberto.]
 - **Transição:** "E quando não é um atraso, mas a programação inteira que muda?"
-- **Cuidado:** A foto é só de apoio. Não diga que é o casamento do caso.
+- **Cuidado:** A foto é só de apoio (uso autorizado pelo casal). Não diga que é o casamento do caso.
 
 ## Slide 15 — O cronograma mudou, e ninguém avisou
 

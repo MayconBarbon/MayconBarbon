@@ -35,7 +35,7 @@ Método desenvolvido pela DocMe Comunicação.
 
 ## Slide 5 — O briefing virou roteiro
 
-- **Na tela:** Imagem: frames/congresso-de-dois-dias.jpg — Vídeo: congresso de dois dias (portfólio DocMe) (Instagram · mostrar 15 a 20 s · minutagem a definir na edição)
+- **Na tela:** Imagem: frames/congresso-de-dois-dias.jpg — Vídeo: congresso de dois dias (portfólio DocMe) (Perfil do evento no Instagram: @cide.brasil · mostrar 15 a 20 s · minutagem a definir na edição)
 - **Tempo:** 1 min
 - **O que explicar:** Antes do evento, o briefing virou um roteiro com prioridades: quinze stories planejados por dia, um Reels final e um aftermovie. Quando tudo acontece ao mesmo tempo, é esse roteiro que deixa a equipe decidir rápido o que captar.
 - **Experiência real:** Documentado no levantamento interno de cases: o roteiro de captação desse congresso tinha cronograma com prioridade por horário, 15 stories por dia (com cena, texto e duração), Reels final de até 2 minutos e aftermovie horizontal de até 3 minutos. [PREENCHER: história real do fundador sobre o briefing desse congresso: quanto tempo durou e o que foi perguntado.]

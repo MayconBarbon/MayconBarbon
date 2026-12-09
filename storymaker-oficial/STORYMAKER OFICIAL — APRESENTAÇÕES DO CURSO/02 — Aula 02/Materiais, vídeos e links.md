@@ -15,7 +15,7 @@
 
 | Slide | O que é | Arquivo e minutagem | Link do vídeo completo |
 |---|---|---|---|
-| 5 | Vídeo: congresso de dois dias (portfólio DocMe) | Instagram · mostrar 15 a 20 s · minutagem a definir na edição | https://www.instagram.com/cide.brasil/reel/DZbVCdtMLhh/ |
+| 5 | Vídeo: congresso de dois dias (portfólio DocMe) | Perfil do evento no Instagram: @cide.brasil · mostrar 15 a 20 s · minutagem a definir na edição | https://www.instagram.com/cide.brasil/reel/DZbVCdtMLhh/ |
 | 2 | Tudo começa antes do evento. Começa numa conversa. | Workshop de dois dias · workshop.mp4 · 00:39 | — |
 
 ## Artigos do site

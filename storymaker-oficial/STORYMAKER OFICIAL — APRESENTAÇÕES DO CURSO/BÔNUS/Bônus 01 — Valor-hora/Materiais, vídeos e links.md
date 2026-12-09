@@ -4,9 +4,15 @@
 
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
-| 21 | Planilha Meu valor-hora de storymaker | Excel · 6 abas, na ordem da aula · aba 5: orçamento | EM DESENVOLVIMENTO | — |
-| 22 | Planilha de custos e horas | Excel · abas de custos, pacotes, equipe e margem, hora extra | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
+| 21 | Planilha Meu valor-hora de storymaker | Excel · Leia primeiro + 6 abas, na ordem da aula | BÔNUS DO CURSO | — |
+| 22 | Planilha de custos e horas | Excel · custos de cobertura, pacotes de serviço, equipe e margem, hora extra | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
 | 16 | Página mostrada na tela | Planilha Meu valor-hora de storymaker · aba 4. Meu valor-hora | — | — |
+
+## Arquivos que vão junto com esta aula
+
+| Arquivo | Situação |
+|---|---|
+| `Planilha Meu valor-hora de storymaker.xlsx` (nesta pasta) | BÔNUS DO CURSO |
 
 ## Vídeos e frames
 

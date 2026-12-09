@@ -59,6 +59,7 @@ Antes de escrever títulos, textos do site, nomes de produtos, descrições, leg
 - **Nenhum material cita o evento pelo nome** (blog, e-books, guias, checklists, catálogo). Usar nomes genéricos: confraternização de fim de ano, evento infantil, congresso em São Paulo, congresso de negócios, congresso empresarial regional, evento nacional, casamento com mais de 30 atrações, circuito gastronômico, workshop de dois dias. O script `produtos/nomes_genericos.py` faz a troca e o gerador do blog bloqueia nomes conhecidos. Os nomes reais ficam só nos documentos internos (`docs/`).
 - Evento de grande porte (artigo 10): equipe de cerca de 25 pessoas, público de cerca de 13 mil pessoas, em média 25 palestrantes.
 - O evento citado como "CID Brasil" se chama **CIDE** (CIDE 2026).
+- **Exceção pedida pelo fundador (09/12/2026):** no slide do exemplo do congresso (aula 02 do curso), o QR e o crédito mostram o perfil do evento no Instagram (@cide.brasil). O título e a fala continuam com o nome genérico "congresso de dois dias".
 
 - Nunca usar o nome pessoal do fundador. Assinatura: "Método desenvolvido pela DocMe Comunicação."
 - **A foto do fundador pode ser usada** em momentos-chave (site, e-books, perfil, convite da live), com a legenda "Fundador da DocMe Comunicação". Foto oficial: `site/assets/img/fundador.jpg` (retrato no estúdio).

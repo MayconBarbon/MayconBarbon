@@ -105,6 +105,10 @@ function materiais(L, nome) {
   lin.push("## Materiais citados", "", "| Slide | Material | Onde | Situação | Link |", "|---|---|---|---|---|");
   for (const s of mats) lin.push(`| ${L.slides.indexOf(s) + 1} | ${s.nome} | ${s.onde} | ${s.selo} | ${s.link || "—"} |`);
   for (const s of pags) lin.push(`| ${L.slides.indexOf(s) + 1} | Página mostrada na tela | ${s.rodape || s.pagina} | — | — |`);
+  if ((m.anexos || []).length) {
+    lin.push("", "## Arquivos que vão junto com esta aula", "", "| Arquivo | Situação |", "|---|---|");
+    for (const a of m.anexos) lin.push(`| \`${a.nome}\` (nesta pasta) | ${a.selo} |`);
+  }
   lin.push("", "## Vídeos e frames", "", "| Slide | O que é | Arquivo e minutagem | Link do vídeo completo |", "|---|---|---|---|");
   for (const s of vids) {
     const i = L.slides.indexOf(s) + 1;
@@ -154,6 +158,13 @@ async function empacota(id) {
     if (id === "template-mestre") continue;
     const ex = mk(path.join(ROOT, DIRS.exemplos, sub === "videos" ? "videos" : "frames"));
     fs.copyFileSync(path.join(ASSETS, f), path.join(ex, nomeCopia(base)));
+  }
+  // arquivos que acompanham a aula (ex.: a planilha da aula bônus)
+  for (const a of m.anexos || []) {
+    const src = path.resolve(HERE, a.arquivo);
+    fs.copyFileSync(src, path.join(dir, a.nome));
+    const inc = mk(path.join(ROOT, "Materiais complementares", "Incluídos no curso"));
+    fs.copyFileSync(src, path.join(inc, a.nome.replace(/(\.[^.]+)$/, ` (${a.selo.toLowerCase()})$1`)));
   }
   const mt = materiais(L, nome);
   fs.writeFileSync(path.join(dir, "Materiais, vídeos e links.md"), mt.md);
