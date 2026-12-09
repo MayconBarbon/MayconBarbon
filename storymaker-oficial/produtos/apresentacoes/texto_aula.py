@@ -6,6 +6,7 @@ import json, os, re, sys
 import markdown
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.dont_write_bytecode = True  # não deixa cache .pyc no repositório
 sys.path.insert(0, os.path.join(HERE, ".."))
 from nomes_genericos import PARES, PROIBIDOS  # noqa: E402
 
