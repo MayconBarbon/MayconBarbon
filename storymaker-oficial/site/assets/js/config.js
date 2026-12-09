@@ -23,8 +23,8 @@ window.SITE_CONFIG = {
   marca: "Storymaker Oficial",
   assinatura: "Método desenvolvido pela DocMe Comunicação.",
   dominio: "https://storymakeroficial.com.br",
-  instagram: "", // [PREENCHER] ex.: https://instagram.com/storymakeroficial
-  emailContato: "", // [PREENCHER]
+  instagram: "", // [PREENCHER quando o perfil for criado] ex.: https://www.instagram.com/storymakeroficial
+  emailContato: "contato@storymakeroficial.com.br", // criar esta caixa na Hostinger (hPanel > E-mails) antes de publicar o site
   docmeSite: "", // [PREENCHER] site da DocMe Comunicação
 
   produtos: [

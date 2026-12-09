@@ -171,6 +171,13 @@
     }
   }
 
+  var C2 = window.SITE_CONFIG || {}; // contato no rodapé (só quando preenchido no config.js)
+  document.querySelectorAll("[data-contato]").forEach(function (el) {
+    var partes = [];
+    if (C2.instagram) partes.push('<a href="' + C2.instagram + '" target="_blank" rel="noopener">Instagram</a>');
+    if (C2.emailContato) partes.push('<a href="mailto:' + C2.emailContato + '">' + C2.emailContato + "</a>");
+    if (partes.length) { el.innerHTML = partes.join(" · "); el.hidden = false; }
+  });
   var ano = document.getElementById("ano");
   if (ano) ano.textContent = new Date().getFullYear();
 })();

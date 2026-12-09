@@ -240,6 +240,8 @@ details p { color: var(--suave); margin: 12px 0 0; }
 .rodape__nav { display: flex; flex-wrap: wrap; gap: 20px; }
 .rodape__nav a { text-decoration: none; }
 .rodape__nav a:hover { color: #fff; }
+.rodape__contato { grid-column: 1 / -1; margin: 0; }
+.rodape__contato a { color: #fff; }
 .rodape__mini { grid-column: 1 / -1; font-size: .85rem; color: #8f8d96; border-top: 1px solid #34333a; padding-top: 22px; margin: 0; }
 
 /* página de case */

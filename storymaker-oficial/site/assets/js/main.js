@@ -29,6 +29,13 @@
   // ---------- comum ----------
   document.querySelectorAll("[data-assinatura]").forEach(function (el) { el.textContent = C.assinatura || ""; });
   document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  // contato no rodapé: só aparece quando o config.js tiver o Instagram e/ou o e-mail
+  document.querySelectorAll("[data-contato]").forEach(function (el) {
+    var partes = [];
+    if (C.instagram) partes.push('<a href="' + C.instagram + '" target="_blank" rel="noopener">Instagram ' + (C.instagram.replace(/\/+$/, "").split("/").pop() ? "@" + C.instagram.replace(/\/+$/, "").split("/").pop() : "") + "</a>");
+    if (C.emailContato) partes.push('<a href="mailto:' + C.emailContato + '">' + C.emailContato + "</a>");
+    if (partes.length) { el.innerHTML = partes.join(" · "); el.hidden = false; }
+  });
 
   var btn = $(".menu-btn"), menu = $("#menu");
   if (btn && menu) {
