@@ -1,0 +1,15 @@
+/* Página da isca gratuita "Seu evento é amanhã" — complementa style.css e cadastro.css */
+.isca-hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
+.isca-lista { margin: 22px 0 0; padding-left: 20px; display: grid; gap: 6px; font-weight: 500; }
+.isca-form { background: #fff; color: var(--texto); border-radius: var(--raio); padding: 28px; box-shadow: 0 30px 60px rgba(80, 25, 0, .25); display: grid; gap: 16px; }
+.isca-form h2 { font-size: 1.35rem; margin: 0; }
+.btn--bloco { width: 100%; }
+.isca-erro { margin: 0; background: #fdecea; color: #8a1c12; border-radius: var(--raio-sm); padding: 10px 12px; font-size: .95rem; }
+.isca-priv { margin: 0; font-size: .85rem; color: var(--suave); }
+.isca-ok { display: grid; gap: 18px; }
+.isca-oferta { margin-top: 36px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: center; border: 2px solid var(--laranja); background: var(--laranja-claro); border-radius: var(--raio); padding: 28px; }
+.isca-oferta h2 { font-size: clamp(1.35rem, 2.6vw, 1.75rem); }
+.isca-oferta ul { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.isca-oferta__preco { text-align: center; display: grid; gap: 8px; justify-items: center; }
+.isca-oferta__preco small { color: var(--suave); }
+@media (max-width: 760px) { .isca-hero, .isca-oferta { grid-template-columns: 1fr; } .isca-form { padding: 22px; } }

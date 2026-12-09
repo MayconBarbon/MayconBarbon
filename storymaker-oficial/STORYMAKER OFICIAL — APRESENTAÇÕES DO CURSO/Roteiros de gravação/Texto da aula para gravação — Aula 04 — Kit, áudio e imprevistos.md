@@ -5,7 +5,7 @@ O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA**
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como gravar vídeo com celular · kit para gravar vídeo com celular · kit storymaker · kit videomaker mobile · microfone para celular · microfone de lapela para celular · microfone para celular sem fio · filmmaker celular
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** montar o kit, captar com segurança, garantir o áudio e reagir a imprevistos sem perder a história.
-**Material de apoio:** Checklist de áudio (bônus) · Checklist de pré-produção (bônus) · Checklist de cobertura (à parte).
+**Material de apoio:** Checklist de áudio (bônus) · Checklist de pré-produção (bônus).
 
 ### Abertura (0:00–0:45)
 
@@ -23,7 +23,7 @@ O que não pode faltar: celular carregado e com memória livre, power bank carre
 
 [TELA: "Estrutura da equipe em evento grande: até 5 celulares e 3 power banks"]
 
-Como referência: num evento grande, a nossa equipe leva até cinco celulares e três power banks, para não perder nenhuma cena. Mas isso é referência, não exigência. Você começa com o que tem.
+Como referência: num evento grande, a minha equipe leva até cinco celulares e três power banks, para não perder nenhuma cena. Mas isso é referência, não exigência. Você começa com o que tem.
 
 ### Gravar na vertical (2:30–4:00)
 
@@ -34,6 +34,10 @@ Stories e Reels são verticais. Grave sempre na vertical.
 Três cuidados. Limpe a lente antes de começar: parece bobo, mas muda tudo. Procure uma luz agradável e evite gravar contra a luz forte. E deixe as coisas importantes no centro da tela: em cima e embaixo, a interface do Instagram cobre parte da imagem.
 
 Grave cenas curtas, de poucos segundos, e varie distância e assunto, como você aprendeu na aula passada.
+
+[TELA: "Configuração de set no celular" · trava de foco e exposição · 1080p 30 fps ou 60 fps · luz a seu favor]
+
+E aqui vai um detalhe de quem tem vinte anos de set e que quase ninguém ensina no celular: em festa escura ou com luz de palco piscando, o automático do celular se perde. Toque na tela sobre o rosto da pessoa, segure até travar o foco e a exposição, e baixe um pouco o brilho deslizando o dedo para baixo. Isso salva a pele estourada e dá cara de cinema ao seu vídeo. E na dúvida de configuração: 1080p a 30 quadros por segundo para falas e histórias, ou 60 quadros quando quiser fazer câmera lenta de detalhes.
 
 ### Exemplo real na tela: Lançamento de livro (noite de autógrafos) (~1:00)
 
@@ -49,7 +53,7 @@ Agora, o assunto que mais derruba coberturas: o áudio.
 
 Uma imagem bonita não substitui uma fala que ninguém consegue ouvir. Em casamentos, festas e eventos com discurso, o áudio carrega parte essencial da história. E o celular perto da ação nem sempre capta bem: distância, música, eco e barulho do público mudam o resultado.
 
-A regra da nossa equipe é a redundância: se é uma câmera, leve duas; se é um áudio, leve dois.
+Na minha experiência de mais de 20 anos de set, a regra é a redundância: se é uma câmera, leve duas; se é um áudio, leve dois.
 
 [TELA: "Fonte principal: microfone em quem fala · Backup: gravador na mesa de som ou num ponto seguro"]
 
@@ -61,7 +65,7 @@ Mas atenção: converse antes com o técnico de som. Nada de ligar na mesa sem c
 
 Antes de começar, teste alguns segundos de cada fonte ouvindo com fone. Combine uma palma no início, para alinhar as fontes na edição. Nos intervalos, confira bateria e gravação. E anote os horários das falas importantes.
 
-A gente aprendeu isso na prática: já perdemos áudios. O vídeo só foi entregue porque havia uma segunda fonte. Por isso, toda cobertura tem duas.
+Eu aprendi isso na prática: já perdi áudio. O vídeo só foi entregue porque havia uma segunda fonte. Por isso, toda cobertura tem duas.
 
 ### Em igreja e cerimônias (extra · ~1:00)
 
@@ -77,13 +81,13 @@ Discrição é parte do trabalho. Movimente-se só onde é permitido e nunca int
 
 Agora, os imprevistos. Eles vão acontecer. A diferença está em como você reage.
 
-**Atraso.** Em um casamento, a mãe da noiva, que também era madrinha, atrasou. A noiva não quis começar sem ela. Pressionar não ajuda. A equipe usou a espera: padrinhos, convidados, detalhes da decoração, a expectativa. Quando a cerimônia começou, voltou para as cenas essenciais. A história não parou. Só mudou de ordem.
+**Atraso.** Em um casamento, a mãe da noiva, que também era madrinha, atrasou. A noiva não quis começar sem ela. Pressionar não ajuda. A gente usou a espera: padrinhos, convidados, detalhes da decoração, a expectativa. Quando a cerimônia começou, voltou para as cenas essenciais. A história não parou. Só mudou de ordem.
 
 [TELA: "Atraso: a história muda de ordem, não para"]
 
-**Programação que muda.** Em um congresso de negócios de dois dias, a equipe tinha tudo planejado com cada palestrante. Mas os horários mudaram, e ninguém avisou a equipe. Um palestrante passou para um horário em que já havia outra cobertura. Não deu para entregar cada material logo depois de cada palestra, como combinado.
+**Programação que muda.** Em um congresso de negócios de dois dias, a minha equipe tinha tudo planejado com cada palestrante. Mas os horários mudaram, e ninguém avisou a gente. Um palestrante passou para um horário em que já havia outra cobertura. Não deu para entregar cada material logo depois de cada palestra, como combinado.
 
-O que a equipe fez: explicou a situação ao contratante, alinhou o que ainda dava para entregar e combinou um novo prazo. Parte foi entregue no dia seguinte e o resto ao longo da semana. Os palestrantes aceitaram.
+O que eu fiz: expliquei a situação ao contratante, alinhei o que ainda dava para entregar e combinei um novo prazo. Parte foi entregue no dia seguinte e o resto ao longo da semana. Os palestrantes aceitaram.
 
 [TELA: "Programação mudou: avise · explique o impacto · combine o novo prazo antes de prometer"]
 
@@ -93,13 +97,13 @@ A lição: combine no briefing quem avisa as mudanças e quem aprova novos prazo
 
 **Internet ruim.** Avise o cliente, organize os arquivos e combine que ele posta assim que o sinal voltar.
 
-**Cena perdida.** Se um momento importante não foi gravado, conte ao cliente e proponha uma alternativa honesta. Num aniversário infantil, a equipe perdeu o parabéns. Uma fotógrafa sugeriu colocar o depoimento do pai antes e usar as fotos daquele momento. Ficou bonito. Mas sempre deixando claro que eram fotos, nunca fingindo que era uma gravação.
+**Cena perdida.** Se um momento importante não foi gravado, conte ao cliente e proponha uma alternativa honesta. Num aniversário infantil, a gente perdeu o parabéns. Uma fotógrafa sugeriu colocar o depoimento do pai antes e usar as fotos daquele momento. Ficou bonito. Mas sempre deixando claro que eram fotos, nunca fingindo que era uma gravação.
 
 ### Quando a equipe cresce (extra · ~0:45)
 
 [TELA: "Evento grande: ~25 pessoas · transmissão, telões, fotografia · 2 storymakers com 5 celulares"]
 
-Só para você ter uma referência de escala: num evento corporativo de grande porte, a nossa equipe teve cerca de vinte e cinco pessoas, com transmissão, telões, fotografia e vídeo. A frente de storymaker eram duas pessoas com cinco celulares. O papel delas não era substituir as câmeras: era produzir o conteúdo vertical no ritmo das redes. Mesmo nesse tamanho, o método é o mesmo que você está aprendendo. Primeiro domine a cobertura simples; a complexidade vem com a prática.
+Só para você ter uma referência de escala: num evento corporativo de grande porte, a minha equipe teve cerca de vinte e cinco pessoas, com transmissão, telões, fotografia e vídeo. A frente de storymaker eram duas pessoas com cinco celulares. O papel delas não era substituir as câmeras: era produzir o conteúdo vertical no ritmo das redes. Mesmo nesse tamanho, o método é o mesmo que você está aprendendo. Primeiro domine a cobertura simples; a complexidade vem com a prática.
 
 ### Exercício e fechamento (9:30–11:00)
 

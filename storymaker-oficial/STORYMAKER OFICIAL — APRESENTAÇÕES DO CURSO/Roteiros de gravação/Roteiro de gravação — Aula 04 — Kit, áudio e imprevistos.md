@@ -1,8 +1,8 @@
 # Roteiro de gravação — Aula 04: Como gravar vídeo com celular: kit, microfone e imprevistos
 
-Apresentação: `Aula 04 — Kit, áudio e imprevistos.pptx` · 27 slides · Aula 04 de 06 · cerca de 21 minutos
+Apresentação: `Aula 04 — Kit, áudio e imprevistos.pptx` · 27 slides · Aula 04 de 06 · cerca de 22 minutos
 
-Tempo somado das notas: **20 min 45 s**
+Tempo somado das notas: **21 min 30 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -56,9 +56,18 @@ Método desenvolvido pela DocMe Comunicação.
 - **Tempo:** 1 min 15 s
 - **O que explicar:** Stories e Reels são verticais: grave sempre na vertical. Três cuidados: lente limpa, luz agradável e o que importa no centro da tela. E cenas curtas, variando aberto, médio e fechado.
 - **Ação na gravação:** Cena de apoio: celular na vertical com as áreas de segurança marcadas (topo e rodapé cobertos pela interface). Limpe a lente do celular na frente da câmera.
-- **Transição:** "Agora um exemplo real, em que o som pesa muito."
+- **Transição:** "E antes de apertar o botão, uma configuração que quase ninguém ensina."
 
-## Slide 8 — O áudio é metade da história
+## Slide 8 — Antes de gravar, trave o foco e a luz
+
+- **Tempo:** 1 min 15 s
+- **O que explicar:** Toque na tela sobre o rosto da pessoa, segure até travar o foco e a exposição, e baixe um pouco o brilho deslizando o dedo para baixo. Isso salva a pele estourada e dá cara de cinema ao seu vídeo. Na dúvida de configuração: 1080p a 30 quadros por segundo para falas e histórias, ou 60 quadros quando quiser fazer câmera lenta de detalhes. E se posicione com a luz do palco ou do buffet a seu favor, atrás de você.
+- **Experiência real:** "E aqui vai um detalhe de quem tem vinte anos de set e que quase ninguém ensina no celular: em festa escura ou com luz de palco piscando, o automático do celular se perde."
+- **Ação na gravação:** Mostre na tela do celular: toque e segure sobre o rosto até aparecer a trava de foco e exposição; deslize o dedo para baixo para baixar o brilho. Depois abra as configurações da câmera e mostre onde fica 1080p 30 fps e 60 fps.
+- **Transição:** "Agora um exemplo real, em que o som pesa muito."
+- **Cuidado:** O nome da trava muda conforme o celular (no iPhone aparece "Bloqueio AE/AF"; no Android, costuma ser um cadeado ou "bloquear foco"). Mostre no seu aparelho.
+
+## Slide 9 — O áudio é metade da história
 
 - **Na tela:** Vídeo embutido: clip-lancamento.mp4 — Vídeo: Lançamento de livro (noite de autógrafos) (lancamento-livro.mp4 · trecho 00:34–00:52 · vídeo completo no Drive)
 - **Tempo:** 1 min
@@ -67,7 +76,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** Dê play no vídeo dentro do celular (18 s, trecho 00:34–00:52). Texto na tela da edição: "Com fala, o áudio é metade da história".
 - **Transição:** "Vamos olhar o vídeo completo quadro a quadro, só pensando no som."
 
-## Slide 9 — Onde o som decide se a cena entra
+## Slide 10 — Onde o som decide se a cena entra
 
 - **Na tela:** Frames: Chegada (lancamento-livro.mp4 · 01:12) · Fala ao microfone (lancamento-livro.mp4 · 00:34) · Duas falas no palco (lancamento-livro.mp4 · 00:50) · Depoimento (lancamento-livro.mp4 · 00:40) · Dedicatória (lancamento-livro.mp4 · 01:16)
 - **Tempo:** 1 min
@@ -76,14 +85,14 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** Se quiser, abra o vídeo completo pelo QR do slide anterior e mostre os momentos 00:34, 00:40 e 00:50.
 - **Transição:** "E aí vem a regra mais importante da aula."
 
-## Slide 10 — Se é uma câmera, leve duas. Se é um áudio, leve dois.
+## Slide 11 — Se é uma câmera, leve duas. Se é um áudio, leve dois.
 
 - **Tempo:** 40 s
 - **O que explicar:** Leia a frase devagar. Uma fonte é nenhuma: se ela falhar, não tem como voltar no tempo.
 - **Experiência real:** Fato documentado (Checklist de áudio e roteiro): "Já perdemos áudios. O vídeo só foi entregue porque havia uma segunda fonte. Por isso, toda cobertura tem duas." [PREENCHER: em que tipo de evento o áudio se perdeu e qual fonte salvou a entrega, se o fundador quiser contar. Sem nome do evento.]
 - **Transição:** "Na prática, o que são essas duas fontes?"
 
-## Slide 11 — Duas fontes, sempre
+## Slide 12 — Duas fontes, sempre
 
 - **Tempo:** 1 min
 - **O que explicar:** Fonte principal: microfone de lapela para celular (com fio ou sem fio) em quem vai falar. Backup: gravador na saída da mesa de som ou posicionado num ponto seguro. Converse antes com o técnico de som.
@@ -91,7 +100,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Transição:** "E como garantir que as duas fontes funcionaram?"
 - **Cuidado:** Não cite marca nem modelo de microfone como recomendação; o curso não tem essa lista documentada.
 
-## Slide 12 — Antes, durante e depois de cada fala
+## Slide 13 — Antes, durante e depois de cada fala
 
 - **Tempo:** 1 min
 - **O que explicar:** Estes passos estão no Checklist de áudio (bônus do curso), nas partes 3, 4 e 5. O teste com fone está destacado porque é o que mais se pula.
@@ -99,14 +108,14 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** Bata uma palma na frente da câmera para mostrar a sincronia.
 - **Transição:** "Um lugar onde o áudio e a discrição pedem cuidado extra: a igreja."
 
-## Slide 13 — Quem cuida do espaço define as regras
+## Slide 14 — Quem cuida do espaço define as regras
 
 - **Tempo:** 50 s
 - **O que explicar:** Bloco extra (pode cortar se a aula ficar longa). Casamento na igreja tem um cuidado a mais: as regras são de quem cuida do espaço, inclusive para o áudio (onde pode ficar o gravador, se pode usar a saída da mesa).
 - **Exemplos:** Artigo do site: "Storymaker em igreja: como planejar uma cobertura respeitosa".
 - **Transição:** "Agora, os imprevistos. Eles vão acontecer. A diferença está em como você reage."
 
-## Slide 14 — O roteiro é um norte: a história muda de ordem
+## Slide 15 — O roteiro é um norte: a história muda de ordem
 
 - **Tempo:** 1 min
 - **O que explicar:** Pressionar não ajuda. Deixe pronta, no roteiro previsto, uma lista de conteúdos de espera: detalhes da decoração, pessoas B e C da lista, convidados interagindo, bastidores (com consentimento), atrações que já estão funcionando.
@@ -114,7 +123,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Transição:** "E quando não é um atraso, mas a programação inteira que muda?"
 - **Cuidado:** A foto é só de apoio (uso autorizado pelo casal). Não diga que é o casamento do caso.
 
-## Slide 15 — O cronograma mudou, e ninguém avisou
+## Slide 16 — O cronograma mudou, e ninguém avisou
 
 - **Tempo:** 1 min 15 s
 - **O que explicar:** O erro foi externo e a equipe estava preparada. Mas a solução não estava combinada antes: foi negociada no meio do evento. Deu certo porque a equipe continuou trabalhando, explicou o impacto com clareza e propôs uma alternativa antes de prometer algo impossível.
@@ -123,7 +132,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Transição:** "Desse caso saiu um protocolo que você pode levar para todo evento."
 - **Cuidado:** O e-book cita nomes de pessoas da equipe nesse capítulo. Não leia esses nomes na gravação.
 
-## Slide 16 — Mudou o plano? Avise e combine antes de prometer
+## Slide 17 — Mudou o plano? Avise e combine antes de prometer
 
 - **Tempo:** 1 min
 - **O que explicar:** Protocolo do e-book (cap. 8, p. 29 e 30), parte "durante o evento". A parte "antes do evento" entra no briefing: quem é o organizador, quem é o contratante, quem confirma mudanças, como você será avisado, quem aprova novo prazo e uma alternativa pré-combinada (por exemplo, entrega pelo Drive no dia seguinte).
@@ -131,7 +140,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** A página 30 aparece ampliada no slide 22 (material do e-book).
 - **Transição:** "E os imprevistos menores, que acontecem em quase todo evento?"
 
-## Slide 17 — Resposta rápida para o que mais acontece
+## Slide 18 — Resposta rápida para o que mais acontece
 
 - **Tempo:** 1 min 15 s
 - **O que explicar:** Regra do projeto: imprevisto com arquivo perdido, sempre contar ao cliente e apresentar a alternativa como solução criativa.
@@ -139,19 +148,19 @@ Método desenvolvido pela DocMe Comunicação.
 - **Experiência real:** Cena perdida (documentada no roteiro e no artigo do site): num aniversário infantil, a equipe perdeu o parabéns. Uma fotógrafa sugeriu colocar o depoimento do pai antes e usar as fotos daquele momento. Ficou bonito, mas sempre deixando claro que eram fotos, nunca fingindo que era uma gravação.
 - **Transição:** "Resumindo os erros que mais vemos."
 
-## Slide 18 — O que derruba a captação
+## Slide 19 — O que derruba a captação
 
 - **Tempo:** 45 s
 - **O que explicar:** Comente cada erro em uma frase. Eles aparecem um a um.
 - **Transição:** "E o que fazer no lugar disso."
 
-## Slide 19 — Como o profissional grava
+## Slide 20 — Como o profissional grava
 
 - **Tempo:** 40 s
 - **Reforce:** Comece com o que tem. O método é o mesmo com um celular ou com cinco.
 - **Transição:** "Para não esquecer nada disso no dia, você já tem um material pronto."
 
-## Slide 20 — Seu roteiro do som, da véspera ao depois
+## Slide 21 — Seu roteiro do som, da véspera ao depois
 
 - **Na tela:** Material: Checklist de áudio — 1 página · 5 etapas: briefing, véspera, no local, durante, depois [BÔNUS DO CURSO]
 - **Tempo:** 30 s
@@ -159,22 +168,13 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** Abra o PDF do Checklist de áudio na tela (bônus que o aluno já recebeu na compra).
 - **Transição:** "Olha de perto a parte que mais importa no dia."
 
-## Slide 21 — Na véspera e no local: as duas fontes
+## Slide 22 — Na véspera e no local: as duas fontes
 
 - **Na tela:** Página na tela: Checklist de áudio · partes 2 e 3
 - **Tempo:** 40 s
 - **O que explicar:** Leia em voz alta dois itens ampliados: a regra da redundância ("se é uma câmera, leve duas; se é um áudio, leve dois") e o teste com fone. Repare nos cabos e adaptadores (P2, P10, XLR, USB-C ou Lightning): teste antes, porque adaptador errado só aparece na hora.
 - **Reforce:** É esse checklist que você vai usar no exercício desta aula.
-- **Transição:** "Para ir além do áudio, os imprevistos estão no e-book."
-
-## Slide 22 — Aprofunde: imprevistos, bateria e equipe
-
-- **Na tela:** Material: E-book Do briefing à história — Capítulos 8 a 12 · páginas 26 a 40 [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **Exemplos:** Página 38: tabela "Horário · Momento · Captação · Bateria" para planejar a recarga. Página 39: modelo de grade "Horário · Pessoa da equipe · Cliente / área · Entrega".
-- **Ação na gravação:** Mostre a capa do e-book e a página 30 (protocolo "durante o evento"). Diga que é um material vendido à parte (também no Kit Lançamento).
 - **Transição:** "E se o cliente te chamou hoje para amanhã?"
-- **Cuidado:** Não mostre a página 26 ampliada: ela cita nomes de pessoas da equipe. Os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional ainda NÃO existem; não cite (o e-book menciona um "e-book 4" na p. 34: ignore).
 
 ## Slide 23 — Chamaram para amanhã? Prepare o kit hoje
 

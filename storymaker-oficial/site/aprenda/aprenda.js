@@ -55,7 +55,7 @@
     "contrato": { etapa: "Combinar por escrito", formato: "Modelo editável, 4 páginas",
       inclui: "Objeto, escopo e quantidades, briefing, fluxo de publicação, mudança de programação e horas extras, prazos e entrega, pagamento, cancelamento, direito de imagem e uso em portfólio, equipamento e foro.",
       paraQuem: "Quem já vai atender e quer deixar escopo, prazos e imprevistos combinados." },
-    "planilha": { etapa: "Montar o orçamento", formato: "xlsx, 5 abas",
+    "planilha": { etapa: "Orçar pacotes e equipe (versão avançada)", formato: "xlsx, 5 abas",
       inclui: "Custos de cobertura com todas as horas reais (reunião, pesquisa, referências, deslocamento, evento, edição, upload e revisões), pacotes de serviço, equipe e margem e hora extra.",
       paraQuem: "Quem não sabe como colocar reunião, pesquisa, deslocamento e pós-produção no orçamento." },
     "ebook-2": { etapa: "Planejar a cobertura", formato: "PDF, 48 páginas",
@@ -69,7 +69,7 @@
     { n: "Degrau 1", titulo: "Checklists", texto: "Uma página ou duas para levar no celular: antes, durante e depois do evento.", ids: ["check-pre", "check-cob", "check-pos", "check-audio"] },
     { n: "Degrau 2", titulo: "Guias e modelos", texto: "Para entender o cliente e organizar o roteiro.", ids: ["modelo-briefing", "roteiro-fim-de-ano", "guia-seq", "roteiro"] },
     { n: "Degrau 3", titulo: "Para atender com segurança", texto: "Orçamento e contrato.", ids: ["planilha", "contrato"] },
-    { n: "Degrau 4", titulo: "E-books", texto: "O método explicado com calma, com exemplos e exercícios.", ids: ["ebook-1", "ebook-2", "ebook-3", "ebook-4", "ebook-5"] }
+    { n: "Degrau 4", titulo: "E-book", texto: "O método explicado com calma, com exemplos e exercícios.", ids: ["ebook-2"] }
   ];
 
   var C = window.SITE_CONFIG || { produtos: [], pacotes: [] };
@@ -110,7 +110,7 @@
     }).join("");
   }
 
-  // ---------- Kit Lançamento e Pacote Completo (dados do config, economia calculada) ----------
+  // ---------- Kit Operacional de Campo e Pacote Completo (dados do config, economia calculada) ----------
   function oferta(idPacote, elId) {
     var el = document.getElementById(elId);
     var pac = (C.pacotes || []).filter(function (p) { return p.id === idPacote; })[0];
@@ -124,7 +124,7 @@
     var pode = pac.checkout && tudoPronto;
     el.hidden = false;
     el.innerHTML =
-      '<div><p class="eyebrow">' + (idPacote === "kit-lancamento" ? "Oferta em conjunto" : "Tudo em um só lugar") + "</p>" +
+      '<div><p class="eyebrow">' + (idPacote === "kit-operacional" ? "Oferta em conjunto" : "Tudo em um só lugar") + "</p>" +
         "<h3>" + esc(pac.titulo) + "</h3><p>" + esc(pac.resumo) + "</p>" +
         "<ul>" + itens.map(function (p) { return "<li>" + esc(p.titulo) + " <span class=\"nota\">(" + brl(p.preco) + " avulso)</span></li>"; }).join("") + "</ul></div>" +
       '<div class="oferta__preco"><span class="oferta__soma">Comprando separado: <s>' + brl(soma) + "</s></span>" +
@@ -133,7 +133,7 @@
         (pode ? '<a class="btn btn--bloco" href="' + esc(pac.checkout) + '" rel="noopener" data-produto="' + esc(pac.id) + '">Quero o ' + esc(pac.titulo) + "</a>"
               : '<span class="btn btn--off btn--bloco" aria-disabled="true">Em breve</span>') + "</div>";
   }
-  oferta("kit-lancamento", "kit");
+  oferta("kit-operacional", "kit");
   oferta("pacote-completo", "pacote");
 
   // ---------- CTA principal: primeiro produto à venda; sem nenhum, rola até a trilha ----------

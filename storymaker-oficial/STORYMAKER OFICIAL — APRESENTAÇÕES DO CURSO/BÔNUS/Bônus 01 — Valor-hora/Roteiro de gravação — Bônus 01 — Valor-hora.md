@@ -36,7 +36,7 @@ Método desenvolvido pela DocMe Comunicação.
 ## Slide 5 — O Brasil é grande, e cada pessoa também
 
 - **Tempo:** 1 min
-- **O que explicar:** Um valor que é ótimo numa cidade pode não pagar as contas em outra. As duas pessoas, a de trinta e a de trezentos reais por hora, podem estar certas: cada uma tem a sua vida, a sua cidade e a sua meta. E em muitas cidades do interior muita gente nem ouviu falar da profissão: lá, dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
+- **O que explicar:** Um valor que é ótimo numa cidade pode não pagar as contas em outra. As duas pessoas, a de trinta e a de trezentos reais por hora, podem estar certas: cada uma tem a sua vida, a sua cidade e a sua meta. E em muitas cidades do interior muita gente nem ouviu falar da profissão: lá, cobrar um valor simbólico inicial pode fazer todo o sentido para abrir o mercado e gerar suas primeiras indicações. Não tem problema nenhum.
 - **Ação na gravação:** Cena de apoio sugerida no roteiro: mapa do Brasil com a frase "Custo de vida diferente em cada cidade".
 - **Transição:** "E isso acontece até dentro da mesma equipe."
 
@@ -158,33 +158,24 @@ Método desenvolvido pela DocMe Comunicação.
 - **O que explicar:** Cores: laranja-claro você preenche, cinza a planilha calcula, laranja é o resultado principal. Os resultados são referência para pensar, não tabela de mercado nem promessa de renda (aviso da própria planilha).
 - **Reforce:** A planilha é bônus do curso e vem junto com esta aula: baixe o arquivo "Planilha Meu valor-hora de storymaker.xlsx" logo abaixo do vídeo. Abre no Excel, no Google Planilhas e no app de planilhas do celular.
 - **Ação na gravação:** Mostre a aba "Leia primeiro" (à esquerda) e a aba 5 (à direita). As imagens são a planilha real, em branco.
-- **Transição:** "Para orçar um evento específico, com equipe e hora extra, tem outra planilha."
+- **Transição:** "Para ler depois."
 - **Cuidado:** Na plataforma do curso, anexe o arquivo da planilha à aula bônus (ele está na pasta da aula).
 
-## Slide 22 — Orce cada evento
-
-- **Na tela:** Material: Planilha de custos e horas — Excel · custos de cobertura, pacotes de serviço, equipe e margem, hora extra [VENDIDO À PARTE]
-- **Tempo:** 40 s
-- **O que explicar:** A diferença: a planilha Meu valor-hora descobre o SEU valor-hora; a de custos e horas usa esse valor para orçar UM evento, com equipe, margem e hora extra.
-- **Ação na gravação:** Mostre a aba "Custos de cobertura": as horas já vêm com um exemplo (briefing 1 h, pré-produção que soma cerca de 3 h, deslocamento, evento, edição, envio, revisões) e os valores em reais ficam para você definir.
-- **Transição:** "Para ler depois."
-- **Cuidado:** Material vendido à parte (também no Kit Lançamento). As abas Pacotes de serviço, Equipe e margem e Hora extra trazem exemplos de valores da DocMe: se mostrar, diga que são exemplos da prática, não tabela de preço.
-
-## Slide 23 — No site Storymaker Oficial
+## Slide 22 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Quanto cobrar como Storymaker: custos da cobertura · Como criar conteúdo mobile para um salão de beleza
 - **Tempo:** 20 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um.
 - **Cuidado:** O artigo "Quanto cobrar" cita valores reais: é conteúdo orgânico e não pode ser destino de anúncio.
 
-## Slide 24 — Calcule o seu valor-hora
+## Slide 23 — Calcule o seu valor-hora
 
 - **Tempo:** 45 s
 - **O que explicar:** No fim, a pessoa tem o próprio valor-hora. Não o do vizinho, não o da internet. O seu. E aí cobre o quanto quiser: dez, cem ou trezentos reais por hora. O importante é que seja uma decisão pensada.
 - **Pergunta ao aluno:** "Qual foi o seu valor-hora mínimo? Ele te surpreendeu?"
 - **Cuidado:** Feche com o aviso do roteiro: "esses números são uma referência para pensar, não uma promessa de renda. O resultado vem da sua prática, da sua cidade e dos seus clientes."
 
-## Slide 25 — Agora, na planilha
+## Slide 24 — Agora, na planilha
 
 - **Na tela:** Material: Planilha Meu valor-hora de storymaker — O arquivo está nesta pasta da aula · Excel, Google Planilhas ou celular [BÔNUS DO CURSO]
 - **Tempo:** 3 min
@@ -193,10 +184,20 @@ Método desenvolvido pela DocMe Comunicação.
 - **Transição:** "Agora é a sua vez: faça a sua conta antes de mandar o próximo orçamento."
 - **Cuidado:** Diga que os números são de exemplo. O resultado é referência para pensar o preço, não tabela de mercado nem promessa de renda.
 
-## Slide 26 — O que você aprendeu
+## Slide 25 — O que você aprendeu
 
 - **Tempo:** 30 s
 - **O que explicar:** Repasse os seis pontos sem repetir explicações. É o resumo "na tela" do roteiro.
+
+## Slide 26 — Do seu valor-hora ao orçamento do evento
+
+- **Na tela:** Material: Kit Operacional de Campo — 5 materiais · contrato, planilha avançada, 2 checklists e o e-book [VENDIDO À PARTE]
+- **Tempo:** 40 s
+- **Como introduzir:** "Agora você sabe o seu valor-hora. Para orçar um evento inteiro, com equipe, margem e hora extra, a planilha avançada está no Kit Operacional de Campo, com o contrato e os checklists. O link está aqui embaixo da aula."
+- **O que explicar:** A Planilha Meu valor-hora (bônus do curso) calcula o SEU valor-hora. A Planilha de custos e horas do kit é a versão avançada, para orçar pacotes e equipe.
+- **Ação na gravação:** Mostre a aba "Custos de cobertura": as horas já vêm com um exemplo e os valores em reais ficam para você definir. As abas Pacotes, Equipe e margem e Hora extra trazem exemplos da prática da DocMe, não tabela de preço.
+- **Transição:** "Para fechar."
+- **Cuidado:** Este é o único slide de venda da aula. Não cite preço sem confirmar o valor atual na Kiwify. O contrato é um rascunho pronto: recomende adaptar com um advogado da região.
 
 ## Slide 27 — Você decide o seu preço
 

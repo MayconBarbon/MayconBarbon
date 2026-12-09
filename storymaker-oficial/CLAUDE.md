@@ -61,10 +61,12 @@ Antes de escrever títulos, textos do site, nomes de produtos, descrições, leg
 - O evento citado como "CID Brasil" se chama **CIDE** (CIDE 2026).
 - **Exceção pedida pelo fundador (09/12/2026):** no slide do exemplo do congresso (aula 02 do curso), o QR e o crédito mostram o perfil do evento no Instagram (@cide.brasil). O título e a fala continuam com o nome genérico "congresso de dois dias".
 
-- Nunca usar o nome pessoal do fundador. Assinatura: "Método desenvolvido pela DocMe Comunicação."
-- **A foto do fundador pode ser usada** em momentos-chave (site, e-books, perfil, convite da live), com a legenda "Fundador da DocMe Comunicação". Foto oficial: `site/assets/img/fundador.jpg` (retrato no estúdio).
-- **Decisão do fundador (05/12/2026): ele grava as aulas**, com o próprio rosto, a própria voz e exemplos práticos reais das coberturas da DocMe. Aulas e anúncios em que ele aparece usam **a voz dele**; o Gabriel fica para narrações sem rosto (vinhetas, anúncios só com imagens). O nome pessoal continua fora dos materiais até o fundador decidir o contrário.
+- **Decisão do fundador (09/12/2026, Plano Mestre Unificado): o nome dele, Maycon, passa a ser usado** nas aulas, na página de oferta, no site e nos anúncios, sempre com "mais de 20 anos de audiovisual" e "+100 eventos produzidos pela DocMe". Aulas e teleprompters em primeira pessoa ("eu", "na minha produtora, a DocMe"). Grafia: **Maycon** (o plano escreveu "Maicon"). Assinatura dos materiais continua: "Método desenvolvido pela DocMe Comunicação."
+- **A foto do fundador pode ser usada** em momentos-chave (site, e-books, perfil, convite da live), com a legenda "Fundador da DocMe Comunicação" (ou "Maycon · Fundador da DocMe Comunicação"). Foto oficial: `site/assets/img/fundador.jpg` (retrato no estúdio).
+- **Decisão do fundador (05/12/2026): ele grava as aulas**, com o próprio rosto, a própria voz e exemplos práticos reais das coberturas da DocMe. Aulas e anúncios em que ele aparece usam **a voz dele**; o Gabriel fica para narrações sem rosto (vinhetas, anúncios só com imagens). O nome pessoal passou a ser usado a partir de 09/12/2026 (ver acima).
 - **Avatar de IA (opcional, depois):** se for usado, o avatar com o rosto dele deve usar **a voz dele** (clonada com autorização), não a do Gabriel; a voz do Gabriel fica para narrações sem rosto.
 - Não usar "Storymaker na Prática" (marca de terceiros).
 - Não prometer renda garantida. Não inventar dados, depoimentos ou métricas: usar `[PREENCHER]`.
 - Detalhes completos em `docs/briefing-mestre.md`.
+
+- **Plano Mestre Unificado (09/12/2026)** — `docs/plano-mestre-unificado.md`: lançamento em janeiro; oferta R$ 49,90 + bump Modelo de briefing (R$ 19) + upsell Kit Operacional de Campo (R$ 127: contrato, planilha de custos e horas, checklists de cobertura e pós-produção, e-book Do briefing à história); back-end Formação & Rede Storymaker (R$ 497, em breve). Venda dentro das aulas só no slide do Kit, no fim da aula 6 e do bônus. Não citar os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional (não existem).

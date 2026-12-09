@@ -11,10 +11,10 @@ Este é o roteiro **para gravar**, em tópicos. O texto completo de cada aula co
 
 | Decisão | Opções | Minha recomendação |
 |---|---|---|
-| **Nome do curso** | Não pode ser "Fundamentos do Storymaker" (é o nome do e-book 1) | Decidir antes: ele aparece na abertura de cada aula e nos anúncios |
-| **Como você se apresenta** | Pelo nome ou como "fundador da DocMe Comunicação" | A regra atual é **sem o nome pessoal**. Se for aparecer com o rosto, vale rever: o nome aumenta a confiança. Até decidir, a abertura usa "fundador da DocMe Comunicação" |
+| **Nome do curso** | Definido: **Curso Storymaker Oficial** | Aparece na abertura de cada aula e nos anúncios |
+| **Como você se apresenta** | Definido no Plano Mestre (09/12/2026) | **Pelo nome**: "Eu sou o Maycon, trabalho há mais de 20 anos na área audiovisual e fundei a DocMe Comunicação" (abertura da aula 1) |
 | **Tamanho e preço** | **Entrada:** as 6 aulas + bônus (~55 min), preço baixo · **Curso completo:** as 6 aulas + 3 aulas de "cobertura comentada" + bônus (~1h40) | 55 minutos sustentam um preço de entrada. Para cobrar entre R$297 e R$397, grave também o **bloco extra de cobertura comentada** (dia 2): é o conteúdo que nenhum concorrente tem |
-| **Datas** | Já em 07 a 09/12, ou em janeiro | **Janeiro**, em dois dias inteiros. Em dezembro, use as confraternizações para captar cenas reais que entram nas aulas |
+| **Datas** | Definido no Plano Mestre | **10 a 20/12**: gravar as 6 aulas + bônus + 4 anúncios na câmera e subir tudo na Kiwify. Anúncios no ar de 08 a 15/01 |
 
 ---
 
@@ -23,7 +23,7 @@ Este é o roteiro **para gravar**, em tópicos. O texto completo de cada aula co
 - **Fale, não leia.** Cada tópico abaixo tem as palavras-guia, a história real que você conta e a cena de apoio. Leia o tópico, olhe para a câmera e explique como explicaria para um aluno ao vivo.
 - **Grave por bloco, não a aula inteira.** Cada tópico é uma tomada de 30 s a 2 min. Errou? Refaz só aquele bloco. Isso deixa a edição rápida e tira o peso de "acertar tudo de uma vez".
 - **Decore só duas frases por aula:** a primeira (o gancho) e a última (a ponte para a próxima aula).
-- **Use "eu" e "nós".** No roteiro em texto está "a equipe". Agora é você contando: "na minha primeira cobertura...", "a gente perdeu um áudio uma vez...".
+- **Use "eu".** O roteiro e os teleprompters já estão em primeira pessoa: "na minha experiência de mais de 20 anos de set", "na minha produtora, a DocMe".
 - **Nunca diga o nome do evento ou do cliente** (regra do projeto). Fale "um congresso de dois dias", "uma confraternização de fim de ano", "um casamento". No vídeo de exemplo, se o nome aparecer na imagem, tudo bem: o que não pode é você citar.
 - **Sem valores de renda como promessa.** Nas aulas 6 e bônus, os casos reais (R$150 → R$500; R$300 e R$1.800) entram sempre com "é a minha realidade, não é promessa".
 
@@ -184,7 +184,7 @@ Este é o roteiro **para gravar**, em tópicos. O texto completo de cada aula co
 | **DEMO (dia 2)** | Um portfólio simples no celular: objetivo, 3 imagens, vídeo final | — | Tela do celular |
 | 3. O preço não começa quando o evento abre | Briefing ~1 h · pesquisa · trilhas · deslocamento · evento · edição · envio · revisões · ~3 h antes de sair de casa | **Cobertura de ~30 min × casamento de ~16 h** | Linha do tempo na tela |
 | 4. Some, não chute | Cada etapa numa linha + custos diretos · valor recebido ÷ horas totais · sinal antes e hora extra por escrito | — | Planilha de custos e horas na tela |
-| 5. O valor vem da clareza | Não existe tabela única · o valor percebido vem do que você entrega e de como explica | **O integrante da equipe que foi de R$150 para R$500** — dizer: "é o percurso de uma pessoa, não é promessa" | Frase "caso real · não é promessa" |
+| 5. O valor vem da clareza | Não existe tabela única · o valor percebido vem do que você entrega e de como explica | **A pessoa da equipe que foi de R$150 para R$500** — dizer: "é o percurso de uma pessoa, não é promessa" | Frase "caso real · não é promessa" |
 | 6. A proposta de uma página | Evento · objetivo · entregas · quem publica · prazos · valor e sinal · hora extra · autorização de portfólio · depois, contrato | Mostre uma proposta sua real com os dados cobertos | Modelo de proposta preenchido |
 | 7. Exercício e encerramento | Proposta de uma página para um comércio local · revisão do que aprenderam · "comece pequeno, com autorização, combine tudo antes" · Método desenvolvido pela DocMe Comunicação | — | Cartão final |
 

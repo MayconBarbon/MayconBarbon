@@ -314,7 +314,7 @@ async function build(lessonFile, out) {
         sl.addText(runs(UP(s.title), { fontFace: F.title }), o({}, { x: M - 0.03, y: 3.0, w: W - 2 * M, h: ls.length * z * 0.95 / 72 + 0.15, fontFace: F.title, fontSize: z, color: C.branco, margin: 0, valign: "top", lineSpacingMultiple: 0.9 }));
         sl.addText(s.subtitle || "", o(T.body, { x: M, y: 3.0 + ls.length * z * 0.95 / 72 + 0.55, w: 9.5, h: 0.75, fontSize: 18, color: C.suave }));
         sl.addText("Método desenvolvido pela DocMe Comunicação", o(T.small, { x: M, y: H - 0.65, w: 6, h: 0.3, fontSize: 10 }));
-        sl.addText(duracao(L).texto, o(T.small, { x: W - M - 5, y: H - 0.65, w: 5, h: 0.3, fontSize: 10, align: "right" }));
+        sl.addText((L.meta.duracao || "").replace(/\s*·\s*cerca de \d+ minutos/, ""), o(T.small, { x: W - M - 5, y: H - 0.65, w: 5, h: 0.3, fontSize: 10, align: "right" }));
         break;
       }
       case "declaracao": { // frase grande + imagem opcional (celular ou foto)

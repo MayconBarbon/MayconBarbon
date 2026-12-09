@@ -4,8 +4,6 @@
 
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
-| 21 | E-book Do briefing à história | Capítulos 4 a 6 · páginas 15 a 22 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 22 | Checklist de cobertura | Checklist · 2 páginas · para usar durante o evento | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
 | 9 | Página mostrada na tela | E-book Do briefing à história · capítulo 6 · página 20 | — | — |
 | 17 | Página mostrada na tela | E-book Do briefing à história · capítulo 10 · página 33 | — | — |
 

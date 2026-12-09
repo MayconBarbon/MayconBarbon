@@ -146,6 +146,20 @@
       : '<span class="btn btn--off" aria-disabled="true">Em breve</span>';
   }
 
+  // ---------- curso (oferta principal, vendida na Kiwify pela landing page) ----------
+  var cd = $("#curso-destaque");
+  if (cd && C.curso && C.curso.ofertaUrl) {
+    var cu = C.curso;
+    var url = cu.ofertaUrl + (cu.ofertaUrl.indexOf("?") > -1 ? "&" : "?") +
+      "utm_source=site&utm_medium=organico&utm_campaign=sm_lowticket_jan27&utm_content=home-materiais";
+    cd.innerHTML = '<article class="curso-box">' +
+      '<div><span class="tag">Curso em vídeo</span><h3>' + esc(cu.titulo) + "</h3>" +
+      "<p>6 aulas práticas, do briefing à entrega no mesmo dia, com os bastidores reais da DocMe. Inclui a aula bônus para calcular o seu valor-hora, a Planilha Meu valor-hora, os Checklists de pré-produção e de áudio e 3 scripts de WhatsApp para o primeiro cliente.</p></div>" +
+      '<div class="curso-box__preco"><p class="preco">' + brl(cu.preco) + "</p>" +
+      (cu.garantiaDias ? '<p class="curso-box__gar">Garantia de ' + cu.garantiaDias + " dias</p>" : "") +
+      '<a class="btn" href="' + esc(url) + '">Conhecer o curso</a></div></article>';
+  }
+
   var lp = $("#lista-pacotes");
   if (lp) {
     lp.innerHTML = (C.pacotes || []).filter(function (p) { return p.ativo; }).map(function (p, i) {
@@ -166,8 +180,8 @@
 
   var lprod = $("#lista-produtos"), fprod = $("#filtros-produtos");
   if (lprod) {
-    var grupos = ["Todos", "E-books", "Checklists e guias", "Modelos e ferramentas"];
-    var grupoDe = function (t) { return t === "E-book" ? "E-books" : (t === "Checklist" || t === "Guia") ? "Checklists e guias" : "Modelos e ferramentas"; };
+    var grupos = ["Todos", "E-book", "Checklists e guias", "Modelos e ferramentas"];
+    var grupoDe = function (t) { return t === "E-book" ? "E-book" : (t === "Checklist" || t === "Guia") ? "Checklists e guias" : "Modelos e ferramentas"; };
     var renderP = function (g) {
       lprod.innerHTML = prods.filter(function (p) { return g === "Todos" || grupoDe(p.tipo) === g; }).map(function (p) {
         return '<article class="produto' + (p.destaque ? " produto--destaque" : "") + '">' +

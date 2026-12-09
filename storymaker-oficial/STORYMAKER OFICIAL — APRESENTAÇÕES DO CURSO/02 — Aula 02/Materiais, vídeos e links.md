@@ -5,9 +5,7 @@
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
 | 17 | Checklist Seu evento é amanhã | Checklist gratuito · 2 páginas · 10 perguntas urgentes | GRATUITO | https://storymakeroficial.com.br/#produtos |
-| 20 | E-book Do briefing à história | Capítulos 2, 3 e 7 · páginas 8 a 13 e 23 a 25 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 21 | Modelo de briefing | Modelo · 3 páginas · 10 seções | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 22 | Checklist de pré-produção | Checklist · 2 páginas · semana, véspera e chegada | BÔNUS DO CURSO | — |
+| 20 | Checklist de pré-produção | Checklist · 2 páginas · semana, véspera e chegada | BÔNUS DO CURSO | — |
 | 9 | Página mostrada na tela | E-book Do briefing à história · capítulo 2 · página 9 | — | — |
 | 13 | Página mostrada na tela | E-book Do briefing à história · capítulo 3 · página 13 | — | — |
 

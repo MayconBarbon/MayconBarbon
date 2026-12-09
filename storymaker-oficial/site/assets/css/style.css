@@ -440,3 +440,36 @@ details p { color: var(--suave); margin: 12px 0 0; }
 .faixa:hover .faixa__trilho { animation-play-state: paused; }
 @keyframes faixa { from { transform: translateX(0); } to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: reduce) { .faixa__trilho { animation: none; } .faixa { overflow-x: auto; } }
+
+/* =========================================================
+   Plano Mestre (09/12/2026): DocMe e fundador no topo, curso, Formação & Rede, iscas do blog
+   ========================================================= */
+.apresenta { background: var(--fundo); border-bottom: 1px solid var(--linha); padding: 22px 0; }
+.apresenta__in { display: flex; align-items: center; gap: 18px; }
+.apresenta__foto { width: 64px; height: 64px; flex: none; border-radius: 50%; object-fit: cover; object-position: top; border: 3px solid var(--laranja); }
+.apresenta p { margin: 0; flex: 1; font-size: 1rem; line-height: 1.55; }
+.apresenta .link-seta { flex: none; color: #c2410c; }
+@media (max-width: 760px) { .apresenta__in { flex-wrap: wrap; align-items: flex-start; } .apresenta p { flex-basis: calc(100% - 82px); } .apresenta .link-seta { margin-left: 82px; } }
+
+.curso-box { display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: center; border: 2px solid var(--laranja); background: var(--laranja-claro); border-radius: var(--raio); padding: 30px; margin: 8px 0 24px; }
+.curso-box h3 { font-size: clamp(1.35rem, 2.4vw, 1.7rem); }
+.curso-box p { margin-bottom: 0; }
+.curso-box__preco { text-align: center; display: grid; gap: 8px; justify-items: center; }
+.curso-box__gar { color: var(--suave); font-size: .92rem; }
+.box--larga { max-width: 860px; margin-inline: auto; }
+@media (max-width: 760px) { .curso-box { grid-template-columns: 1fr; padding: 24px; } }
+
+/* Blog: isca gratuita no meio do artigo e CTA padrão do curso no fim */
+.art__isca { margin: 36px 0; display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: start; background: var(--grafite); color: #f2f1f4; border-radius: var(--raio); padding: 24px 26px; }
+.art__isca-ic { width: 48px; height: 48px; border-radius: 12px; background: var(--laranja); display: grid; place-items: center; color: #fff; font: 800 1.3rem/1 var(--display); }
+.art__isca .eyebrow { color: #ffb48a; margin-bottom: 6px; }
+.art__isca h2 { font-size: 1.25rem; margin-bottom: .35em; color: #fff; }
+.art__isca p { font-size: .98rem; line-height: 1.6; color: #d9d7de; margin: 0 0 14px; }
+.art__isca .btn { min-height: 44px; }
+@media (max-width: 560px) { .art__isca { grid-template-columns: 1fr; } }
+.art__curso { margin: 48px 0 32px; border: 2px solid var(--laranja); background: var(--laranja-claro); border-radius: var(--raio); padding: 28px; }
+.art__curso h2 { font-size: 1.35rem; margin-bottom: .4em; }
+.art__curso p { font-size: 1rem; margin-bottom: 16px; }
+.art__curso-pe { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.art__curso-pe .preco { font-size: 1.6rem; margin: 0; }
+.art__curso-pe small { color: var(--suave); font-size: .88rem; }

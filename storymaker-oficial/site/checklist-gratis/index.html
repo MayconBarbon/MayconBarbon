@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="laranja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist grátis: Seu evento é amanhã | Storymaker Oficial</title>
+  <meta name="description" content="Te chamaram hoje para trabalhar amanhã? Receba grátis o checklist Seu evento é amanhã: dez perguntas urgentes, prioridades, equipamentos e modelos de mensagem.">
+  <link rel="canonical" href="https://storymakeroficial.com.br/checklist-gratis/">
+  <meta name="theme-color" content="#e7570c">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../cadastro/cadastro.css">
+  <link rel="stylesheet" href="isca.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo rolou" id="topo">
+    <div class="wrap topo__in">
+      <a class="logo" href="../index.html" aria-label="Storymaker Oficial, página inicial">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__txt">Storymaker<b>Oficial</b></span>
+      </a>
+      <a class="btn btn--sm topo__volta" href="../blog/index.html">Ler o blog</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="case-hero cad-hero">
+      <div class="wrap isca-hero">
+        <div>
+          <p class="eyebrow">Material gratuito · Storymaker mobile</p>
+          <h1>Seu evento é amanhã.</h1>
+          <p class="lead">Te chamaram hoje para trabalhar amanhã? O checklist organiza a noite anterior: as dez perguntas urgentes para o cliente, o quadro de prioridades, a lista de equipamentos e os modelos de mensagem de confirmação e de aprovação.</p>
+          <ul class="isca-lista">
+            <li>PDF de 2 páginas, para abrir no celular</li>
+            <li>Feito a partir das coberturas reais da DocMe</li>
+            <li>Grátis: é só informar seu e-mail ou WhatsApp</li>
+          </ul>
+        </div>
+
+        <form id="form-isca" class="isca-form" action="enviar.php" method="post" novalidate>
+          <h2>Receba o checklist</h2>
+          <input type="hidden" name="t" id="t" value="">
+          <input type="hidden" name="origem" id="origem" value="">
+          <div class="cad-hp" aria-hidden="true"><label>Não preencha <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
+          <label class="campo">Seu nome
+            <input name="nome" maxlength="80" autocomplete="given-name"></label>
+          <label class="campo">E-mail
+            <input name="email" type="email" maxlength="160" autocomplete="email" inputmode="email"></label>
+          <label class="campo">WhatsApp com DDD
+            <input name="whatsapp" type="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="(19) 99999-9999"></label>
+          <p class="dica">Preencha o e-mail, o WhatsApp ou os dois.</p>
+          <label class="consent"><input type="checkbox" name="consent" value="sim" required>
+            <span><b>Autorizo o contato</b>Para receber o checklist e novidades do Storymaker Oficial pelo canal que informei. Posso pedir para sair a qualquer momento.</span></label>
+          <p class="isca-erro" id="erro" role="alert" hidden></p>
+          <button class="btn btn--bloco" type="submit">Quero o checklist grátis</button>
+          <p class="isca-priv">Seus dados ficam só com a DocMe Comunicação, não são vendidos nem compartilhados com terceiros.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape__in">
+      <div><a class="logo logo--claro" href="../index.html"><span class="logo__mark" aria-hidden="true"></span><span class="logo__txt">Storymaker<b>Oficial</b></span></a>
+      <p class="assinatura" data-assinatura></p></div>
+      <p class="rodape__mini">© <span data-ano></span> Storymaker Oficial. Conteúdos e portfólio DocMe Comunicação.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    (function () {
+      var f = document.getElementById("form-isca"), erro = document.getElementById("erro");
+      document.getElementById("t").value = Date.now();
+      var o = new URLSearchParams(location.search).get("origem") || "";
+      document.getElementById("origem").value = o.replace(/[^a-z0-9-]/gi, "").slice(0, 80);
+      f.addEventListener("submit", function (e) {
+        var email = f.email.value.trim(), wa = f.whatsapp.value.replace(/\D+/g, ""), msgs = [];
+        if (!email && !wa) msgs.push("Informe seu e-mail ou WhatsApp.");
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) msgs.push("O e-mail não parece válido.");
+        if (wa && !/^\d{10,13}$/.test(wa)) msgs.push("O WhatsApp precisa ter DDD e número.");
+        if (!f.consent.checked) msgs.push("Marque a autorização de contato para receber o checklist.");
+        if (msgs.length) { e.preventDefault(); erro.textContent = msgs.join(" "); erro.hidden = false; erro.focus && erro.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>

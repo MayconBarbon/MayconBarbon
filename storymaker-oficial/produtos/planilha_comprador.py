@@ -16,7 +16,7 @@ for row in ws.iter_rows(min_row=1, max_row=ws.max_row):
 textos = [
     ("Planilha de custos e horas — Storymaker Oficial", Font(bold=True, size=16, color="E7570C")),
     ("Método desenvolvido pela DocMe Comunicação.", Font(italic=True, color="5D5C63")),
-    ("", None),
+    ("Versão avançada, do Kit Operacional de Campo: orça pacotes, equipe, margem e hora extra. Para descobrir o SEU valor-hora, use a Planilha Meu valor-hora, inclusa no curso.", Font(bold=True, color="E7570C")),
     ("COMO USAR", Font(bold=True, color="2B2A30")),
     ("• Células em LARANJA CLARO são para você preencher. Células em CINZA são calculadas: não digite nelas.", None),
     ("", None),

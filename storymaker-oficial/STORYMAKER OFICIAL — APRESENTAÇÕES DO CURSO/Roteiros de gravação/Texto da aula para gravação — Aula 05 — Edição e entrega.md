@@ -5,7 +5,7 @@ O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA**
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como editar vídeo no celular · CapCut para iniciantes · curso de CapCut · como fazer Reels no Instagram · Reels de eventos · storymaker edição · cobertura em tempo real · cobertura de stories em tempo real
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** editar rápido no celular, publicar no fluxo combinado e fechar o Reels final com legenda.
-**Material de apoio:** Checklist de pós-produção (à parte).
+**Material de apoio:** a lista "Antes de ir embora" mostrada na aula.
 
 ### Abertura (0:00–0:45)
 
@@ -51,6 +51,12 @@ Uma dica de teste: assista ao vídeo sem som. Dá para entender o que aconteceu?
 
 [DEMO · ~2:00 · gravação de tela editando cinco cenas num Reels de 30 segundos, do importar ao exportar. Mostrar o corte de uma cena repetida e a troca de ordem para variar os planos.]
 
+[TELA: gravação de tela · áudio do backup embaixo do vídeo · os dois picos da palma alinhados · volume do vídeo em zero]
+
+E lembra da palma de sincronia da aula quatro? Olha na tela como é simples: você importa o vídeo, adiciona o áudio do backup embaixo, aproxima a linha do tempo até enxergar o pico da palma nas duas ondas, alinha um pico em cima do outro e zera o volume do vídeo original. Em trinta segundos você tem som limpo de microfone profissional no seu Reels.
+
+[DEMO · ~1:00 · sincronia do áudio do backup pela palma]
+
 ### Publicar no fluxo combinado (4:30–6:00)
 
 [TELA: "Fluxo combinado no briefing: você publica · ou envia para aprovação"]
@@ -61,7 +67,7 @@ Se você publica, siga o acesso autorizado. Se o cliente aprova, envie para o gr
 
 [TELA: tabela de controle · "Story · Foto · Vídeo · Enviado · Publicado"]
 
-Em coberturas com muitos pontos, como um circuito com vários restaurantes, a equipe usava uma tabelinha de controle: foto feita, vídeo feito, enviado, publicado. Assim nada se perde.
+Em coberturas com muitos pontos, como um circuito com vários restaurantes, a minha equipe usava uma tabelinha de controle: foto feita, vídeo feito, enviado, publicado. Assim nada se perde.
 
 ### O Reels final (6:00–8:00)
 

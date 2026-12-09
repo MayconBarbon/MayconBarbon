@@ -11,7 +11,7 @@
 
 Quanto cobra um storymaker? Essa é uma das perguntas mais buscadas sobre a profissão. E a resposta honesta é: depende. Mas depende de quê?
 
-Nesta aula, eu não vou te dar uma tabela de preço. Vou te ensinar a fazer a conta que a nossa equipe faz. Porque o preço certo não começa no mercado. Começa na sua vida.
+Nesta aula, eu não vou te dar uma tabela de preço. Vou te ensinar a fazer a conta que eu faço na minha produtora. Porque o preço certo não começa no mercado. Começa na sua vida.
 
 ### Por que não existe um preço único (1:00–2:30)
 
@@ -23,11 +23,11 @@ E as pessoas também são diferentes. Tem gente que precisa de trinta reais por 
 
 [TELA: frase · "O preço certo começa na sua vida, não no preço do vizinho"]
 
-E tem lugares onde o storymaker ainda é novidade. Em muitas cidades do interior e em lugares menores, muita gente nem ouviu falar da profissão. Lá, cobrar dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
+E tem lugares onde o storymaker ainda é novidade. Em muitas cidades do interior e em lugares menores, muita gente nem ouviu falar da profissão. Lá, cobrar um valor simbólico inicial pode fazer todo o sentido para abrir o mercado e gerar suas primeiras indicações. Não tem problema nenhum.
 
 [TELA: frase · "Não existe valor certo ou errado. Existe valor pensado."]
 
-Para você ter uma ideia, na nossa equipe já cobramos trezentos reais por uma cobertura de storymaker e já cobramos mil e oitocentos por outra. Mesmo trabalho, mesmo método. Mudou o evento, o cliente, o tamanho da entrega e o momento.
+Para você ter uma ideia, na minha produtora eu já cobrei trezentos reais por uma cobertura de storymaker e já cobrei mil e oitocentos por outra. Mesmo trabalho, mesmo método. Mudou o evento, o cliente, o tamanho da entrega e o momento.
 
 Então o objetivo desta aula não é te dizer se o seu preço está alto ou baixo. É fazer você saber de onde ele vem. Copiar o preço de outra pessoa sem fazer a sua conta é que é arriscado: você pode trabalhar muito para pagar contas que não fecham, sem perceber.
 
@@ -113,7 +113,7 @@ Pode. A decisão é sua. Só vale saber de uma coisa: quem começa cobrando bara
 
 [TELA: frase · "Melhor dar o vídeo de graça do que cobrar barato"]
 
-Uma preferência da nossa equipe, que você pode seguir ou não: a gente prefere dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
+Uma preferência minha, que você pode seguir ou não: eu prefiro dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
 
 [TELA: exemplo real · vídeo do salão de beleza (site, case do salão) · "Colaboração de um dia → portfólio"]
 

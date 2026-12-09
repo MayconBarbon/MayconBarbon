@@ -13,7 +13,7 @@ NODE_PATH=$S/deck/node_modules SM_ASSETS=$S/assets SM_CACHE=$S/cache \
 
 ```js
 meta: { numero: "02", rotulo: "Aula 02", tipo: "aula" /* ou "bonus" */, curto: "Briefing",
-        titulo: "Título completo da aula", duracao: "Aula 02 de 06 · cerca de 12 minutos", proxima: "Aula 03 — ..." }
+        titulo: "Título completo da aula", duracao: "Aula 02 de 06 · cerca de 12 minutos" /* a capa mostra só "Aula 02 de 06"; os minutos ficam no roteiro de gravação */, proxima: "Aula 03 — ..." }
 ```
 
 ## Marcação de texto
@@ -52,7 +52,7 @@ Chaves possíveis (todas texto; use só as que servem): `tempo`, `introduzir`, `
 | `resumo` | `eyebrow`, `title`, `items[]` (4–6) | resumo |
 | `encerramento` | `eyebrow` ("Próxima aula" ou "Fim do curso"), `title`, `sub?` | fechamento |
 
-`selo` do material: `INCLUSO NO CURSO`, `BÔNUS DO CURSO`, `GRATUITO`, `VENDIDO À PARTE`, `EM DESENVOLVIMENTO`.
+`selo` do material: `INCLUSO NO CURSO`, `BÔNUS DO CURSO`, `GRATUITO`, `VENDIDO À PARTE`, `EM DESENVOLVIMENTO`. Venda dentro das aulas: só o slide do Kit Operacional de Campo, no fim da aula 6 e do bônus.
 
 Ícones: nomes do Feather (`react-icons/fi`), por exemplo `FiCamera`, `FiMic`, `FiSmartphone`, `FiFilm`, `FiClock`, `FiUsers`, `FiCheckCircle`, `FiBattery`, `FiScissors`, `FiSend`, `FiDollarSign`.
 
@@ -61,7 +61,7 @@ Animações: elementos dos tipos `objetivos`, `cards`, `equacao`, `fluxo`, `linh
 ## Regras de conteúdo
 
 - Nada de nomes de clientes ou eventos: usar os nomes genéricos (congresso de dois dias, workshop de dois dias, lançamento de livro, evento infantil, salão de beleza, confraternização de fim de ano…).
-- Nunca o nome pessoal do fundador. Foto com a legenda "Fundador da DocMe Comunicação".
+- Fundador: desde o Plano Mestre (09/12/2026) as aulas usam o nome dele, **Maycon**, com mais de 20 anos de audiovisual e +100 eventos pela DocMe, e a voz em primeira pessoa ("eu", "na minha produtora"). Foto com a legenda "Maycon · Fundador da DocMe Comunicação".
 - Não inventar páginas, capítulos, links, números ou experiências. Se faltar, usar `[PREENCHER]` na nota e registrar a pendência.
 - Sem promessa de renda. Valores só onde o roteiro da aula já usa, com o aviso de que são referência e não promessa.
 - Crianças: o vídeo do aniversário só vai para o curso com autorização dos pais; nunca em anúncio.

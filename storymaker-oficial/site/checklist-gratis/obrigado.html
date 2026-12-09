@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="laranja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seu checklist está pronto | Storymaker Oficial</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#e7570c">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../cadastro/cadastro.css">
+  <link rel="stylesheet" href="isca.css">
+</head>
+<body>
+  <header class="topo rolou" id="topo"><div class="wrap topo__in"><a class="logo" href="../index.html" aria-label="Storymaker Oficial, página inicial"><span class="logo__mark" aria-hidden="true"></span><span class="logo__txt">Storymaker<b>Oficial</b></span></a></div></header>
+  <main id="conteudo">
+    <section class="case-hero cad-hero"><div class="wrap">
+      <p class="eyebrow">Checklist grátis · Seu evento é amanhã</p>
+      <h1>Pronto. Seu checklist está aqui.</h1>
+      <p class="lead">Baixe agora e deixe no celular para a noite anterior ao evento.</p>
+      <a class="btn cad-hero__btn" href="checklist-seu-evento-e-amanha.pdf" download>Baixar o checklist (PDF)</a>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <article class="isca-oferta" aria-labelledby="t-curso">
+        <div>
+          <p class="eyebrow">Próximo passo · Curso Storymaker Oficial</p>
+          <h2 id="t-curso">Quer o método completo, do briefing à entrega no mesmo dia?</h2>
+          <p>O checklist resolve a véspera. O curso mostra o trabalho inteiro, com os bastidores reais das coberturas da DocMe e o celular que você já tem.</p>
+          <ul>
+            <li>6 aulas práticas em vídeo</li>
+            <li>Aula bônus: aprenda a cobrar com método e calcule o seu valor-hora</li>
+            <li>Planilha Meu valor-hora</li>
+            <li>Checklists de pré-produção e de áudio</li>
+            <li>3 scripts de WhatsApp para o primeiro cliente</li>
+          </ul>
+        </div>
+        <div class="isca-oferta__preco">
+          <p class="preco" data-curso-preco>R$ 49,90</p>
+          <small data-curso-garantia>Pix ou cartão · garantia de 7 dias</small>
+          <a class="btn" data-curso-link href="https://oferta.storymakeroficial.com.br/?utm_source=site&amp;utm_medium=organico&amp;utm_campaign=sm_lowticket_jan27&amp;utm_content=obrigado-checklist">Conhecer o curso</a>
+        </div>
+      </article>
+      <p class="nota">O curso ensina uma habilidade e organiza o trabalho. Contratações e resultados dependem da sua prática, da sua região e de cada cliente.</p>
+    </div></section>
+  </main>
+  <footer class="rodape">
+    <div class="wrap rodape__in">
+      <div><a class="logo logo--claro" href="../index.html"><span class="logo__mark" aria-hidden="true"></span><span class="logo__txt">Storymaker<b>Oficial</b></span></a>
+      <p class="assinatura" data-assinatura></p></div>
+      <p class="rodape__mini">© <span data-ano></span> Storymaker Oficial. Conteúdos e portfólio DocMe Comunicação.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Preço, garantia e endereço da oferta vêm do config.js (curso), quando preenchidos.
+    (function () {
+      var cu = (window.SITE_CONFIG || {}).curso; if (!cu) return;
+      if (cu.preco) document.querySelector("[data-curso-preco]").textContent = cu.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+      if (cu.garantiaDias) document.querySelector("[data-curso-garantia]").textContent = "Pix ou cartão · garantia de " + cu.garantiaDias + " dias";
+      if (cu.ofertaUrl) document.querySelector("[data-curso-link]").href = cu.ofertaUrl.replace(/\/?$/, "/") + "?utm_source=site&utm_medium=organico&utm_campaign=sm_lowticket_jan27&utm_content=obrigado-checklist";
+    })();
+  </script>
+</body>
+</html>

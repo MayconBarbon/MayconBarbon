@@ -1,6 +1,8 @@
 # Lançamento do Curso Storymaker Oficial — passo a passo
 
-09/12/2026 · para fechar antes do dia 15 (plano da Revory). Os nomes dos menus podem mudar um pouco de uma versão para outra dos painéis; o caminho é este.
+09/12/2026 · atualizado com o **Plano Mestre Unificado** (`docs/plano-mestre-unificado.md`): o lançamento saiu de dezembro e foi para **janeiro** (anúncios de 08 a 15/01). Os nomes dos menus podem mudar um pouco de uma versão para outra dos painéis; o caminho é este.
+
+**Datas-chave:** gravar e subir na Kiwify até 20/12 · Instagram aquecendo de 15/12 a 07/01 · página de oferta, Pixel, UTMs e compra-teste de 04 a 07/01 · anúncios de 08 a 15/01 · relatório em 16/01.
 
 Ordem sugerida: **1. e-mail → 2. Instagram → 3. Meta (portfólio, Pixel, parceiro, cartão) → 4. Kiwify (com o Pixel) → 5. me mandar os links.**
 
@@ -83,7 +85,7 @@ Sugestão: publique 3 posts antes do anúncio rodar (o anúncio leva as pessoas 
 4. **Descrição** (sem promessa de ganho):
 
    > Aprenda o método da DocMe Comunicação para cobrir eventos com o celular: briefing com o cliente, sequência de stories que conta uma história, captação e áudio, edição no celular com entrega no mesmo dia e a sua proposta.
-   > 6 aulas práticas + aula bônus de valor-hora com planilha + checklist de pré-produção + checklist de áudio.
+   > 6 aulas práticas + aula bônus de valor-hora com planilha + checklist de pré-produção + checklist de áudio + 3 scripts de WhatsApp para o primeiro cliente.
    > Use o celular que você já tem. 7 dias de garantia.
 
 5. **Garantia:** 7 dias (igual ao que o vídeo e a página dizem).
@@ -100,26 +102,29 @@ Módulo único, nesta ordem (vídeos gravados + arquivos da pasta `STORYMAKER OF
 | Aula 03 — Olhar e sequência | — |
 | Aula 04 — Kit, áudio e imprevistos | Checklist de áudio (bônus) |
 | Aula 05 — Edição e entrega | — |
-| Aula 06 — Proposta e preço | — |
-| Bônus 01 — Valor-hora | Planilha Meu valor-hora de storymaker.xlsx |
+| Aula 06 — Proposta e preço | 3 Scripts de WhatsApp para o primeiro cliente (bônus) · link do Kit Operacional de Campo abaixo da aula |
+| Bônus 01 — Valor-hora | Planilha Meu valor-hora de storymaker.xlsx · link do Kit Operacional de Campo abaixo da aula |
 | (primeira aula ou "Materiais") | Checklist de pré-produção (bônus) |
 
 Os arquivos estão em `Materiais complementares/Incluídos no curso/` e na pasta do Bônus.
 
-### 4.3 Order bump: Roteiro de fim de ano (R$ 19)
-1. O produto **Roteiro de fim de ano** precisa existir na Kiwify (produto digital, R$ 19, PDF `produtos/pdf/roteiro-de-fim-de-ano.pdf`).
-2. No produto **Curso Storymaker Oficial → Checkout → Order bump → Adicionar** → escolha *Roteiro de fim de ano*.
-3. **Título:** Leve também o Roteiro de fim de ano
-4. **Texto:** Confraternização, Natal e Réveillon: o que gravar, em que ordem e como entregar no mesmo dia. Por + R$ 19.
-5. Em janeiro, troque pelo **Modelo de briefing** (R$ 19), como no plano.
+### 4.3 Order bump: Modelo de briefing (R$ 19)
+1. O produto **Modelo de briefing** precisa existir na Kiwify (produto digital, R$ 19, PDF `produtos/pdf/modelo-de-briefing.pdf`).
+2. No produto **Curso Storymaker Oficial → Checkout → Order bump → Adicionar** → escolha *Modelo de briefing*.
+3. **Título:** Leve também o Modelo de briefing
+4. **Texto:** O formulário de 10 seções para conduzir a reunião com o cliente, com a lista A/B/C de prioridades. Por + R$ 19.
+5. O Roteiro de fim de ano sai do bump (o lançamento foi para janeiro).
 
-### 4.4 Upsell de 1 clique: Kit Lançamento (R$ 127)
-1. O produto **Kit Lançamento** precisa existir na Kiwify (R$ 127).
-2. No curso → **Upsell → Adicionar upsell** → escolha *Kit Lançamento* → a Kiwify gera o **código/botão de 1 clique** para colar na página de upsell (a Revory monta essa página; me mande o código se quiser que eu faça).
-3. **Título:** Antes de começar: o Kit Lançamento
-4. **Texto:** Checklist de cobertura + Modelo de contrato + Planilha de custos e horas + e-book Do briefing à história. Avulsos somam R$ 196; no kit, R$ 127.
+### 4.4 Upsell de 1 clique: Kit Operacional de Campo (R$ 127)
+1. O produto **Kit Operacional de Campo** precisa existir na Kiwify (R$ 127), com 5 arquivos: `modelo-de-contrato.pdf` (11 cláusulas), `planilha-de-custos-e-horas.xlsx` (versão avançada para orçar pacotes e equipe), `checklist-de-cobertura.pdf`, `checklist-pos-producao.pdf` e `ebook-02.pdf` (*Do briefing à história*). Capa: `produtos/apresentacoes/assets/covers/kit-operacional.jpg`.
+2. No curso → **Upsell → Adicionar upsell** → escolha *Kit Operacional de Campo* → a Kiwify gera o **código/botão de 1 clique** para colar na página de upsell (a Revory monta essa página; me mande o código se quiser que eu faça).
+3. **Título:** Antes de começar: o Kit Operacional de Campo
+4. **Texto:** Modelo de contrato de 11 cláusulas + Planilha de custos e horas (versão avançada) + Checklist de cobertura + Checklist de pós-produção + e-book Do briefing à história. Avulsos somam R$ 205; no kit, R$ 127.
+5. O kit não repete nada do curso: o Checklist de pré-produção e o de áudio continuam só no curso.
+6. **Abaixo da aula 06 e da aula bônus**, coloque o link do Kit (as aulas falam "o link está aqui embaixo da aula").
 
-> **Atenção, composição do kit:** no plano da Revory o Kit traz o **Checklist de pré-produção**, mas ele já vem **de bônus no curso**. Quem compra o curso e o kit receberia o mesmo checklist duas vezes. Sugestão: trocar por **Checklist de cobertura** (R$ 9) no kit do upsell. A soma dos avulsos continua R$ 196 (os dois checklists custam R$ 9). Decida antes de criar o produto.
+### 4.4.1 Back-end (depois da validação): Formação & Rede Storymaker (R$ 497)
+Bastidores B2B, 1 live mensal de análise de portfólio e processo seletivo para a Rede de Storymakers indicados pela DocMe. **Não criar agora**: no site aparece como "em breve", sem preço.
 
 ### 4.5 Página de obrigado
 - Mensagem: "Seu acesso chegou no e-mail. As aulas estão na área de membros da Kiwify." + link para o Instagram da marca.
@@ -129,6 +134,7 @@ Os arquivos estão em `Materiais complementares/Incluídos no curso/` e na pasta
 2. Se a Kiwify pedir, gere no Gerenciador de Eventos um **token da API de conversões** e cole no mesmo lugar (não mande o token no chat nem por e-mail aberto).
 3. Ative os eventos **Iniciar checkout** e **Compra**. Faça uma compra de teste (ou use o modo de teste) e confira no **Gerenciador de Eventos** se apareceram.
 4. O bump e o upsell também disparam Compra: confira os valores (49,90 · 19 · 127).
+5. Faça a **compra-teste com Pix e com cartão** (04 a 07/01) e confira a venda na Kiwify com as UTMs.
 
 ### 4.7 Me mande
 - O **link do checkout** do Curso Storymaker Oficial;
@@ -136,6 +142,38 @@ Os arquivos estão em `Materiais complementares/Incluídos no curso/` e na pasta
 - o **@ do Instagram**.
 
 Eu coloco nos lugares certos (config do site, página `/aprenda/`, LEIA-MEs) e confiro se os botões abrem o checkout.
+
+---
+
+## 5. Página de oferta (oferta.storymakeroficial.com.br)
+
+A página está pronta em `site/oferta/` (headline, VSL, para quem é, o que está incluso, quem ensina, preço e garantia, perguntas). Ela lê o preço e o link do checkout de `site/assets/js/config.js` (`curso.checkout`): enquanto o link estiver vazio, o botão mostra "Em breve".
+
+**Como publicar na Hostinger (Revory + você, 04 a 07/01):**
+1. Suba o site normalmente: a página fica em `storymakeroficial.com.br/oferta/`.
+2. **hPanel → Domínios → Subdomínios → criar `oferta`**.
+3. Na pasta do subdomínio, crie um `.htaccess` que redireciona para a página **mantendo as UTMs** (o `QSA` guarda o `?utm_...`):
+   ```
+   RewriteEngine On
+   RewriteRule ^(.*)$ https://storymakeroficial.com.br/oferta/$1 [R=302,L,QSA]
+   ```
+   Sem isso, a página abre sem CSS e sem foto, porque ela usa os arquivos do site principal.
+4. Teste: `https://oferta.storymakeroficial.com.br/?utm_source=meta&utm_content=C01_hookA` → deve abrir a página com as UTMs no endereço, e o botão de compra deve levar as UTMs até a Kiwify.
+5. VSL: quando o vídeo estiver pronto, coloque o arquivo em `site/oferta/video/vsl.mp4` e preencha `data-vsl="video/vsl.mp4"` no `index.html`.
+6. Pixel: a Revory cola o código-base no lugar marcado no `<head>`.
+
+**UTMs obrigatórias** (conferir vendas por criativo direto na Kiwify): `utm_source=meta&utm_medium=paid&utm_campaign=sm_lowticket_jan27&utm_content=C01_hookA` (troque `C01_hookA` pelo código de cada criativo). O blog usa `utm_source=blog&utm_medium=organico` e o nome do artigo em `utm_content`.
+
+## 6. Regras de mídia (Revory)
+
+- **Verba:** R$ 1.000 líquidos (~R$ 1.138 com os impostos da Meta). Brasil, 22 a 45 anos, **excluindo Piracicaba**.
+- **Fase 1 · 08 a 10/01 · R$ 110/dia (R$ 330):** 1 campanha de Vendas, 1 conjunto aberto, 4 criativos fortes. Ninguém mexe por 48 h.
+- **Corte de segurança · 10/01 à noite:** gastou R$ 330 com menos de 6 vendas → pausar e diagnosticar (criativo, página ou checkout).
+- **Fase 2 · 11 a 13/01 · R$ 140/dia (R$ 420):** desligar os 2 piores criativos; subir 2 variações de gancho (3 primeiros segundos) do vencedor.
+- **Fase 3 · 14 e 15/01 · R$ 125/dia (R$ 250):** manter vencedores + remarketing R$ 40/dia com R01 (vídeo de 15 s seu) e R02 (estático de garantia).
+- **Cortes por anúncio:** gastou R$ 40 sem venda e CTR < 1% → pausar; gastou R$ 60 sem venda (mesmo com CTR bom) → pausar; Hook Rate < 20% → regravar só os 3 primeiros segundos.
+- **16/01:** relatório final, CPA (empate em ~R$ 34), feedback dos primeiros alunos.
+- **Política de anúncios:** nada de promessa de ganho ou valores de renda nos anúncios e na página. Nenhuma criança nos anúncios. Autorização escrita de uso de imagem de quem aparece nos anúncios antes de subir.
 
 ---
 

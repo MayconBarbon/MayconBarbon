@@ -1,8 +1,8 @@
 # Roteiro de gravação — Aula 02: Briefing: como fazer a cobertura de um evento
 
-Apresentação: `Aula 02 — Briefing.pptx` · 26 slides · Aula 02 de 06 · cerca de 14 minutos
+Apresentação: `Aula 02 — Briefing.pptx` · 24 slides · Aula 02 de 06 · cerca de 13 minutos
 
-Tempo somado das notas: **13 min 40 s**
+Tempo somado das notas: **13 min 00 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -145,26 +145,9 @@ Método desenvolvido pela DocMe Comunicação.
 
 - **Tempo:** 25 s
 - **Reforce:** Saia da reunião com respostas, não com suposições (e-book, página 11).
-- **Transição:** "Para aprofundar, você tem três materiais."
-
-## Slide 20 — Aprofunde: da reunião à publicação
-
-- **Na tela:** Material: E-book Do briefing à história — Capítulos 2, 3 e 7 · páginas 8 a 13 e 23 a 25 [VENDIDO À PARTE]
-- **Tempo:** 20 s
-- **Ação na gravação:** Mostre a capa e a página 23 (os dois fluxos). Diga que é um material vendido à parte (também está no Kit Lançamento).
-- **Transição:** "Para usar na reunião, tem o modelo pronto."
-- **Cuidado:** Os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional ainda NÃO existem. Não cite esses títulos na gravação.
-
-## Slide 21 — As perguntas desta aula num formulário
-
-- **Na tela:** Material: Modelo de briefing — Modelo · 3 páginas · 10 seções [VENDIDO À PARTE]
-- **Tempo:** 20 s
-- **O que explicar:** É o mesmo roteiro desta aula em formato de formulário: você não esquece nenhum bloco e entrega uma postura profissional já na primeira conversa.
-- **Ação na gravação:** Mostre a capa e a página 2, com o quadro da lista A/B/C. Diga que é vendido à parte.
 - **Transição:** "E o que já veio com o curso."
-- **Cuidado:** Preço de referência na lista de produtos: R$ 19. Confira no site antes de citar valor na gravação.
 
-## Slide 22 — Confira se não esqueceu nada
+## Slide 20 — Confira se não esqueceu nada
 
 - **Na tela:** Material: Checklist de pré-produção — Checklist · 2 páginas · semana, véspera e chegada [BÔNUS DO CURSO]
 - **Tempo:** 25 s
@@ -172,25 +155,25 @@ Método desenvolvido pela DocMe Comunicação.
 - **Ação na gravação:** Mostre a página 1 e aponte a parte 1, "Na semana do evento". Diga que este checklist já veio de bônus com o curso.
 - **Transição:** "E, para ler com calma, três artigos do site."
 
-## Slide 23 — No site Storymaker Oficial
+## Slide 21 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Briefing para Storymaker: perguntas antes do evento · Quem publica os stories durante o evento? · Evento amanhã: como organizar a cobertura em 24 horas
 - **Tempo:** 15 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um e que eles aprofundam esta aula.
 
-## Slide 24 — Faça o briefing de um evento
+## Slide 22 — Faça o briefing de um evento
 
 - **Tempo:** 40 s
 - **O que explicar:** Seja um casamento, um evento corporativo ou a social media de um evento pequeno, o briefing é o mesmo. Peça para pausar o vídeo e fazer agora.
 - **Reforce:** Quem tiver o Modelo de briefing pode preencher direto nele.
 - **Pergunta ao aluno:** "Qual pergunta foi a mais difícil de responder? É ela que você vai precisar estimular com o cliente."
 
-## Slide 25 — O que você aprendeu
+## Slide 23 — O que você aprendeu
 
 - **Tempo:** 25 s
 - **O que explicar:** Repasse os cinco pontos sem repetir explicações.
 
-## Slide 26 — Stories que contam uma história
+## Slide 24 — Stories que contam uma história
 
 - **Tempo:** 15 s
 - **Como introduzir:** Ponte (decorar): "Na próxima aula, a gente transforma essas respostas numa sequência de stories que conta uma história."

@@ -16,7 +16,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 - **Sem nome de evento ou cliente** na fala. As imagens podem aparecer, com autorização escrita para **anúncio pago** (autorização de portfólio não basta).
 - **Sem crianças** nas imagens de anúncio.
 - **Segmentação:** Brasil, excluindo a cidade de Piracicaba.
-- **[NOME DO CURSO]** e **[PREÇO]**: preencher quando decidir. O preço só aparece no cartão final, nunca falado como "oferta imperdível".
+- **Curso Storymaker Oficial** e **R$ 49,90** (definidos no Plano Mestre, 09/12/2026). O preço só aparece no cartão final, nunca falado como "oferta imperdível".
 - Pode: "um serviço novo", "o celular que você já tem", "comece pequeno", "+100 eventos", "bastidores reais", "entrega no mesmo dia".
 
 ## Como gravar
@@ -44,7 +44,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–22 s | "Isso tem nome: storymaker. É quem conta a história de um evento enquanto ele acontece. Stories na hora, um Reels no fim do dia. E não é só apertar o REC: tem conversa com o cliente, tem ordem das cenas, tem olhar." | Você falando, com cortes de 2 s para coberturas reais: kokedama, congresso, salão |
-| Fim 22–30 s | "Eu mostro como a gente faz, do começo ao fim, no [NOME DO CURSO]. Com o celular que você já tem." | Você apontando para baixo · cartão: [NOME DO CURSO] · 6 AULAS · [PREÇO] |
+| Fim 22–30 s | "Eu mostro como a gente faz, do começo ao fim, no Curso Storymaker Oficial. Com o celular que você já tem." | Você apontando para baixo · cartão: Curso Storymaker Oficial · 6 AULAS · R$ 49,90 |
 
 ---
 
@@ -58,7 +58,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–19 s | "Primeira: qual é o objetivo desse evento? Segunda: quem são as pessoas que não podem faltar de jeito nenhum? Terceira: em que vocês mais investiram? Porque, se o cliente gastou na decoração, ela tem que estar nos stories." | Você contando nos dedos · os números 1, 2, 3 entram na tela · corte para o congresso |
-| Fim 19–25 s | "O briefing completo, com todas as perguntas, tá no [NOME DO CURSO]." | Cartão final |
+| Fim 19–25 s | "O briefing completo, com todas as perguntas, tá no Curso Storymaker Oficial." | Cartão final |
 
 ---
 
@@ -74,7 +74,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–23 s | "A ordem é sempre a mesma. Primeiro o lugar: a fachada, a decoração. Depois as pessoas. As atrações. O momento principal, o brinde. E um encerramento. Cinco partes, e a história se conta sozinha." | Você no evento + as 5 cenas reais, uma por parte, legendadas: LUGAR · PESSOAS · ATRAÇÕES · MOMENTO · FIM |
-| Fim 23–30 s | "Esse é o método que eu ensino no [NOME DO CURSO]. Dá pra começar ainda este ano." | Cartão final |
+| Fim 23–30 s | "Esse é o método que eu ensino no Curso Storymaker Oficial. Dá pra começar ainda este ano." | Cartão final |
 
 ---
 
@@ -88,7 +88,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–28 s | "Três planos abertos seguidos não contam nada. O segredo é alternar. Aberto, pra mostrar onde tá. Médio, pra mostrar as pessoas. Fechado, pra emocionar: uma mão, um brinde, um olhar. Olha a diferença." | Tela dividida: aberto + aberto + aberto × aberto + médio + fechado, com cenas reais (congresso e salão) |
-| Fim 28–35 s | "Isso se aprende. E eu te mostro como no [NOME DO CURSO]." | Cartão final |
+| Fim 28–35 s | "Isso se aprende. E eu te mostro como no Curso Storymaker Oficial." | Cartão final |
 
 ---
 
@@ -102,7 +102,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–23 s | "A dona propôs uma troca. A gente combinou um dia de gravação, com três ou quatro clientes. Saíram dez vídeos e cinquenta fotos: conteúdo pra ela postar por dois, três meses. Não foi câmera especial. Foi pensar antes o que mostrar." | Você falando + vídeo de unhas e fotos do salão (com o ok do salão e das clientes) |
-| Fim 23–30 s | "Começar pequeno faz parte do método. Tá no [NOME DO CURSO]." | Cartão final |
+| Fim 23–30 s | "Começar pequeno faz parte do método. Tá no Curso Storymaker Oficial." | Cartão final |
 
 ---
 
@@ -118,7 +118,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–23 s | "Antes do evento, o briefing virou roteiro: quinze stories planejados por dia, um Reels no fim e um aftermovie depois. Quando tudo acontece ao mesmo tempo, é o roteiro que deixa a gente decidir rápido. A DocMe já fez mais de cem eventos assim." | Você + cenas do congresso e do workshop · texto: +100 EVENTOS · REELS NO MESMO DIA |
-| Fim 23–30 s | "O método por trás disso tá no [NOME DO CURSO]. E você começa pequeno." | Cartão final |
+| Fim 23–30 s | "O método por trás disso tá no Curso Storymaker Oficial. E você começa pequeno." | Cartão final |
 
 ---
 
@@ -132,7 +132,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–19 s | "Antes de gravar, descubra cinco coisas: o objetivo, o público, onde vai ser postado, quem não pode faltar e o que o cliente mais investiu. Com isso, você sabe o que gravar antes de chegar." | Você contando nos dedos · 5 itens entrando na tela · corte para o lançamento de livro |
-| Fim 19–25 s | "Essas perguntas e o resto do método: [NOME DO CURSO]." | Cartão final |
+| Fim 19–25 s | "Essas perguntas e o resto do método: Curso Storymaker Oficial." | Cartão final |
 
 ---
 
@@ -146,7 +146,7 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 | Parte | O que você fala | Imagem |
 |---|---|---|
 | Meio 3–19 s | "Pros stories, o celular. Com um power bank, um microfone simples e um app de edição. O que faz diferença é o olhar: o que gravar, em que ordem e como entregar." | O kit real na mesa, item por item · corte para o workshop |
-| Fim 19–25 s | "Aprenda o método no [NOME DO CURSO], com o celular que você já tem." | Cartão final |
+| Fim 19–25 s | "Aprenda o método no Curso Storymaker Oficial, com o celular que você já tem." | Cartão final |
 
 *Atenção ao gancho 2:* "dez mil reais" fala do preço da câmera, não de renda, então pode. Se o anúncio for reprovado, use o gancho 1 ou 3.
 
@@ -162,27 +162,27 @@ Locução sobre imagens parece propaganda. **Uma pessoa real olhando para a câm
 |---|---|---|
 | Gancho 0–3 s | "Vem comigo cobrir um evento só com celular." | Você chegando ao local, selfie |
 | Meio 3–24 s | *(frases curtas, uma por cena)* "Primeiro, ando pelo espaço." · "Fachada e decoração: o contexto." · "As pessoas que o cliente pediu." · "Edito no intervalo." · "Stories no ar." · "No fim, o Reels." | Mapeando o local · gravando a fachada · gravando pessoas · editando no celular · tela do story publicado · Reels final |
-| Fim 24–30 s | "Esse é o método. Tá inteiro no [NOME DO CURSO]." | Cartão final |
+| Fim 24–30 s | "Esse é o método. Tá inteiro no Curso Storymaker Oficial." | Cartão final |
 
 ### A10 · Por que eu ensino isso · 30 s · para público morno (remarketing)
 
 | Parte | O que você fala | Imagem |
 |---|---|---|
-| Gancho 0–3 s | "Eu sou fundador da DocMe Comunicação e já cobri mais de cem eventos com celular." | Você no escritório |
+| Gancho 0–3 s | "Eu sou o Maycon, tenho mais de 20 anos de audiovisual e já cobri mais de cem eventos com celular pela DocMe." | Você no escritório |
 | Meio 3–24 s | "Já perdi áudio, já perdi cena importante. Cada erro virou uma regra. E essas regras viraram um método: do briefing à entrega no mesmo dia. É isso que eu ensino, com os meus exemplos reais." | Você falando + bastidores reais e a tela de um briefing |
-| Fim 24–30 s | "Se você quer começar com o pé direito: [NOME DO CURSO]." | Cartão final |
+| Fim 24–30 s | "Se você quer começar com o pé direito: Curso Storymaker Oficial." | Cartão final |
 
-*Fale só de erros que aconteceram de verdade; troque os exemplos pelos seus, se quiser. Se decidir aparecer com o seu nome, troque o gancho por "Eu sou [NOME], fundador da DocMe…".*
+*Fale só de erros que aconteceram de verdade; troque os exemplos pelos seus, se quiser.*
 
 ---
 
 ## Remarketing
 
 **R01 · Ficou com dúvida? · 15 s · você na câmera**
-"Ficou com dúvida? Precisa ter experiência? Não. Precisa de câmera? Também não: é com o celular. E se não gostar, você tem sete dias de garantia. [NOME DO CURSO]." · Texto na tela: EXPERIÊNCIA? NÃO · CÂMERA? NÃO · 7 DIAS DE GARANTIA.
+"Ficou com dúvida? Precisa ter experiência? Não. Precisa de câmera? Também não: é com o celular. E se não gostar, você tem sete dias de garantia. Curso Storymaker Oficial." · Texto na tela: EXPERIÊNCIA? NÃO · CÂMERA? NÃO · 7 DIAS DE GARANTIA.
 
 **R02 · Garantia e bônus · estático**
-Sua foto oficial (legenda "Fundador da DocMe Comunicação") + "6 aulas + bônus + 7 dias de garantia. [NOME DO CURSO] · [PREÇO]". A garantia precisa ser igual à do checkout da Kiwify.
+Sua foto oficial (legenda "Maycon · Fundador da DocMe Comunicação") + "6 aulas + bônus + 7 dias de garantia. Curso Storymaker Oficial · R$ 49,90". A garantia precisa ser igual à do checkout da Kiwify.
 
 ---
 
@@ -190,8 +190,8 @@ Sua foto oficial (legenda "Fundador da DocMe Comunicação") + "6 aulas + bônus
 
 | Versão | Texto principal | Título |
 |---|---|---|
-| A | Já cobri mais de cem eventos só com o celular. No [NOME DO CURSO], eu mostro o método inteiro: do briefing à entrega no mesmo dia, com exemplos reais. | Aprenda a ser storymaker |
-| B | Te chamaram para cobrir um evento amanhã? Antes de gravar, faça três perguntas. No [NOME DO CURSO], eu mostro todas, com os bastidores das nossas coberturas. | Método para cobrir evento |
+| A | Já cobri mais de cem eventos só com o celular. No Curso Storymaker Oficial, eu mostro o método inteiro: do briefing à entrega no mesmo dia, com exemplos reais. | Aprenda a ser storymaker |
+| B | Te chamaram para cobrir um evento amanhã? Antes de gravar, faça três perguntas. No Curso Storymaker Oficial, eu mostro todas, com os bastidores das nossas coberturas. | Método para cobrir evento |
 | C | Na maioria das vezes, story sem graça não é falta de talento. É falta de método. Eu te mostro como alternar planos e montar uma sequência que conta uma história. | Não é talento, é método |
 | D | Comece pequeno: o comércio do bairro, uma festa da família. Planejar, gravar, editar e entregar no mesmo dia, com o celular que você já tem. | Comece com o que você tem |
 

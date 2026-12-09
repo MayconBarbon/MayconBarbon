@@ -10,7 +10,7 @@ O texto em parágrafos é para falar (teleprompter ou guia). Os quadros **TELA**
 
 [TELA: abertura do curso · "Aula 1 · O que é storymaker"]
 
-Seja bem-vindo ao mini-curso do Storymaker Oficial. Nestas seis aulas, você vai aprender o método que a nossa equipe usa para contar a história de um evento com o celular: do primeiro contato com o cliente até a entrega no mesmo dia.
+Seja bem-vindo ao Storymaker Oficial. Eu sou o Maycon, trabalho há mais de 20 anos na área audiovisual e fundei a DocMe Comunicação. Ao longo de mais de cem eventos reais, de pequenos comércios a congressos para milhares de pessoas, eu traduzi o método de set profissional para o celular. Nestas seis aulas, eu vou te ensinar exatamente esse caminho: do primeiro contato com o cliente até a entrega no mesmo dia.
 
 Não precisa de câmera cara. Não precisa de experiência anterior. Precisa de um celular, de atenção e de vontade de praticar.
 
@@ -46,9 +46,9 @@ Stories publicados enquanto o evento acontece. Um Reels final, com o melhor do d
 
 E por que alguém contrata isso?
 
-A primeira demanda da nossa equipe nasceu de uma urgência real. Um cliente já tinha contratado gravação com câmera e ia receber o aftermovie semanas depois. Mas o evento era importante naquele momento. Se o conteúdo não saísse no mesmo dia, outras mídias publicariam primeiro e ele perderia o protagonismo da própria notícia.
+A primeira demanda de cobertura mobile da minha produtora nasceu de uma urgência real. Um cliente já tinha contratado gravação com câmera e ia receber o aftermovie semanas depois. Mas o evento era importante naquele momento. Se o conteúdo não saísse no mesmo dia, outras mídias publicariam primeiro e ele perderia o protagonismo da própria notícia.
 
-A equipe fez dez imagens, montou uma sequência rápida no celular e publicou nos stories. O cliente gostou. E a conversa mudou: em vez de esperar o vídeo de câmera, ele quis testar uma entrega mobile no próprio dia.
+A gente fez dez imagens, montou uma sequência rápida no celular e publicou nos stories. O cliente gostou. E a conversa mudou: em vez de esperar o vídeo de câmera, ele quis testar uma entrega mobile no próprio dia.
 
 [TELA: frase em destaque · "Contar o momento enquanto ele ainda está acontecendo"]
 
@@ -60,7 +60,7 @@ A equipe fez dez imagens, montou uma sequência rápida no celular e publicou no
 
 Muita gente acha que o segredo está no aplicativo de edição ou no celular mais novo. Não está.
 
-Em uma cobertura grande, um assistente da equipe, que vinha da fotografia, recebeu um teste: captar algumas imagens com o celular. Ele voltou com quinze cenas, jogou no editor automático e saiu um vídeo de uns trinta segundos que entrou direto na edição principal.
+Em uma cobertura grande, um assistente da minha equipe, que vinha da fotografia, recebeu um teste: captar algumas imagens com o celular. Ele voltou com quinze cenas, jogou no editor automático e saiu um vídeo de uns trinta segundos que entrou direto na edição principal.
 
 O aplicativo montou rápido. Mas só funcionou porque as quinze cenas eram boas e variadas. O aplicativo não sabe sozinho o que era importante para aquele cliente. Quem sabe é você.
 

@@ -1,8 +1,8 @@
 # Roteiro de gravação — Aula 06: Quanto cobra um storymaker: primeiro trabalho, portfólio e proposta
 
-Apresentação: `Aula 06 — Proposta e preço.pptx` · 26 slides · Aula 06 de 06 · cerca de 20 minutos
+Apresentação: `Aula 06 — Proposta e preço.pptx` · 25 slides · Aula 06 de 06 · cerca de 20 minutos
 
-Tempo somado das notas: **20 min 00 s**
+Tempo somado das notas: **19 min 40 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -114,7 +114,7 @@ Método desenvolvido pela DocMe Comunicação.
 - **Tempo:** 1 min
 - **O que explicar:** Coloque cada etapa numa linha, com as horas, e some os custos diretos: transporte, alimentação, equipamento, taxas e impostos. Depois, divida o valor que você recebeu pelas horas totais. Esse número mostra quanto o trabalho rendeu de verdade por hora.
 - **Reforce:** Dois combinados que evitam prejuízo: **sinal antes do evento** e **hora extra combinada por escrito**, para quando o evento passar do horário. Os dois entram na proposta (slide 16).
-- **Ação na gravação:** Mostre na tela a aba "Custos de cobertura" da Planilha de custos e horas (vendida à parte, também no Kit Lançamento). Ela aparece com detalhe na aula bônus.
+- **Ação na gravação:** Mostre na tela a aba "Custos de cobertura" da Planilha de custos e horas (versão avançada, para orçar pacotes e equipe; faz parte do Kit Operacional de Campo, apresentado no fim desta aula).
 - **Transição:** "E quanto ganha um storymaker? A resposta honesta é: depende. Mas deixa eu te contar um caso real."
 
 ## Slide 15 — De R$150 para R$500 por trabalho: o valor veio da prática e da clareza.
@@ -131,73 +131,64 @@ Método desenvolvido pela DocMe Comunicação.
 - **O que explicar:** Leia os oito campos. O modelo completo, com os espaços para preencher, está no anexo do roteiro das aulas ("Modelo de proposta de uma página").
 - **Reforce:** Publicação e portfólio são as linhas mais esquecidas, e as que mais geram problema depois.
 - **Ação na gravação:** Mostre uma proposta real sua com os dados do cliente cobertos (roteiro de gravação, bloco 6). [PREENCHER: proposta real escolhida para a gravação]
-- **Transição:** "Para formalizar, o Storymaker Oficial tem um modelo de contrato pronto."
-
-## Slide 17 — Formalize com contrato
-
-- **Na tela:** Material: Modelo de contrato — 11 cláusulas · 4 páginas · Cláusula 9: portfólio na página 4 [VENDIDO À PARTE]
-- **Tempo:** 40 s
-- **O que explicar:** O contrato traz as cláusulas que o roteiro pede: escopo e quantidades (cl. 2), fluxo de publicação (cl. 4), mudanças, atrasos e hora extra (cl. 5), prazos (cl. 6), valor, sinal e pagamento (cl. 7), cancelamento (cl. 8) e direito de imagem e portfólio (cl. 9).
-- **Ação na gravação:** Mostre a capa e a página 4. Aponte a cláusula 9.3 (portfólio: autorizado / não autorizado) e a 9.4 (crianças e pessoas que pediram para não aparecer).
-- **Transição:** "E a proposta nasce de um bom briefing."
-- **Cuidado:** Material vendido à parte (também no Kit Lançamento). No catálogo ele aparece como "rascunho pronto": recomende adaptar com um advogado da sua região. Não cite preço na gravação sem confirmar a tabela atual.
-
-## Slide 18 — A proposta nasce do briefing
-
-- **Na tela:** Material: Modelo de briefing — Formulário de 10 seções · 3 páginas [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **O que explicar:** Liga a aula 2 com esta: a seção 2 (objetivo) vira o "objetivo nas palavras do cliente"; a seção 4 (publicação) vira "quem publica e quem aprova"; a seção 9 (entrega) vira "entregas e prazos".
-- **Ação na gravação:** Mostre a capa e a página 2 rapidamente. Não leia as perguntas: elas foram o assunto da aula 2.
-- **Transição:** "E, se você está gravando esta aula perto do fim do ano, tem uma oportunidade de primeiro cliente bem na sua frente."
-- **Cuidado:** Material vendido à parte.
-
-## Slide 19 — Clientes de fim de ano
-
-- **Na tela:** Material: Roteiro de fim de ano — Sazonal · 3 páginas · quem contrata na página 1 [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **O que explicar:** A página 1 traz a tabela "Quem contrata no fim de ano" (empresa grande, empresa pequena, família, amigos, bar e restaurante, turista) e a dica de prática: empresas pequenas decidem em cima da hora. É um caminho concreto para os primeiros clientes depois do portfólio.
 - **Transição:** "Antes do exercício, os erros mais comuns de quem está começando a cobrar."
-- **Cuidado:** Material sazonal, vendido à parte e fora do Pacote Completo (catálogo). Se a aula for ao ar fora da temporada, este slide pode ser cortado.
 
-## Slide 20 — O que evitar no primeiro cliente
+## Slide 17 — O que evitar no primeiro cliente
 
 - **Tempo:** 50 s
 - **O que explicar:** Comente cada erro em uma frase. Eles aparecem um a um.
 - **Transição:** "E o que fazer no lugar disso."
 
-## Slide 21 — Como o profissional começa
+## Slide 18 — Como o profissional começa
 
 - **Tempo:** 40 s
 - **Reforce:** Atendimento, bastidores reais e o mais prático: esse é o posicionamento do Storymaker Oficial. Um bom atendimento é o que gera a indicação do próximo cliente.
+- **Transição:** "E para a primeira mensagem, você ganhou um bônus."
+
+## Slide 19 — A primeira mensagem, pronta para enviar
+
+- **Na tela:** Material: 3 Scripts de WhatsApp para o primeiro cliente — 1 página · comércio local, organizador de evento e autorização de portfólio [BÔNUS DO CURSO]
+- **Tempo:** 40 s
+- **O que explicar:** O script 1 é para montar o portfólio (colaboração não é o seu preço). O script 2 é para quando você já tem pelo menos três trabalhos. O script 3 fecha o ciclo: autorização por escrito, sem crianças e sem quem pediu para não aparecer.
+- **Ação na gravação:** Mostre a página na tela e leia em voz alta o começo do script 1. Diga que o PDF está na pasta desta aula.
 - **Transição:** "Para ir além desta aula..."
 
-## Slide 22 — No site Storymaker Oficial
+## Slide 20 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Como começar como Storymaker com uma foto local · Como criar conteúdo mobile para um salão de beleza · Quanto cobrar como Storymaker: custos da cobertura
 - **Tempo:** 20 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um.
 - **Cuidado:** O artigo "Quanto cobrar" cita valores reais: é conteúdo orgânico e não pode ser usado como destino de anúncio.
 
-## Slide 23 — Monte o primeiro portfólio
+## Slide 21 — Monte o primeiro portfólio
 
 - **Tempo:** 45 s
 - **O que explicar:** É o exercício final do curso: junta o briefing da aula 2, a sequência da aula 3, a captação da aula 4, a edição da aula 5 e a proposta desta aula. Antes de colocar o valor, liste todas as etapas e as horas de cada uma.
 - **Reforce:** Trabalho voluntário ou com um valor simples: a escolha é sua. Combinado e autorizado, sempre.
 - **Pergunta ao aluno:** "Qual comércio você vai procurar esta semana?"
 
-## Slide 24 — Do que é storymaker à sua primeira proposta
+## Slide 22 — Do que é storymaker à sua primeira proposta
 
 - **Tempo:** 40 s
 - **O que explicar:** Revisão do curso (roteiro): você aprendeu o que faz um storymaker, a conduzir um briefing, a montar uma sequência que conta uma história, a captar com segurança, a editar e entregar no mesmo dia e a apresentar o seu trabalho.
 - **Transição:** "E desta aula, guarde cinco ideias."
 
-## Slide 25 — O que você aprendeu nesta aula
+## Slide 23 — O que você aprendeu nesta aula
 
 - **Tempo:** 30 s
 - **O que explicar:** Repasse os seis pontos sem repetir explicações.
 
-## Slide 26 — Ainda tem a aula bônus
+## Slide 24 — Kit Operacional de Campo
+
+- **Na tela:** Material: Kit Operacional de Campo — 5 materiais · contrato, planilha avançada, 2 checklists e o e-book [VENDIDO À PARTE]
+- **Tempo:** 40 s
+- **Como introduzir:** "Se você quiser acelerar o seu dia a dia com o nosso modelo completo de contrato, briefing e planilha de equipe, o link do Kit Operacional está aqui embaixo da aula."
+- **O que explicar:** A Planilha Meu valor-hora (bônus do curso) calcula o SEU valor-hora. A Planilha de custos e horas do kit é a versão avançada, para orçar pacotes e equipe.
+- **Transição:** "E agora, a última parte do curso."
+- **Cuidado:** Este é o único slide de venda da aula. Não cite preço sem confirmar o valor atual na Kiwify. O contrato é um rascunho pronto: recomende adaptar com um advogado da região.
+
+## Slide 25 — Ainda tem a aula bônus
 
 - **Tempo:** 20 s
-- **Como introduzir:** Frase final (decorar): "Agora é prática. Comece pequeno, combine tudo antes e aprenda com cada cobertura. Te vejo na aula bônus."
+- **Como introduzir:** Frase final (decorar): "Agora é prática. Comece pequeno, combine tudo antes e aprenda com cada cobertura. Na aula bônus a seguir, eu abro a planilha que você ganhou no curso para calcular o seu valor-hora real. Te vejo lá."
 - **O que explicar:** Assinatura falada: "Método desenvolvido pela DocMe Comunicação."

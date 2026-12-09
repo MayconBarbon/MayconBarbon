@@ -136,12 +136,12 @@ Na DocMe, a reunião de briefing leva **cerca de 1 hora**.
 
 Parece muito? Essa hora evita horas de retrabalho, cenas perdidas e cliente frustrado.
 
-> **Dica de bastidor:** essa hora é trabalho. Você não precisa anunciar ao cliente que está contando o tempo, mas ela entra no seu orçamento. (A lógica completa de custos está no e-book 5 e na planilha de custos e horas.)
+> **Dica de bastidor:** essa hora é trabalho. Você não precisa anunciar ao cliente que está contando o tempo, mas ela entra no seu orçamento. (A lógica completa de custos está na planilha de custos e horas e na aula bônus do curso.)
 
 ### Como conduzir
 
 - Comece pelo **porquê**, não pela logística.
-- Anote tudo. Use o **modelo de briefing** (material complementar desta coleção).
+- Anote tudo. Use o **modelo de briefing** (material complementar deste e-book).
 - Faça uma pergunta por vez.
 - Se a resposta for vaga, peça um exemplo.
 - No fim, repita o que entendeu e confirme com o cliente.
@@ -363,7 +363,7 @@ Acontece de a decoração não estar montada na chegada. O planejamento já deve
 - captar a decoração **depois que os convidados chegarem**; ou
 - **integrar** a decoração às cenas com os convidados.
 
-(O e-book 3 aprofunda como fazer isso na captação.)
+(A aula 3 do curso aprofunda como fazer isso na captação.)
 
 **Ponto-chave:** o que custou caro para o cliente precisa aparecer no conteúdo.
 
@@ -673,7 +673,7 @@ No briefing, combine:
 
 E planeje a captação pensando nos dois: as edições curtas do dia viram matéria-prima do vídeo final. Na DocMe, no fim do evento, a equipe junta essas edições mais curtas (por exemplo, cinco de 30 segundos), refina no CapCut e tira as cenas que perderam importância.
 
-(O e-book 4 mostra esse fechamento passo a passo.)
+(A aula 5 do curso mostra esse fechamento passo a passo.)
 
 **Ponto-chave:** planeje o "no dia" e o "depois" juntos. Um alimenta o outro.
 
@@ -896,7 +896,7 @@ Use antes de toda cobertura. (A versão completa e imprimível está no **checkl
 
 **Organizador:** quem controla a programação do evento.
 
-**Plano aberto, médio e fechado:** tipos de enquadramento. Aberto mostra o ambiente; médio mostra pessoas ou grupos; fechado mostra detalhes ou rostos. (Aprofundado no e-book 3.)
+**Plano aberto, médio e fechado:** tipos de enquadramento. Aberto mostra o ambiente; médio mostra pessoas ou grupos; fechado mostra detalhes ou rostos. (Aprofundado na aula 3 do curso.)
 
 **Power bank:** bateria portátil para recarregar o celular.
 
@@ -927,11 +927,11 @@ Use antes de toda cobertura. (A versão completa e imprimível está no **checkl
 - Planeje o **"no dia"** e o **"depois"** juntos. (Caso do evento infantil.)
 - **Bateria e equipamento** fazem parte do planejamento.
 
-### Próximo passo: o e-book 3
+### Próximo passo: o olhar
 
 Agora você chega ao evento com direção. A próxima pergunta é: **o que gravar, e em que ordem?**
 
-No **e-book 3 — Olhar e narrativa**, você vai aprender:
+Na **aula 3 do curso Storymaker Oficial**, você vai aprender:
 
 - como **ler o evento** e mapear os pontos importantes ao chegar;
 - a sequência da **confraternização de fim de ano** em detalhes;
@@ -945,7 +945,7 @@ O briefing te diz **o que importa**. O olhar te mostra **como contar**.
 
 - **Checklist de pré-produção:** antes do evento, véspera e chegada ao local.
 - **Modelo de briefing:** formulário para preencher na reunião com o cliente.
-- **Roteiro de cobertura:** modelo para montar o roteiro previsto por blocos.
+- **Checklist de cobertura:** a sequência e as prioridades para usar durante o evento.
 
 ---
 

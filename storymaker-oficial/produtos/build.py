@@ -43,6 +43,8 @@ PRODUTOS = {
                                titulo="Modelo de briefing", selo="Modelo"),
     "modelo-de-contrato": dict(fonte="modelo-de-contrato.md", formato="ficha",
                                titulo="Modelo de contrato", selo="Contrato"),
+    "scripts-de-whatsapp": dict(fonte="scripts-de-whatsapp.md", formato="ficha",
+                                titulo="3 Scripts de WhatsApp para o primeiro cliente", selo="Bônus do curso"),
 }
 
 

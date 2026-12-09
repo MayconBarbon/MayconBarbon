@@ -1,8 +1,8 @@
 # Roteiro de gravação — Aula 01: Storymaker: o que é, o que faz e como começar
 
-Apresentação: `Aula 01 — O que é storymaker.pptx` · 24 slides · Aula 01 de 06 · cerca de 18 minutos
+Apresentação: `Aula 01 — O que é storymaker.pptx` · 23 slides · Aula 01 de 06 · cerca de 17 minutos
 
-Tempo somado das notas: **17 min 40 s**
+Tempo somado das notas: **17 min 10 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -21,11 +21,11 @@ Método desenvolvido pela DocMe Comunicação.
 - **Reforce:** Não precisa de experiência anterior. Precisa de celular, atenção e prática.
 - **Transição:** "E quem está te ensinando isso?"
 
-## Slide 3 — Um método nascido em +100 eventos produzidos pela DocMe.
+## Slide 3 — Eu sou o Maycon: mais de 20 anos de audiovisual e +100 eventos pela DocMe.
 
 - **Tempo:** 40 s
-- **Como introduzir:** Apresente-se como fundador da DocMe Comunicação (regra atual: sem o nome pessoal até você decidir o contrário).
-- **O que explicar:** O número oficial é +100 eventos produzidos pela DocMe. Não cite nomes de clientes ou de eventos.
+- **Como introduzir:** Apresente-se olhando para a câmera: nome, mais de 20 anos de audiovisual, fundador da DocMe Comunicação (decisão do fundador no Plano Mestre de 09/12/2026).
+- **O que explicar:** Os números oficiais: mais de 20 anos de audiovisual e +100 eventos produzidos pela DocMe. Não cite nomes de clientes ou de eventos.
 - **Experiência real:** Se quiser, conte em uma frase como a DocMe começou a fazer cobertura mobile (o caso da primeira demanda vem no slide 9).
 - **Cuidado:** Não prometa renda nem resultado. O curso ensina método.
 
@@ -140,33 +140,26 @@ Método desenvolvido pela DocMe Comunicação.
 
 - **Tempo:** 40 s
 - **Reforce:** Atendimento, bastidores reais e o mais prático: esse é o posicionamento do Storymaker Oficial.
-- **Transição:** "Para ir além desta aula..."
+- **Transição:** "Para ler com calma, três artigos do site."
 
-## Slide 20 — Aprofunde: o método começa antes do evento
-
-- **Na tela:** Material: E-book Do briefing à história — Capítulo 1 · Por que tudo começa antes do evento · página 6 [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **Ação na gravação:** Mostre a capa do e-book na tela. Diga que é um material vendido à parte (também está no Kit Lançamento).
-- **Cuidado:** Os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional ainda NÃO existem. Não cite esses títulos na gravação.
-
-## Slide 21 — No site Storymaker Oficial
+## Slide 20 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Storymaker: o que é, o que faz e como atua em eventos · Fotógrafo também pode ser Storymaker mobile · Aftermovie: o que é e como se diferencia do Storymaker
 - **Tempo:** 20 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um e que eles aprofundam esta aula.
 
-## Slide 22 — Que história esse evento precisa contar?
+## Slide 21 — Que história esse evento precisa contar?
 
 - **Tempo:** 45 s
 - **O que explicar:** Peça para pausar o vídeo e fazer agora. Leva menos de 10 minutos.
 - **Pergunta ao aluno:** "Qual dos três eventos você conseguiria cobrir no próximo mês?"
 
-## Slide 23 — O que você aprendeu
+## Slide 22 — O que você aprendeu
 
 - **Tempo:** 30 s
 - **O que explicar:** Repasse os quatro pontos sem repetir explicações.
 
-## Slide 24 — Briefing: ouvir antes de gravar
+## Slide 23 — Briefing: ouvir antes de gravar
 
 - **Tempo:** 15 s
 - **Como introduzir:** Ponte (decorar): "Na próxima aula, a gente começa pelo passo que quase todo mundo pula: ouvir antes de gravar."

@@ -4,7 +4,6 @@
 
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
-| 20 | E-book Do briefing à história | Capítulo 1 · Por que tudo começa antes do evento · página 6 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
 
 ## Vídeos e frames
 

@@ -1,6 +1,6 @@
 # Roteiro de gravação — Aula 05: Como editar vídeo no celular: CapCut e Reels no mesmo dia
 
-Apresentação: `Aula 05 — Edição e entrega.pptx` · 25 slides · Aula 05 de 06 · cerca de 19 minutos
+Apresentação: `Aula 05 — Edição e entrega.pptx` · 23 slides · Aula 05 de 06 · cerca de 19 minutos
 
 Tempo somado das notas: **19 min 20 s**
 
@@ -69,9 +69,10 @@ Método desenvolvido pela DocMe Comunicação.
 
 ## Slide 9 — Cinco cenas, um Reels de 30 segundos
 
-- **Tempo:** 2 min (demonstração)
-- **Reforce:** O destaque está em ordenar e cortar: é onde a história acontece. Texto e trilha são acabamento.
-- **Ação na gravação:** DEMO (dia 2, ~2 min): gravação de tela do CapCut + suas mãos. Abra um novo projeto e selecione 5 cenas na galeria (de preferência um aberto, um médio, um detalhe e duas parecidas). Na linha do tempo: segure e arraste um clipe para trocar a ordem e variar os planos; posicione o cursor e use Dividir e Excluir para tirar a cena repetida; adicione um texto curto; adicione a trilha; confira a proporção 9:16 e exporte. Narre como você faz no evento.
+- **Tempo:** 3 min (demonstração)
+- **O que explicar:** "E lembra da palma de sincronia da aula quatro? Olha na tela como é simples: você importa o vídeo, adiciona o áudio do backup embaixo, aproxima a linha do tempo até enxergar o pico da palma nas duas ondas, alinha um pico em cima do outro e zera o volume do vídeo original. Em trinta segundos você tem som limpo de microfone profissional no seu Reels."
+- **Reforce:** O destaque está em ordenar e cortar: é onde a história acontece. A sincronia salva o som das falas. Texto e trilha são acabamento.
+- **Ação na gravação:** DEMO (dia 2, ~2 min): gravação de tela do CapCut + suas mãos. Abra um novo projeto e selecione 5 cenas na galeria (de preferência um aberto, um médio, um detalhe e duas parecidas). Na linha do tempo: segure e arraste um clipe para trocar a ordem e variar os planos; posicione o cursor e use Dividir e Excluir para tirar a cena repetida; adicione um texto curto; adicione a trilha; confira a proporção 9:16 e exporte. Narre como você faz no evento. SINCRONIA (60 s, entre Cortar e Texto): importe o áudio do backup (o gravador ou o segundo celular da aula 4) embaixo do vídeo; aproxime a linha do tempo até enxergar o pico da palma nas duas ondas; alinhe um pico em cima do outro e zere o volume do vídeo original.
 - **Transição:** "Antes de publicar, um teste simples."
 - **Cuidado:** Os nomes dos botões mudam conforme a versão do CapCut e o idioma do celular. Grave a demo na versão que você usa e fale o nome que aparece na sua tela; não leia nomes de menu deste roteiro sem conferir.
 
@@ -139,51 +140,35 @@ Método desenvolvido pela DocMe Comunicação.
 
 - **Tempo:** 45 s
 - **O que explicar:** Comente cada erro em uma frase. O último está no Checklist de pós-produção ("Encerramento"): saí das contas do cliente e devolvi aparelhos e acessos.
-- **Transição:** "Para não esquecer nenhum desses passos..."
+- **Transição:** "Olha de perto o que fazer antes de ir embora."
 
-## Slide 19 — Do Reels final ao próximo evento
-
-- **Na tela:** Material: Checklist de pós-produção — 1 página · antes de ir embora, no dia seguinte, portfólio [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **O que explicar:** Ele organiza exatamente o fim desta aula: Reels final, aprovação, sair das contas do cliente, entrega no dia seguinte e portfólio.
-- **Ação na gravação:** Mostre a capa e a página do Checklist de pós-produção. É um material vendido à parte (R$ 9 no catálogo).
-- **Transição:** "Olha de perto a primeira parte."
-
-## Slide 20 — Antes de ir embora: Reels e aprovação
+## Slide 19 — Antes de ir embora: Reels e aprovação
 
 - **Na tela:** Página na tela: Checklist de pós-produção · parte 1
 - **Tempo:** 40 s
 - **O que explicar:** Leia em voz alta os itens ampliados. Repare na parte de aprovação: se o cliente não estiver em condições de aprovar, a pergunta "posso postar direto?" é feita antes.
 - **Reforce:** É essa parte que você vai usar no exercício.
-- **Transição:** "E para entender por que a publicação se combina antes..."
-
-## Slide 21 — Aprofunde: quem publica e o "no dia"
-
-- **Na tela:** Material: E-book Do briefing à história — Cap. 7 · páginas 23 a 25 · Cap. 10 · página 33 [VENDIDO À PARTE]
-- **Tempo:** 30 s
-- **Ação na gravação:** Mostre a capa e a página 24 (tabela Fluxo A × Fluxo B). Diga que é um material vendido à parte (também no Kit Lançamento).
 - **Transição:** "E duas leituras no site."
-- **Cuidado:** O e-book cita um "e-book 4" na página 34: esse e-book ainda NÃO existe. Não cite os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional.
 
-## Slide 22 — No site Storymaker Oficial
+## Slide 20 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Quem publica os stories durante o evento? · Aftermovie: o que é e como se diferencia do Storymaker
 - **Tempo:** 20 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um.
 - **Transição:** "Agora é a sua vez de editar."
 
-## Slide 23 — Edite um Reels de até 1 minuto
+## Slide 21 — Edite um Reels de até 1 minuto
 
 - **Tempo:** 45 s
 - **O que explicar:** Peça para pausar o vídeo e fazer agora. Os exercícios se conectam: a sequência da aula 3 vira o Reels desta aula.
 - **Pergunta ao aluno:** "Qual cena você tirou primeiro? Por quê?"
 
-## Slide 24 — O que você aprendeu
+## Slide 22 — O que você aprendeu
 
 - **Tempo:** 30 s
 - **O que explicar:** Repasse os cinco pontos sem repetir explicações (é o resumo de tela previsto no roteiro).
 
-## Slide 25 — Primeiro trabalho, preço e proposta
+## Slide 23 — Primeiro trabalho, preço e proposta
 
 - **Tempo:** 15 s
 - **Como introduzir:** Ponte (decorar): "Na última aula: o primeiro trabalho, quanto cobrar e como apresentar uma proposta."

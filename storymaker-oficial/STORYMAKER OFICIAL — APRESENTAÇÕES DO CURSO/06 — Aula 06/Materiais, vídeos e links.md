@@ -4,10 +4,15 @@
 
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
-| 17 | Modelo de contrato | 11 cláusulas · 4 páginas · Cláusula 9: portfólio na página 4 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 18 | Modelo de briefing | Formulário de 10 seções · 3 páginas | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 19 | Roteiro de fim de ano | Sazonal · 3 páginas · quem contrata na página 1 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
+| 19 | 3 Scripts de WhatsApp para o primeiro cliente | 1 página · comércio local, organizador de evento e autorização de portfólio | BÔNUS DO CURSO | — |
+| 24 | Kit Operacional de Campo | 5 materiais · contrato, planilha avançada, 2 checklists e o e-book | VENDIDO À PARTE | https://storymakeroficial.com.br/aprenda/ |
 | 12 | Página mostrada na tela | E-book Do briefing à história · Capítulo 2 · A reunião de briefing · página 11 | — | — |
+
+## Arquivos que vão junto com esta aula
+
+| Arquivo | Situação |
+|---|---|
+| `3 Scripts de WhatsApp para o primeiro cliente.pdf` (nesta pasta) | BÔNUS DO CURSO |
 
 ## Vídeos e frames
 

@@ -4,9 +4,7 @@
 
 | Slide | Material | Onde | Situação | Link |
 |---|---|---|---|---|
-| 19 | Checklist de pós-produção | 1 página · antes de ir embora, no dia seguinte, portfólio | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 21 | E-book Do briefing à história | Cap. 7 · páginas 23 a 25 · Cap. 10 · página 33 | VENDIDO À PARTE | https://storymakeroficial.com.br/#produtos |
-| 20 | Página mostrada na tela | Checklist de pós-produção · parte 1 | — | — |
+| 19 | Página mostrada na tela | Checklist de pós-produção · parte 1 | — | — |
 
 ## Vídeos e frames
 

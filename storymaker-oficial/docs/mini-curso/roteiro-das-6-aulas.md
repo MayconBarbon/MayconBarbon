@@ -9,11 +9,11 @@ Versão 1 · 05/12/2026 · para gravação de 07 a 09/12.
 - Os blocos marcados com "(extra)" podem ser cortados se a aula ficar longa.
 - O texto em parágrafos é **para falar**. Pode ler no teleprompter ou usar como guia e falar com as suas palavras.
 - **[TELA: ...]** indica o que aparece na edição: slide, tela do celular, cena de apoio ou texto.
-- O roteiro funciona com **duas formas de gravar**: você na câmera, ou narração (voz do Gabriel) com slides e cenas. Ninguém diz o próprio nome; quem fala é "a equipe".
+- **Voz do roteiro (Plano Mestre, 09/12/2026):** o fundador grava na câmera, em primeira pessoa, como produtor: "eu", "na minha experiência de mais de 20 anos de set", "na minha produtora, a DocMe". Ele se apresenta pelo nome (Maycon) na abertura da aula 1. Casos de outras pessoas da equipe continuam contados como "uma pessoa da minha equipe".
 - Nenhum evento é citado pelo nome (regra do projeto). Os casos são reais, contados de forma genérica.
 - **Toda aula usa os termos mais buscados** sobre storymaker, vídeo com celular e cobertura em tempo real (pesquisa de 05/12/2026, ver `docs/palavras-chave.md`). Use a linha "Palavras-chave da aula" no título e na descrição de cada aula na Kiwify.
 - **Toda aula tem um exemplo real**: um vídeo de cobertura que está na página de vendas ou no site, com o que destacar nele. Eu não consegui assistir a esses vídeos daqui (Instagram e Drive bloqueados), então os trechos exatos precisam ser escolhidos na edição.
-- Cada aula termina com um **exercício** e com o material de apoio que a pessoa já recebe na compra (os 2 checklists bônus) ou que pode comprar à parte.
+- Cada aula termina com um **exercício** e com o material de apoio que a pessoa já recebe na compra (Checklist de pré-produção, Checklist de áudio, Planilha Meu valor-hora e 3 Scripts de WhatsApp). Venda dentro das aulas: só o Kit Operacional de Campo, no fim da aula 6 e da aula bônus.
 
 ### De onde veio cada aula (material que existe hoje)
 
@@ -40,7 +40,7 @@ Versão 1 · 05/12/2026 · para gravação de 07 a 09/12.
 
 [TELA: abertura do curso · "Aula 1 · O que é storymaker"]
 
-Seja bem-vindo ao mini-curso do Storymaker Oficial. Nestas seis aulas, você vai aprender o método que a nossa equipe usa para contar a história de um evento com o celular: do primeiro contato com o cliente até a entrega no mesmo dia.
+Seja bem-vindo ao Storymaker Oficial. Eu sou o Maycon, trabalho há mais de 20 anos na área audiovisual e fundei a DocMe Comunicação. Ao longo de mais de cem eventos reais, de pequenos comércios a congressos para milhares de pessoas, eu traduzi o método de set profissional para o celular. Nestas seis aulas, eu vou te ensinar exatamente esse caminho: do primeiro contato com o cliente até a entrega no mesmo dia.
 
 Não precisa de câmera cara. Não precisa de experiência anterior. Precisa de um celular, de atenção e de vontade de praticar.
 
@@ -76,9 +76,9 @@ Stories publicados enquanto o evento acontece. Um Reels final, com o melhor do d
 
 E por que alguém contrata isso?
 
-A primeira demanda da nossa equipe nasceu de uma urgência real. Um cliente já tinha contratado gravação com câmera e ia receber o aftermovie semanas depois. Mas o evento era importante naquele momento. Se o conteúdo não saísse no mesmo dia, outras mídias publicariam primeiro e ele perderia o protagonismo da própria notícia.
+A primeira demanda de cobertura mobile da minha produtora nasceu de uma urgência real. Um cliente já tinha contratado gravação com câmera e ia receber o aftermovie semanas depois. Mas o evento era importante naquele momento. Se o conteúdo não saísse no mesmo dia, outras mídias publicariam primeiro e ele perderia o protagonismo da própria notícia.
 
-A equipe fez dez imagens, montou uma sequência rápida no celular e publicou nos stories. O cliente gostou. E a conversa mudou: em vez de esperar o vídeo de câmera, ele quis testar uma entrega mobile no próprio dia.
+A gente fez dez imagens, montou uma sequência rápida no celular e publicou nos stories. O cliente gostou. E a conversa mudou: em vez de esperar o vídeo de câmera, ele quis testar uma entrega mobile no próprio dia.
 
 [TELA: frase em destaque · "Contar o momento enquanto ele ainda está acontecendo"]
 
@@ -90,7 +90,7 @@ A equipe fez dez imagens, montou uma sequência rápida no celular e publicou no
 
 Muita gente acha que o segredo está no aplicativo de edição ou no celular mais novo. Não está.
 
-Em uma cobertura grande, um assistente da equipe, que vinha da fotografia, recebeu um teste: captar algumas imagens com o celular. Ele voltou com quinze cenas, jogou no editor automático e saiu um vídeo de uns trinta segundos que entrou direto na edição principal.
+Em uma cobertura grande, um assistente da minha equipe, que vinha da fotografia, recebeu um teste: captar algumas imagens com o celular. Ele voltou com quinze cenas, jogou no editor automático e saiu um vídeo de uns trinta segundos que entrou direto na edição principal.
 
 O aplicativo montou rápido. Mas só funcionou porque as quinze cenas eram boas e variadas. O aplicativo não sabe sozinho o que era importante para aquele cliente. Quem sabe é você.
 
@@ -151,7 +151,7 @@ Na próxima aula, a gente começa o método pelo passo que quase todo mundo pula
 **Palavras-chave da aula (pesquisa de 05/12/2026):** briefing storymaker · como fazer cobertura de um evento · cobertura de eventos redes sociais · social media para eventos · storymaker evento · storymaker casamento
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** conduzir um briefing e sair dele com objetivo, canais, pessoas prioritárias, o que não pode faltar e quem aprova.
-**Material de apoio:** Checklist de pré-produção (bônus) · Modelo de briefing (à parte) · Checklist *Seu evento é amanhã* (gratuito).
+**Material de apoio:** Checklist de pré-produção (bônus) · Checklist *Seu evento é amanhã* (gratuito).
 
 ### Abertura (0:00–0:45)
 
@@ -175,7 +175,7 @@ O briefing é a base da sua postura profissional. É ali que o cliente percebe q
 
 E tem uma coisa que pouca gente fala: muitas vezes o cliente não tem a resposta pronta. Ele não sabe quantos stories quer, nem quem precisa aparecer. O seu papel é estimular com perguntas. Quem conduz a conversa passa segurança.
 
-Na nossa equipe, a reunião de briefing leva cerca de uma hora. Parece muito? Essa hora evita horas de retrabalho, cenas perdidas e cliente frustrado.
+Na minha produtora, a reunião de briefing leva cerca de uma hora. Parece muito? Essa hora evita horas de retrabalho, cenas perdidas e cliente frustrado.
 
 ### Como conduzir (2:15–3:00)
 
@@ -223,9 +223,9 @@ Essa pergunta sobre o investimento é de ouro. Se o cliente gastou na decoraçã
 
 Uma decisão do briefing merece destaque: quem publica.
 
-Existem dois caminhos. No primeiro, o cliente autoriza você a publicar. Em um casamento, a noiva deixou o celular com a equipe: a gente editava, mandava para o aparelho dela e publicava na hora. Ela viu os detalhes do próprio casamento depois, com calma.
+Existem dois caminhos. No primeiro, o cliente autoriza você a publicar. Em um casamento, a noiva deixou o celular com a minha equipe: a gente editava, mandava para o aparelho dela e publicava na hora. Ela viu os detalhes do próprio casamento depois, com calma.
 
-No segundo caminho, você prepara os vídeos e envia para um grupo. Alguém do cliente escolhe e publica. Foi assim num circuito gastronômico com vários restaurantes: o responsável pela página tinha o controle, e a equipe não ficava parada esperando cada decisão.
+No segundo caminho, você prepara os vídeos e envia para um grupo. Alguém do cliente escolhe e publica. Foi assim num circuito gastronômico com vários restaurantes: o responsável pela página tinha o controle, e a minha equipe não ficava parada esperando cada decisão.
 
 [TELA: frase · "Se não puder aprovar na hora, posso postar direto?"]
 
@@ -237,7 +237,7 @@ E uma pergunta que salva coberturas: se você não puder aprovar na hora, eu pos
 
 Depois do briefing, faça a sua lição de casa: olhe as redes do cliente, o que ele já posta e o tom que usa; busque referências para o tipo de evento; separe trilhas e efeitos.
 
-Na nossa conta, briefing, pesquisa, referências e trilhas já somam cerca de três horas antes de sair de casa. Isso é trabalho. Guarde essa informação para a aula 6, quando a gente falar de preço.
+Na minha conta, briefing, pesquisa, referências e trilhas já somam cerca de três horas antes de sair de casa. Isso é trabalho. Guarde essa informação para a aula 6, quando a gente falar de preço.
 
 E se te chamarem hoje para um evento amanhã? Respira. Um briefing de quinze a trinta minutos por telefone ou WhatsApp resolve, desde que você faça as perguntas certas. O checklist gratuito *Seu evento é amanhã* tem as dez perguntas urgentes.
 
@@ -285,9 +285,9 @@ Então cada story cumpre uma função. Não é para mostrar tudo. É para contar
 
 [TELA: sequência numerada · "1. O lugar · 2. As pessoas · 3. As atrações · 4. O momento principal · 5. O encerramento"]
 
-Na nossa equipe, usamos uma estrutura simples, que serve para quase todo evento.
+Na minha produtora, eu uso uma estrutura simples, que serve para quase todo evento.
 
-**Um: o lugar.** Fachada, entrada, decoração, localização. Em uma confraternização de fim de ano, a equipe abriu com quatro stories de uns trinta segundos mostrando a fachada, a decoração e onde ficava o evento. É o contexto antes de tudo.
+**Um: o lugar.** Fachada, entrada, decoração, localização. Em uma confraternização de fim de ano, a gente abriu com quatro stories de uns trinta segundos mostrando a fachada, a decoração e onde ficava o evento. É o contexto antes de tudo.
 
 **Dois: as pessoas.** A recepção, os convidados, as pessoas da lista A.
 
@@ -376,7 +376,7 @@ Na próxima aula, a gente fala de captação: vertical, áudio e o que fazer qua
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como gravar vídeo com celular · kit para gravar vídeo com celular · kit storymaker · kit videomaker mobile · microfone para celular · microfone de lapela para celular · microfone para celular sem fio · filmmaker celular
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** montar o kit, captar com segurança, garantir o áudio e reagir a imprevistos sem perder a história.
-**Material de apoio:** Checklist de áudio (bônus) · Checklist de pré-produção (bônus) · Checklist de cobertura (à parte).
+**Material de apoio:** Checklist de áudio (bônus) · Checklist de pré-produção (bônus).
 
 ### Abertura (0:00–0:45)
 
@@ -394,7 +394,7 @@ O que não pode faltar: celular carregado e com memória livre, power bank carre
 
 [TELA: "Estrutura da equipe em evento grande: até 5 celulares e 3 power banks"]
 
-Como referência: num evento grande, a nossa equipe leva até cinco celulares e três power banks, para não perder nenhuma cena. Mas isso é referência, não exigência. Você começa com o que tem.
+Como referência: num evento grande, a minha equipe leva até cinco celulares e três power banks, para não perder nenhuma cena. Mas isso é referência, não exigência. Você começa com o que tem.
 
 ### Gravar na vertical (2:30–4:00)
 
@@ -405,6 +405,10 @@ Stories e Reels são verticais. Grave sempre na vertical.
 Três cuidados. Limpe a lente antes de começar: parece bobo, mas muda tudo. Procure uma luz agradável e evite gravar contra a luz forte. E deixe as coisas importantes no centro da tela: em cima e embaixo, a interface do Instagram cobre parte da imagem.
 
 Grave cenas curtas, de poucos segundos, e varie distância e assunto, como você aprendeu na aula passada.
+
+[TELA: "Configuração de set no celular" · trava de foco e exposição · 1080p 30 fps ou 60 fps · luz a seu favor]
+
+E aqui vai um detalhe de quem tem vinte anos de set e que quase ninguém ensina no celular: em festa escura ou com luz de palco piscando, o automático do celular se perde. Toque na tela sobre o rosto da pessoa, segure até travar o foco e a exposição, e baixe um pouco o brilho deslizando o dedo para baixo. Isso salva a pele estourada e dá cara de cinema ao seu vídeo. E na dúvida de configuração: 1080p a 30 quadros por segundo para falas e histórias, ou 60 quadros quando quiser fazer câmera lenta de detalhes.
 
 ### Exemplo real na tela: Lançamento de livro (noite de autógrafos) (~1:00)
 
@@ -420,7 +424,7 @@ Agora, o assunto que mais derruba coberturas: o áudio.
 
 Uma imagem bonita não substitui uma fala que ninguém consegue ouvir. Em casamentos, festas e eventos com discurso, o áudio carrega parte essencial da história. E o celular perto da ação nem sempre capta bem: distância, música, eco e barulho do público mudam o resultado.
 
-A regra da nossa equipe é a redundância: se é uma câmera, leve duas; se é um áudio, leve dois.
+Na minha experiência de mais de 20 anos de set, a regra é a redundância: se é uma câmera, leve duas; se é um áudio, leve dois.
 
 [TELA: "Fonte principal: microfone em quem fala · Backup: gravador na mesa de som ou num ponto seguro"]
 
@@ -432,7 +436,7 @@ Mas atenção: converse antes com o técnico de som. Nada de ligar na mesa sem c
 
 Antes de começar, teste alguns segundos de cada fonte ouvindo com fone. Combine uma palma no início, para alinhar as fontes na edição. Nos intervalos, confira bateria e gravação. E anote os horários das falas importantes.
 
-A gente aprendeu isso na prática: já perdemos áudios. O vídeo só foi entregue porque havia uma segunda fonte. Por isso, toda cobertura tem duas.
+Eu aprendi isso na prática: já perdi áudio. O vídeo só foi entregue porque havia uma segunda fonte. Por isso, toda cobertura tem duas.
 
 ### Em igreja e cerimônias (extra · ~1:00)
 
@@ -448,13 +452,13 @@ Discrição é parte do trabalho. Movimente-se só onde é permitido e nunca int
 
 Agora, os imprevistos. Eles vão acontecer. A diferença está em como você reage.
 
-**Atraso.** Em um casamento, a mãe da noiva, que também era madrinha, atrasou. A noiva não quis começar sem ela. Pressionar não ajuda. A equipe usou a espera: padrinhos, convidados, detalhes da decoração, a expectativa. Quando a cerimônia começou, voltou para as cenas essenciais. A história não parou. Só mudou de ordem.
+**Atraso.** Em um casamento, a mãe da noiva, que também era madrinha, atrasou. A noiva não quis começar sem ela. Pressionar não ajuda. A gente usou a espera: padrinhos, convidados, detalhes da decoração, a expectativa. Quando a cerimônia começou, voltou para as cenas essenciais. A história não parou. Só mudou de ordem.
 
 [TELA: "Atraso: a história muda de ordem, não para"]
 
-**Programação que muda.** Em um congresso de negócios de dois dias, a equipe tinha tudo planejado com cada palestrante. Mas os horários mudaram, e ninguém avisou a equipe. Um palestrante passou para um horário em que já havia outra cobertura. Não deu para entregar cada material logo depois de cada palestra, como combinado.
+**Programação que muda.** Em um congresso de negócios de dois dias, a minha equipe tinha tudo planejado com cada palestrante. Mas os horários mudaram, e ninguém avisou a gente. Um palestrante passou para um horário em que já havia outra cobertura. Não deu para entregar cada material logo depois de cada palestra, como combinado.
 
-O que a equipe fez: explicou a situação ao contratante, alinhou o que ainda dava para entregar e combinou um novo prazo. Parte foi entregue no dia seguinte e o resto ao longo da semana. Os palestrantes aceitaram.
+O que eu fiz: expliquei a situação ao contratante, alinhei o que ainda dava para entregar e combinei um novo prazo. Parte foi entregue no dia seguinte e o resto ao longo da semana. Os palestrantes aceitaram.
 
 [TELA: "Programação mudou: avise · explique o impacto · combine o novo prazo antes de prometer"]
 
@@ -464,13 +468,13 @@ A lição: combine no briefing quem avisa as mudanças e quem aprova novos prazo
 
 **Internet ruim.** Avise o cliente, organize os arquivos e combine que ele posta assim que o sinal voltar.
 
-**Cena perdida.** Se um momento importante não foi gravado, conte ao cliente e proponha uma alternativa honesta. Num aniversário infantil, a equipe perdeu o parabéns. Uma fotógrafa sugeriu colocar o depoimento do pai antes e usar as fotos daquele momento. Ficou bonito. Mas sempre deixando claro que eram fotos, nunca fingindo que era uma gravação.
+**Cena perdida.** Se um momento importante não foi gravado, conte ao cliente e proponha uma alternativa honesta. Num aniversário infantil, a gente perdeu o parabéns. Uma fotógrafa sugeriu colocar o depoimento do pai antes e usar as fotos daquele momento. Ficou bonito. Mas sempre deixando claro que eram fotos, nunca fingindo que era uma gravação.
 
 ### Quando a equipe cresce (extra · ~0:45)
 
 [TELA: "Evento grande: ~25 pessoas · transmissão, telões, fotografia · 2 storymakers com 5 celulares"]
 
-Só para você ter uma referência de escala: num evento corporativo de grande porte, a nossa equipe teve cerca de vinte e cinco pessoas, com transmissão, telões, fotografia e vídeo. A frente de storymaker eram duas pessoas com cinco celulares. O papel delas não era substituir as câmeras: era produzir o conteúdo vertical no ritmo das redes. Mesmo nesse tamanho, o método é o mesmo que você está aprendendo. Primeiro domine a cobertura simples; a complexidade vem com a prática.
+Só para você ter uma referência de escala: num evento corporativo de grande porte, a minha equipe teve cerca de vinte e cinco pessoas, com transmissão, telões, fotografia e vídeo. A frente de storymaker eram duas pessoas com cinco celulares. O papel delas não era substituir as câmeras: era produzir o conteúdo vertical no ritmo das redes. Mesmo nesse tamanho, o método é o mesmo que você está aprendendo. Primeiro domine a cobertura simples; a complexidade vem com a prática.
 
 ### Exercício e fechamento (9:30–11:00)
 
@@ -493,7 +497,7 @@ Na próxima aula, a gente edita e entrega no mesmo dia.
 **Palavras-chave da aula (pesquisa de 05/12/2026):** como editar vídeo no celular · CapCut para iniciantes · curso de CapCut · como fazer Reels no Instagram · Reels de eventos · storymaker edição · cobertura em tempo real · cobertura de stories em tempo real
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** editar rápido no celular, publicar no fluxo combinado e fechar o Reels final com legenda.
-**Material de apoio:** Checklist de pós-produção (à parte).
+**Material de apoio:** a lista "Antes de ir embora" mostrada na aula.
 
 ### Abertura (0:00–0:45)
 
@@ -539,6 +543,12 @@ Uma dica de teste: assista ao vídeo sem som. Dá para entender o que aconteceu?
 
 [DEMO · ~2:00 · gravação de tela editando cinco cenas num Reels de 30 segundos, do importar ao exportar. Mostrar o corte de uma cena repetida e a troca de ordem para variar os planos.]
 
+[TELA: gravação de tela · áudio do backup embaixo do vídeo · os dois picos da palma alinhados · volume do vídeo em zero]
+
+E lembra da palma de sincronia da aula quatro? Olha na tela como é simples: você importa o vídeo, adiciona o áudio do backup embaixo, aproxima a linha do tempo até enxergar o pico da palma nas duas ondas, alinha um pico em cima do outro e zera o volume do vídeo original. Em trinta segundos você tem som limpo de microfone profissional no seu Reels.
+
+[DEMO · ~1:00 · sincronia do áudio do backup pela palma]
+
 ### Publicar no fluxo combinado (4:30–6:00)
 
 [TELA: "Fluxo combinado no briefing: você publica · ou envia para aprovação"]
@@ -549,7 +559,7 @@ Se você publica, siga o acesso autorizado. Se o cliente aprova, envie para o gr
 
 [TELA: tabela de controle · "Story · Foto · Vídeo · Enviado · Publicado"]
 
-Em coberturas com muitos pontos, como um circuito com vários restaurantes, a equipe usava uma tabelinha de controle: foto feita, vídeo feito, enviado, publicado. Assim nada se perde.
+Em coberturas com muitos pontos, como um circuito com vários restaurantes, a minha equipe usava uma tabelinha de controle: foto feita, vídeo feito, enviado, publicado. Assim nada se perde.
 
 ### O Reels final (6:00–8:00)
 
@@ -602,7 +612,7 @@ Na última aula, a gente fala do primeiro trabalho, de quanto cobrar e de como a
 **Palavras-chave da aula (pesquisa de 05/12/2026):** quanto cobra um storymaker · quanto cobra um storymaker de casamento · quanto cobra um storymaker por evento · storymaker valor · videomaker mobile quanto cobrar · quanto ganha um storymaker
 
 **Duração:** ~8 a 10 min na edição · **Objetivo:** começar pequeno com segurança, calcular o tempo real do trabalho e montar uma proposta de uma página.
-**Material de apoio:** Planilha de custos e horas e Modelo de contrato (no Kit Lançamento ou à parte).
+**Material de apoio:** 3 Scripts de WhatsApp para o primeiro cliente (bônus) · modelo de proposta (anexo deste roteiro). No fim da aula, o link do Kit Operacional de Campo (contrato, planilha de custos e horas, checklists de cobertura e pós-produção, e-book).
 
 ### Abertura (0:00–0:45)
 
@@ -626,11 +636,11 @@ Você não precisa começar por um grande evento. O primeiro passo pode caber nu
 
 Converse antes: que produto quer mostrar? Quem costuma comprar? Onde vai publicar? Depois, faça algumas versões: uma imagem aberta para situar o espaço e outra aproximada para valorizar o detalhe. Escolha a que combina com o objetivo.
 
-Um exemplo da nossa equipe: uma artesã que vendia flores numa feira. Cinco minutos de conversa, já pensando no que gravar, poucas cenas boas, edição no celular e entrega na hora. É o nível básico do método: ouvir antes de gravar, escolher poucas cenas e entregar rápido.
+Um exemplo da minha produtora: uma artesã que vendia flores numa feira. Cinco minutos de conversa, já pensando no que gravar, poucas cenas boas, edição no celular e entrega na hora. É o nível básico do método: ouvir antes de gravar, escolher poucas cenas e entregar rápido.
 
 [TELA: "Uma colaboração de um dia → 10 vídeos e 50 fotos → conteúdo para 2 a 3 meses"]
 
-Outro exemplo: o escritório da nossa equipe fica ao lado de um salão de beleza. A dona propôs uma troca simples: um procedimento por uma publicação. A conversa cresceu. Em vez de registrar uma visita só, a equipe combinou um dia com três ou quatro clientes e atendimentos diferentes. Saíram dez vídeos e cinquenta fotos: conteúdo para o salão publicar por dois ou três meses.
+Outro exemplo: o escritório da DocMe fica ao lado de um salão de beleza. A dona propôs uma troca simples: um procedimento por uma publicação. A conversa cresceu. Em vez de registrar uma visita só, a gente combinou um dia com três ou quatro clientes e atendimentos diferentes. Saíram dez vídeos e cinquenta fotos: conteúdo para o salão publicar por dois ou três meses.
 
 O valor não veio de uma câmera especial. Veio de pensar antes: quais serviços mostrar, como registrar o atendimento com respeito e como variar as imagens para não publicar sempre a mesma cena.
 
@@ -652,7 +662,7 @@ Depois vem o deslocamento, ida e volta. A alimentação, quando precisar. As hor
 
 [TELA: "Uma cobertura de ~30 minutos × um casamento de ~16 horas"]
 
-E os eventos são muito diferentes. A nossa equipe já fez cobertura de uns trinta minutos e casamento de umas dezesseis horas. Não dá para cobrar os dois como se fossem o mesmo serviço.
+E os eventos são muito diferentes. Eu já fiz cobertura de uns trinta minutos e casamento de umas dezesseis horas. Não dá para cobrar os dois como se fossem o mesmo serviço.
 
 [TELA: planilha de custos e horas]
 
@@ -666,7 +676,7 @@ E dois combinados que evitam prejuízo: sinal antes do evento e hora extra combi
 
 [TELA: "Caso real de uma pessoa da equipe · não é promessa"]
 
-E quanto ganha um storymaker? A resposta honesta: depende do evento, da cidade, das horas, da equipe e do que você entrega. Não existe tabela única, nem para storymaker de casamento, nem por evento. Um caso real: no início, um integrante da nossa equipe cobrava cento e cinquenta reais por trabalho. Com prática, estudo e melhorando a edição, passou a contar histórias com mais intenção, e o cachê chegou a quinhentos.
+E quanto ganha um storymaker? A resposta honesta: depende do evento, da cidade, das horas, da equipe e do que você entrega. Não existe tabela única, nem para storymaker de casamento, nem por evento. Um caso real: no início, uma pessoa da minha equipe cobrava cento e cinquenta reais por trabalho. Com prática, estudo e melhorando a edição, passou a contar histórias com mais intenção, e o cachê chegou a quinhentos.
 
 Esse é o percurso de uma pessoa. Não é promessa nem tabela de mercado: cada trabalho, cliente, cidade e profissional tem sua realidade. O que o caso mostra é que o valor percebido vem do que você entrega e de como você explica o seu processo.
 
@@ -695,11 +705,19 @@ Quando o trabalho fecha, vale formalizar num contrato: escopo, publicação, mud
 
 O exercício final: escreva uma proposta de uma página para um comércio local, usando o briefing que você fez na aula 2. Antes de colocar o valor, liste todas as etapas e as horas de cada uma.
 
+[TELA: "Bônus: 3 Scripts de WhatsApp para o primeiro cliente"]
+
+E para a primeira mensagem, você ganhou um bônus nesta aula: três scripts de WhatsApp prontos. Um para propor uma colaboração a um comércio do bairro, um para apresentar o seu serviço a um organizador de evento e um para pedir, por escrito, a autorização de portfólio. Troque o que está entre colchetes e mande uma mensagem por vez.
+
 [TELA: "Você aprendeu: o que é storymaker · briefing · sequência · captação e áudio · edição e entrega · proposta"]
 
 E assim fechamos o mini-curso. Você aprendeu o que faz um storymaker, a conduzir um briefing, a montar uma sequência que conta uma história, a captar com segurança, a editar e entregar no mesmo dia e a apresentar o seu trabalho.
 
 Agora é prática. Comece pequeno, com autorização, combine tudo antes e aprenda com cada cobertura.
+
+[TELA: "Aula bônus: o seu valor-hora" · "Kit Operacional de Campo: link abaixo da aula"]
+
+Na aula bônus a seguir, eu abro a planilha que você ganhou no curso para calcular o seu valor-hora real. E se você quiser acelerar o seu dia a dia com o nosso modelo completo de contrato, briefing e planilha de equipe, o link do Kit Operacional está aqui embaixo da aula.
 
 Método desenvolvido pela DocMe Comunicação. Até a próxima.
 
@@ -720,7 +738,7 @@ Método desenvolvido pela DocMe Comunicação. Até a próxima.
 
 Quanto cobra um storymaker? Essa é uma das perguntas mais buscadas sobre a profissão. E a resposta honesta é: depende. Mas depende de quê?
 
-Nesta aula, eu não vou te dar uma tabela de preço. Vou te ensinar a fazer a conta que a nossa equipe faz. Porque o preço certo não começa no mercado. Começa na sua vida.
+Nesta aula, eu não vou te dar uma tabela de preço. Vou te ensinar a fazer a conta que eu faço na minha produtora. Porque o preço certo não começa no mercado. Começa na sua vida.
 
 ### Por que não existe um preço único (1:00–2:30)
 
@@ -732,11 +750,11 @@ E as pessoas também são diferentes. Tem gente que precisa de trinta reais por 
 
 [TELA: frase · "O preço certo começa na sua vida, não no preço do vizinho"]
 
-E tem lugares onde o storymaker ainda é novidade. Em muitas cidades do interior e em lugares menores, muita gente nem ouviu falar da profissão. Lá, cobrar dez reais por hora pode fazer todo o sentido para abrir o mercado. Não tem problema nenhum.
+E tem lugares onde o storymaker ainda é novidade. Em muitas cidades do interior e em lugares menores, muita gente nem ouviu falar da profissão. Lá, cobrar um valor simbólico inicial pode fazer todo o sentido para abrir o mercado e gerar suas primeiras indicações. Não tem problema nenhum.
 
 [TELA: frase · "Não existe valor certo ou errado. Existe valor pensado."]
 
-Para você ter uma ideia, na nossa equipe já cobramos trezentos reais por uma cobertura de storymaker e já cobramos mil e oitocentos por outra. Mesmo trabalho, mesmo método. Mudou o evento, o cliente, o tamanho da entrega e o momento.
+Para você ter uma ideia, na minha produtora eu já cobrei trezentos reais por uma cobertura de storymaker e já cobrei mil e oitocentos por outra. Mesmo trabalho, mesmo método. Mudou o evento, o cliente, o tamanho da entrega e o momento.
 
 Então o objetivo desta aula não é te dizer se o seu preço está alto ou baixo. É fazer você saber de onde ele vem. Copiar o preço de outra pessoa sem fazer a sua conta é que é arriscado: você pode trabalhar muito para pagar contas que não fecham, sem perceber.
 
@@ -822,7 +840,7 @@ Pode. A decisão é sua. Só vale saber de uma coisa: quem começa cobrando bara
 
 [TELA: frase · "Melhor dar o vídeo de graça do que cobrar barato"]
 
-Uma preferência da nossa equipe, que você pode seguir ou não: a gente prefere dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
+Uma preferência minha, que você pode seguir ou não: eu prefiro dar o vídeo de graça do que cobrar barato. Todo mundo começa treinando. Então treine de verdade: escolha alguns trabalhos para fazer de graça, combinados e autorizados, para montar o seu portfólio. Deixe claro para o cliente que é uma colaboração, e não o seu preço.
 
 [TELA: exemplo real · vídeo do salão de beleza (site, case do salão) · "Colaboração de um dia → portfólio"]
 

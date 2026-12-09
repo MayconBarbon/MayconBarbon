@@ -53,10 +53,11 @@ def larg(ws, *w):
 ws = wb.active; ws.title = "Leia primeiro"
 ws["A1"] = "Meu valor-hora de storymaker"; ws["A1"].font = TF
 ws["A2"] = "Storymaker Oficial · Método desenvolvido pela DocMe Comunicação."; ws["A2"].font = SF
+ws["A3"] = "Ferramenta de cálculo pessoal, inclusa no curso. Para orçar pacotes e equipe, a versão avançada é a Planilha de custos e horas (Kit Operacional de Campo)."; ws["A3"].font = Font(bold=True, color=LARANJA); ws["A3"].alignment = Alignment(wrap_text=True, vertical="top"); ws.row_dimensions[3].height = 32
 linhas = [
     "PARA QUE SERVE",
     "Esta planilha não diz quanto você deve cobrar e não julga nenhum valor. Ela ajuda você a descobrir de onde vem o seu preço: a vida que quer ter, as horas que quer trabalhar e o que precisa investir. Depois, você cobra o quanto quiser.",
-    "O Brasil é grande: o custo de vida muda de uma cidade para outra, e em muitos lugares o storymaker ainda é novidade. R$ 10 ou R$ 300 por hora podem estar certos, cada um no seu contexto. Por isso a conta é sua, com os seus números.",
+    "O Brasil é grande: o custo de vida muda de uma cidade para outra, e em muitos lugares o storymaker ainda é novidade. Um valor simbólico para abrir mercado ou R$ 300 por hora podem estar certos, cada um no seu contexto. Por isso a conta é sua, com os seus números.",
     "",
     "COMO USAR (siga as abas na ordem)",
     "1. Vida ideal: quanto você precisa (ou quer) por mês para viver do jeito que deseja.",

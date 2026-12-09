@@ -30,9 +30,9 @@ Então cada story cumpre uma função. Não é para mostrar tudo. É para contar
 
 [TELA: sequência numerada · "1. O lugar · 2. As pessoas · 3. As atrações · 4. O momento principal · 5. O encerramento"]
 
-Na nossa equipe, usamos uma estrutura simples, que serve para quase todo evento.
+Na minha produtora, eu uso uma estrutura simples, que serve para quase todo evento.
 
-**Um: o lugar.** Fachada, entrada, decoração, localização. Em uma confraternização de fim de ano, a equipe abriu com quatro stories de uns trinta segundos mostrando a fachada, a decoração e onde ficava o evento. É o contexto antes de tudo.
+**Um: o lugar.** Fachada, entrada, decoração, localização. Em uma confraternização de fim de ano, a gente abriu com quatro stories de uns trinta segundos mostrando a fachada, a decoração e onde ficava o evento. É o contexto antes de tudo.
 
 **Dois: as pessoas.** A recepção, os convidados, as pessoas da lista A.
 

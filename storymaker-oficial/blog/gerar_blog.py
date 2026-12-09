@@ -20,6 +20,26 @@ FONTES = [(RAIZ / "docs" / "blog" / "11-artigos-original.md", 0), (RAIZ / "docs"
 SITE = RAIZ / "site"
 DOMINIO = "https://storymakeroficial.com.br"
 ASSINATURA = "Método desenvolvido pela DocMe Comunicação."
+# Plano Mestre (09/12/2026): todo artigo leva a isca gratuita no meio e o CTA padrão do curso no fim.
+OFERTA = "https://oferta.storymakeroficial.com.br"  # mesmo valor de curso.ofertaUrl em site/assets/js/config.js
+UTM = "utm_source=blog&utm_medium=organico&utm_campaign=sm_lowticket_jan27&utm_content="
+
+
+def isca(base, origem):
+    return (f'<aside class="art__isca" aria-label="Checklist gratuito"><span class="art__isca-ic" aria-hidden="true">✓</span><div>'
+            '<p class="eyebrow">Grátis</p><h2>Checklist: Seu evento é amanhã</h2>'
+            '<p>Te chamaram hoje para trabalhar amanhã? Receba as dez perguntas urgentes para o cliente, o quadro de prioridades, '
+            'a lista de equipamentos e os modelos de mensagem. É só informar seu e-mail ou WhatsApp.</p>'
+            f'<a class="btn" href="{base}checklist-gratis/index.html?origem={origem}">Quero o checklist grátis</a></div></aside>')
+
+
+def cta_curso(origem):
+    return ('<aside class="art__curso" aria-label="Curso Storymaker Oficial"><p class="eyebrow">Curso Storymaker Oficial</p>'
+            '<h2>Aprenda o método completo, do briefing à entrega no mesmo dia</h2>'
+            '<p>6 aulas práticas em vídeo, com os bastidores reais das coberturas da DocMe, mais a aula bônus para calcular o seu valor-hora, '
+            'checklists e 3 scripts de WhatsApp para o primeiro cliente. Tudo com o celular que você já tem.</p>'
+            f'<div class="art__curso-pe"><a class="btn" href="{OFERTA}/?{UTM}{origem}">Conhecer o curso</a>'
+            '<span class="preco">R$ 49,90</span><small>Garantia de 7 dias</small></div></aside>')
 
 # Pesquisa de 18/11/2026 (sugestões Google/YouTube). Ver docs/palavras-chave.md.
 SEO = {
@@ -199,13 +219,16 @@ def pagina_artigo(a, por_n, imagens, datas):
     img = imagens.get(a["slug"])
     figura = (f'<figure class="art__img"><img src="{base}{E(img)}" alt="{E(a["alt"])}" width="1200" height="675"></figure>' if img else
               f'<figure class="art__img art__img--ph" role="img" aria-label="{E(a["alt"])}"><span><b>Foto a definir</b><br>{E(a["alt"])}</span></figure>')
-    corpo, cta = [], None
+    corpo = []
     blocos = a["blocos"]
     for idx, (tipo, txt) in enumerate(blocos):
-        if tipo == "h2" and txt == "Continue aprendendo":
-            cta = " ".join(t for _, t in blocos[idx + 1:])
+        if tipo == "h2" and txt == "Continue aprendendo":  # trocado pelo CTA padrão do curso (texto antigo citava e-books)
             break
         corpo.append(f"<{tipo}>{E(txt)}</{tipo}>")
+    # isca no meio: antes do subtítulo mais próximo da metade do texto (nunca o primeiro)
+    h2s = [i for i, c in enumerate(corpo) if c.startswith("<h2>") and i > 1]
+    meio = min(h2s, key=lambda i: abs(i - len(corpo) / 2)) if h2s else len(corpo) // 2
+    corpo.insert(meio, isca(base, "blog-" + a["slug"]))
     leia = "".join(f'<li><a href="../{por_n[m]["slug"]}/index.html"><span>Artigo {POS[m]:02d}</span>{E(por_n[m]["h1"])}</a></li>' for m in LINKS.get(a["n"], []))
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["titulo_seo"],
           "description": a["descricao"], "inLanguage": "pt-BR", "mainEntityOfPage": url,
@@ -237,7 +260,7 @@ def pagina_artigo(a, por_n, imagens, datas):
 <p class="art__meta">{data_html}Por DocMe Comunicação · {ASSINATURA}</p>
 </div></header>
 <div class="wrap estreito art__corpo">{figura}{''.join(corpo)}
-{f'<aside class="art__cta"><h2>Continue aprendendo</h2><p>{E(cta)}</p><p class="art__cta-sub">Materiais práticos de storymaker mobile e cobertura com celular, criados a partir das coberturas reais da DocMe.</p><a class="btn" href="{base}index.html#produtos">Ver os materiais</a></aside>' if cta else ''}
+{cta_curso(a["slug"])}
 {f'<section class="art__leia"><h2>Leia também</h2><ul>{leia}</ul></section>' if leia else ''}
 {nav}</div></article></main>
 {rodape(base)}</body></html>"""
@@ -261,7 +284,7 @@ def pagina_indice(artigos, por_n):
 <p class="eyebrow">Blog · Storymaker mobile e cobertura com celular</p><h1>Do primeiro conteúdo local à produção de um grande evento</h1>
 <p class="lead">Uma série prática, baseada em situações reais da DocMe, para fotógrafos, videomakers e iniciantes que querem criar conteúdo mobile com intenção. Leia na ordem: cada artigo prepara o próximo.</p>
 </div></header>
-<div class="wrap estreito blog">{''.join(grupos)}</div></main>
+<div class="wrap estreito blog">{''.join(grupos)}{cta_curso("blog-indice")}</div></main>
 {rodape(base)}</body></html>"""
 
 

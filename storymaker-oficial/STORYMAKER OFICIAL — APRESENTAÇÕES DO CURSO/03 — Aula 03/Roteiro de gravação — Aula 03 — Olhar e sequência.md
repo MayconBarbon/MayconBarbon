@@ -1,8 +1,8 @@
 # Roteiro de gravação — Aula 03: Stories e Reels de evento que contam uma história
 
-Apresentação: `Aula 03 — Olhar e sequência.pptx` · 26 slides · Aula 03 de 06 · cerca de 14 minutos
+Apresentação: `Aula 03 — Olhar e sequência.pptx` · 24 slides · Aula 03 de 06 · cerca de 14 minutos
 
-Tempo somado das notas: **14 min 15 s**
+Tempo somado das notas: **13 min 30 s**
 
 Método desenvolvido pela DocMe Comunicação.
 
@@ -154,44 +154,27 @@ Método desenvolvido pela DocMe Comunicação.
 
 - **Tempo:** 25 s
 - **Reforce:** Dez nomes bem escolhidos valem mais do que cem cenas aleatórias (e-book, página 17).
-- **Transição:** "Para aprofundar..."
-
-## Slide 21 — Aprofunde: do briefing ao roteiro previsto
-
-- **Na tela:** Material: E-book Do briefing à história — Capítulos 4 a 6 · páginas 15 a 22 [VENDIDO À PARTE]
-- **Tempo:** 20 s
-- **Ação na gravação:** Mostre a capa e a página 22 (quanto entregar: 15 anos, maioria dos eventos, casamento grande). Diga que é um material vendido à parte (também está no Kit Lançamento).
-- **Transição:** "E, para levar para o evento..."
-- **Cuidado:** Os e-books Fundamentos, Olhar e narrativa, Cobertura e edição ágil e Operação profissional ainda NÃO existem. Não cite esses títulos na gravação.
-
-## Slide 22 — A sequência no bolso, durante o evento
-
-- **Na tela:** Material: Checklist de cobertura — Checklist · 2 páginas · para usar durante o evento [VENDIDO À PARTE]
-- **Tempo:** 25 s
-- **O que explicar:** A parte 5, "Quando algo sai do plano", é o assunto da aula 4.
-- **Ação na gravação:** Mostre a página 1 e aponte a parte 2, "A sequência que conta a história". Diga que é vendido à parte.
 - **Transição:** "E três artigos do site para ler com calma."
-- **Cuidado:** Preço de referência na lista de produtos: R$ 9. Confira no site antes de citar valor na gravação.
 
-## Slide 23 — No site Storymaker Oficial
+## Slide 21 — No site Storymaker Oficial
 
 - **Na tela:** Artigos: Storymaker para eventos: como montar uma sequência de stories · Storymaker em festa de 15 anos: momentos para contar · Storymaker em igreja: como planejar uma cobertura respeitosa
 - **Tempo:** 15 s
 - **Ação na gravação:** Não leia os artigos. Diga que os QR codes levam direto a cada um e que eles aprofundam esta aula.
 
-## Slide 24 — Mapeie e grave cinco stories
+## Slide 22 — Mapeie e grave cinco stories
 
 - **Tempo:** 40 s
 - **O que explicar:** Peça para pausar o vídeo e fazer na próxima saída. Leva menos de meia hora.
 - **Reforce:** Quem tiver o Checklist de cobertura pode marcar a parte 2, "A sequência que conta a história", item por item.
 - **Pergunta ao aluno:** "Na sua sequência, onde ficou o plano fechado? Ele veio depois de um aberto?"
 
-## Slide 25 — O que você aprendeu
+## Slide 23 — O que você aprendeu
 
 - **Tempo:** 25 s
 - **O que explicar:** Repasse os cinco pontos sem repetir explicações.
 
-## Slide 26 — Captação: áudio e imprevistos
+## Slide 24 — Captação: áudio e imprevistos
 
 - **Tempo:** 15 s
 - **Como introduzir:** Ponte (decorar): "Na próxima aula: captação. Vertical, áudio e o que fazer quando o evento muda no meio do caminho."
