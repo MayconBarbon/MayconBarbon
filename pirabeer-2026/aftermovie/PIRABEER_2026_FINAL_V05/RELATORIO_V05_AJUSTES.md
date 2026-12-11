@@ -20,3 +20,7 @@ Os tempos abaixo são da V05 (min:seg).
 | 5 | Assinatura: centralizar o logo da Prefeitura entre o 4º PiraBeer e a faixa do Governo do Estado | O logo da Secretaria de Turismo / Prefeitura de Piracicaba ficou centralizado na vertical, com o mesmo espaço acima (até o 4º PiraBeer) e abaixo (até a faixa do Governo do Estado). Os tamanhos não mudaram |
 
 Como o "18" ficou 1,5 s mais curto, tudo depois dele adiantou 1,5 s. A trilha continua no tempo, porque o corte é múltiplo de uma batida.
+
+## Ajuste posterior — Cachorro Magro (01:35)
+
+A moça loira com o copo (D29#47) era de outra cervejaria. Ela saiu e ficou bloqueada para não voltar. No lugar dela entrou o porta-copo da Cachorro Magro com o copo da cervejaria sendo apoiado em cima (29/11, 80,8–82,3 s), com a mesma duração (1,5 s). A outra aparição da Cachorro Magro (placa do estande, 00:35) continua.

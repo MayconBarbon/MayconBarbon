@@ -16,7 +16,7 @@ import copy
 import edl_v03 as B
 
 SEQ = 'PIRABEER_2026_AFTER_MOVIE_OFICIAL_V05'
-REJEITADOS = set(B.REJEITADOS) | {'D26#11', 'D29#27', 'D28#0'}
+REJEITADOS = (set(B.REJEITADOS) - {'D29#48'}) | {'D26#11', 'D29#27', 'D28#0', 'D29#47'}   # D29#47: moça é de outra cervejaria (cliente)
 COLLAGE_TILES = B.COLLAGE_TILES
 BREWERIES = B.BREWERIES
 WATERMARK_GEO = B.WATERMARK_GEO
@@ -55,6 +55,7 @@ OPS = {
     78.55: ('del',),
     80.05: ('del',),
     81.05: ('dur', 1.5),
+    110.05: ('repl', [(1.5, _S('D29', 80.80, 'D29#48', 1.0, track='V2', note='cervejaria: Cachorro Magro (porta-copo e copo da cervejaria)'))]),
     102.55: ('dur', 2.5),                                 # "18": termina antes de a cabeça do homem ao fundo entrar no 8 (máscara piscava)
     83.05: ('cut_head', 1.0),                             # aérea de transição 2 mais curta (corta o começo: o som da Aninha segue sincronizado)
     92.05: ('del',),                                      # banda de rock dia 3: 2 takes
