@@ -35,3 +35,10 @@ aftermovie/PIRABEER_2026_FINAL_V04/**
 !aftermovie/PIRABEER_2026_FINAL_V04/**/*.csv
 !aftermovie/PIRABEER_2026_FINAL_V04/*.ps1
 !aftermovie/PIRABEER_2026_FINAL_V04/*.bat
+aftermovie/PIRABEER_2026_FINAL_V05/**
+!aftermovie/PIRABEER_2026_FINAL_V05/**/
+!aftermovie/PIRABEER_2026_FINAL_V05/**/*.md
+!aftermovie/PIRABEER_2026_FINAL_V05/**/*.xml
+!aftermovie/PIRABEER_2026_FINAL_V05/**/*.csv
+!aftermovie/PIRABEER_2026_FINAL_V05/*.ps1
+!aftermovie/PIRABEER_2026_FINAL_V05/*.bat

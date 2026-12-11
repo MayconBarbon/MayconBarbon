@@ -334,7 +334,15 @@ def comp_endcard(s, prev_path):
         ph = rga.shape[0] + 56
         plate = np.ones((ph, W, 4), np.float32); plate[..., :3] = bgc
         plate[28:28 + rga.shape[0], (W - rw) // 2:(W - rw) // 2 + rw, :3] = rga
-        items.append((plate, 1.25, H - 330 - ph / 2))
+        ptop = H - 330 - ph / 2
+        items.append((plate, 1.25, ptop))
+        # V04: marca da Secretaria (Prefeitura) centrada entre o fim visível do 4º PiraBeer e o topo da faixa do Estado
+        def vis(a):
+            r = np.where(a[..., 3].max(axis=1) > 0.08)[0]; return r[0], r[-1]
+        p0, p1 = vis(pba); s0, s1 = vis(sta)
+        sy = (y0 + p1 + ptop) / 2 - (s0 + s1) / 2
+        if s.get('st_center'):
+            items[1] = (sta, 0.75, sy)
     bub = bubbles_layer(46, seed=7)
     out = []
     for j in range(n):
