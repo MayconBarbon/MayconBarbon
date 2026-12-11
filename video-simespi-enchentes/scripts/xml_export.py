@@ -11,7 +11,7 @@ FPS = 30
 def fr(t): return int(round(t * FPS))
 caps = json.load(open(f"{S}/captions.json"))
 GFX = [("op1.png", 0.35, 4.75), ("op2.png", 1.55, 4.75), ("wm35.png", 0.0, 71.7), ("gc_erick.png", 5.15, 8.70), ("gc_valk.png", 16.0, 19.9),
-       ("donors.png", 25.4, 31.6), ("key.png", 41.4, 46.9), ("final.png", 67.4, 71.85), ("card.png", 72.0, 75.0)]
+       ("donors.png", 25.3, 30.45), ("key.png", 41.7, 47.2), ("final.png", 67.4, 71.85), ("card.png", 72.0, 75.0)]
 files = {}
 def file_el(name, dur_s, kind):
     if name in files: return f'<file id="{files[name]}"/>'
@@ -45,7 +45,7 @@ def motion(z, cx, cy):
             '</effect></filter>')
 v1, a2 = [], []
 for (t0, d, name, inp, spd, z, cx, cy, g) in SHOTS:
-    if name == "CARD": continue
+    if name in ("CARD", "OPEN"): continue
     fn = f"{name}.MOV"; extra = motion(z, cx, cy)
     if spd != 1:
         extra += (f'<filter><effect><name>Time Remap</name><effectid>timeremap</effectid><effectcategory>motion</effectcategory><effecttype>motion</effecttype>'
@@ -53,7 +53,7 @@ for (t0, d, name, inp, spd, z, cx, cy, g) in SHOTS:
     v1.append(clip(fn, t0, t0 + d, inp, inp + d * spd, "av", extra))
     if name != "IMG_8386" and spd == 1: a2.append(clip(fn, t0, t0 + d, inp, inp + d, "av"))
 v2 = [clip(p, a, b, 0, b - a, "img") for p, a, b in GFX]
-v3 = [clip(f"cap{i:02d}.png", a, b, 0, b - a, "img") for i, (a, b, t) in enumerate(caps)]
+v3 = [clip("captions_layer.mov", 0, END, 0, END, "img")]   # legendas palavra a palavra (camada com alfa)
 a1 = [clip("IMG_8386.MOV", t0, t0 + (b - a), a, b, "av") for (t0, a, b, who, txt) in SPEECH]
 a3 = [clip("trilha_m1.mp3", 0, END, 0, END, "aud")]
 def track(items, kind): return f"<track>{''.join(items)}</track>"

@@ -1,104 +1,220 @@
 1
-00:00:04,990 --> 00:00:06,030
-Estamos aqui com o pessoal do
+00:00:05,000 --> 00:00:05,540
+Estamos aqui com
 
 2
-00:00:06,030 --> 00:00:06,930
-Fundo Social,
+00:00:05,540 --> 00:00:06,040
+o pessoal do
 
 3
-00:00:06,930 --> 00:00:08,550
-em nome do presidente Paulo,
+00:00:06,040 --> 00:00:06,920
+Fundo Social
 
 4
-00:00:08,550 --> 00:00:10,610
-do SIMESPI, fazendo uma entrega,
+00:00:06,940 --> 00:00:07,540
+em nome do
 
 5
-00:00:10,610 --> 00:00:13,390
-ajudando aos mais necessitados que passaram
+00:00:07,540 --> 00:00:08,560
+presidente Paulo
 
 6
-00:00:13,390 --> 00:00:14,660
-por esse problema.
+00:00:08,560 --> 00:00:09,320
+do SIMESPI
 
 7
-00:00:14,790 --> 00:00:16,230
-E essa doação vai ser muito
+00:00:09,320 --> 00:00:10,620
+fazendo uma entrega
 
 8
-00:00:16,230 --> 00:00:18,690
-importante, porque nós estamos fazendo porta
+00:00:10,620 --> 00:00:11,560
+ajudando aos mais
 
 9
-00:00:18,690 --> 00:00:20,210
-a porta nas áreas que foram
+00:00:11,560 --> 00:00:13,400
+necessitados que passaram
 
 10
-00:00:20,210 --> 00:00:21,730
-invadidas pela água,
+00:00:13,400 --> 00:00:14,640
+por esse problema.
 
 11
-00:00:21,730 --> 00:00:25,100
-e estamos precisando realmente de colchões.
+00:00:14,800 --> 00:00:15,540
+E essa doação
 
 12
-00:00:33,350 --> 00:00:34,770
-A gente é grato ao SIMESPI,
+00:00:15,540 --> 00:00:16,240
+vai ser muito
 
 13
-00:00:34,770 --> 00:00:35,950
-que está sempre junto com a
+00:00:16,240 --> 00:00:16,940
+importante
 
 14
-00:00:35,950 --> 00:00:37,320
-gente, não é só agora.
+00:00:16,940 --> 00:00:17,640
+porque nós estamos
 
 15
-00:00:39,980 --> 00:00:42,640
-Esses colchões irão diretamente,
+00:00:17,640 --> 00:00:18,700
+fazendo porta a
 
 16
-00:00:42,640 --> 00:00:45,220
-agora mesmo, para as moradias que
+00:00:18,700 --> 00:00:19,620
+porta nas áreas
 
 17
-00:00:45,220 --> 00:00:46,030
-já estão cadastradas,
+00:00:19,620 --> 00:00:20,920
+que foram invadidas
 
 18
-00:00:46,400 --> 00:00:48,430
-que estão necessitando.
+00:00:20,920 --> 00:00:21,740
+pela água
 
 19
-00:00:48,470 --> 00:00:49,370
-Isso é importante:
+00:00:21,740 --> 00:00:23,520
+e estamos precisando
 
 20
-00:00:49,370 --> 00:00:51,000
-foi feito um pré-cadastro.
+00:00:23,520 --> 00:00:25,080
+realmente de colchões.
 
 21
-00:00:51,000 --> 00:00:53,640
-Isso está sendo direcionado 100% para
+00:00:30,610 --> 00:00:31,110
+A gente é
 
 22
-00:00:53,640 --> 00:00:55,030
-quem precisa.
+00:00:31,110 --> 00:00:32,030
+grato ao SIMESPI
 
 23
-00:00:55,070 --> 00:00:57,190
-A cidade é uma cidade que
+00:00:32,030 --> 00:00:32,690
+que está sempre
 
 24
-00:00:57,190 --> 00:00:59,250
-acolhe todos, e não poderia ser
+00:00:32,690 --> 00:00:33,210
+junto com a
 
 25
-00:00:59,250 --> 00:01:01,130
-diferente. Estamos aí,
+00:00:33,210 --> 00:00:33,330
+gente
 
 26
-00:01:01,130 --> 00:01:03,100
-ajudando o nosso próximo.
+00:00:33,330 --> 00:00:33,890
+não é só
+
+27
+00:00:33,890 --> 00:00:34,550
+agora.
+
+28
+00:00:34,610 --> 00:00:35,250
+Vocês estão indo
+
+29
+00:00:35,250 --> 00:00:35,910
+de porta em
+
+30
+00:00:35,910 --> 00:00:36,130
+porta
+
+31
+00:00:36,130 --> 00:00:37,810
+ajudando as pessoas
+
+32
+00:00:37,810 --> 00:00:38,270
+e parabéns para
+
+33
+00:00:38,270 --> 00:00:39,450
+vocês por toda
+
+34
+00:00:39,450 --> 00:00:40,290
+a iniciativa.
+
+35
+00:00:40,290 --> 00:00:42,110
+Esses colchões irão
+
+36
+00:00:42,110 --> 00:00:42,950
+diretamente
+
+37
+00:00:42,950 --> 00:00:43,850
+agora mesmo
+
+38
+00:00:43,850 --> 00:00:45,430
+para as moradias
+
+39
+00:00:45,430 --> 00:00:45,870
+que já estão
+
+40
+00:00:45,870 --> 00:00:46,310
+cadastradas
+
+41
+00:00:46,710 --> 00:00:48,710
+que estão necessitando.
+
+42
+00:00:48,780 --> 00:00:49,680
+Isso é importante
+
+43
+00:00:49,680 --> 00:00:50,240
+foi feito um
+
+44
+00:00:50,240 --> 00:00:51,310
+pré-cadastro.
+
+45
+00:00:51,310 --> 00:00:51,930
+Isso está sendo
+
+46
+00:00:51,930 --> 00:00:53,950
+direcionado 100% para
+
+47
+00:00:53,950 --> 00:00:55,310
+quem precisa.
+
+48
+00:00:55,380 --> 00:00:55,880
+A cidade é
+
+49
+00:00:55,880 --> 00:00:57,500
+uma cidade que
+
+50
+00:00:57,500 --> 00:00:58,500
+acolhe todos
+
+51
+00:00:58,500 --> 00:00:59,260
+e não poderia
+
+52
+00:00:59,260 --> 00:01:00,060
+ser diferente.
+
+53
+00:01:00,060 --> 00:01:01,440
+Estamos aí
+
+54
+00:01:01,440 --> 00:01:02,820
+ajudando o nosso
+
+55
+00:01:02,820 --> 00:01:03,380
+próximo.
 

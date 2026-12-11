@@ -16,6 +16,9 @@ def render(i, sh):
     t0, dur, name, inp, spd, z, cx, cy, grade = sh
     out = f"{OUT}/s{i:02d}.mp4"
     if name == "CARD": return out
+    if name == "OPEN":
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x07202a:s=1080x1920:r=30:d={dur}", "-c:v", "libx264", "-crf", "14",
+                        "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", out], check=True); return out
     src = f"{SRC}/{name}.MOV"
     o = subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=width,height","-of","csv=p=0",src]).decode().strip().split(",")
     sw, shh = sorted([int(o[0]), int(o[1])])   # fontes verticais (rotação -90)
