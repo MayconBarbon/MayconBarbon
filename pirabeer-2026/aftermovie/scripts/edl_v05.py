@@ -109,8 +109,8 @@ def _build():
                 out[i] = (dur + g, d)
     for dur, d in out:
         if d.get('shot') in POST: d.update(POST[d['shot']])
-        if d['kind'] == 'collage':   # Hop Flyers: termina antes do trecho em que a troca do logo no copo deforma (HF 8,25 s)
-            d['tiles'] = [tuple(x[:3]) + (0.41,) + tuple(x[4:]) if x[0] == 'HF' else x for x in d['tiles']]
+        if d['kind'] == 'collage':   # Hop Flyers: termina (7,79 s; a deformação começa em 7,90 s) antes de o copo chegar perto da câmera, onde o logo trocado deforma
+            d['tiles'] = [(x[0], 6.20, x[2], 0.42) + tuple(x[4:]) if x[0] == 'HF' else x for x in d['tiles']]
     tl, t = [], 0.0
     for dur, d in out:
         tl.append((round(t, 3), d)); t += dur

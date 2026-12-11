@@ -13,7 +13,7 @@ Os tempos abaixo são da V05 (min:seg).
 
 | # | Pedido | Feito na V05 |
 |---|---|---|
-| 1 | Hop Flyers: cortar antes, para não aparecer o erro no copo | Na colagem das cervejarias (01:25–01:29), o take da Hop Flyers termina 0,55 s antes no arquivo (em 8,25 s, antes era 8,80 s). O final, em que a troca do logo no copo deformava, não entra mais |
+| 1 | Hop Flyers: cortar antes, para não aparecer o erro no copo | Na colagem das cervejarias (01:25–01:29), o take da Hop Flyers termina em 7,8 s do arquivo (antes ia até 8,8 s). A deformação do logo começa em 7,9 s, quando o copo chega perto da câmera; esse trecho não entra mais. O copo e o logo da Hop Flyers continuam visíveis e legíveis no fim do quadro |
 | 2 | Aérea das nuvens: cortar antes, porque no final ela "craquela" | A aérea da passagem Dia 2 → Dia 3 (01:10) usa agora o início do take (revelação entre as nuvens) e termina antes do trecho em que a imagem deforma. A duração e o corte para a Aninha não mudaram |
 | 3 | "18": cortar antes, para o 8 não ficar piscando na cabeça do homem atrás | A composição do "18" (01:29) termina 1,5 s antes, antes de o homem ao fundo entrar atrás do número. O texto "cervejarias artesanais reunidas…" entra 0,15 s antes, para ter o mesmo tempo de leitura |
 | 4 | Suavizar a transição da música na euforia (moça com o copo diante do painel PiraBeer) | A trilha do Dia 3 não corta mais seco: desce ao longo de 1,6 s enquanto a trilha da euforia sobe em 0,6 s. O impacto e o grave da virada ficaram mais baixos |
