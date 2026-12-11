@@ -14,7 +14,7 @@
 ## Ajustes da revisão (versão 2)
 - **GCs:** seguem o padrão do vídeo *Posse Festiva 2026 – SIMESPI (legendado)*, com faixa ciano para o cargo e caixa marinho SIMESPI para o nome em caixa-alta (sem laranja). O traço azul de antes saiu.
 - **Legendas:** seguem o padrão do mesmo vídeo, com caixa branca e texto ciano palavra a palavra.
-- **Lettering das doações:** foi para a parte de cima da tela.
+- **Lettering das doações:** fica na parte de cima da tela, por 8,6 s (0:25–0:34). Os nomes das associadas estão em ciano claro e com fonte maior.
 - **"Direto para as famílias atingidas":** está menor e mais no alto, sem cobrir a Valkíria.
 - **Planos retirados:** o caminhão aberto (print 4), Valkíria e Erick sob a cobertura (print 8), o caminhão cheio com os dois (print 9) e Erick e Valkíria no caminhão (print 10).
 - **Plano encurtado:** o plano do print 6 ficou com 0,7 s, para não mostrar o Erick ao fundo no fim.

@@ -63,12 +63,12 @@ def gc(name, role):
 
 def donors():
     c = canvas(); lay = canvas(); d = ImageDraw.Draw(lay); x, y = 96, 380
-    box = canvas(); ImageDraw.Draw(box).rounded_rectangle((60, y - 96, 60 + 830, y + 222), radius=24, fill=NAVY + (232,)); c.alpha_composite(box)
+    box = canvas(); ImageDraw.Draw(box).rounded_rectangle((60, y - 96, 60 + 880, y + 232), radius=24, fill=NAVY + (232,)); c.alpha_composite(box)
     d.rectangle((x, y - 62, x + 64, y - 55), fill=CYAN)
     d.text((x, y), "Doação", font=mont(500, 36), fill=WHITE, anchor="ls")
     d.text((x, y + 70), "SIMESPI  •  COMESPI", font=mont(700, 58), fill=WHITE, anchor="ls")
     d.text((x, y + 128), "e as empresas associadas", font=mont(300, 34), fill=WHITE, anchor="ls")
-    d.text((x, y + 188), "Fundiart  •  TR Equipamentos", font=mont(600, 46), fill=CYAN, anchor="ls")
+    d.text((x, y + 194), "Fundiart  •  TR Equipamentos", font=mont(700, 52), fill=(150, 228, 248), anchor="ls")
     c.alpha_composite(lay); return c
 
 def opening(line):
@@ -204,7 +204,7 @@ OV = [
     (save(wm35(), "wm35"), 0.0, 71.7, 0.6, 0.3),
     (save(gc("Erick Gomes", "Vice-presidente do SIMESPI"), "gc_erick"), 5.15, 8.70, 0.3, 0.3),
     (save(gc("Valkíria Callovi", "Presidente do Fundo Social de Solidariedade de Piracicaba"), "gc_valk"), 16.00, 19.90, 0.3, 0.3),
-    (save(donors(), "donors"), 25.30, 30.45, 0.4, 0.35),
+    (save(donors(), "donors"), 25.30, 33.90, 0.4, 0.4),
     (save(key_line(), "key"), 41.70, 47.20, 0.4, 0.35),
     (save(final_line(), "final"), 67.40, 71.85, 0.6, 0.4),
 ]
