@@ -12,7 +12,7 @@
 | `FONTES.md` | Fontes jornalísticas e situação dos direitos de uso |
 
 ## Ajustes da revisão (versão 2)
-- **GCs:** seguem o padrão do vídeo *Posse Festiva 2026 – SIMESPI (legendado)*, com faixa ciano para o cargo e caixa laranja para o nome em caixa-alta. O traço azul de antes saiu.
+- **GCs:** seguem o padrão do vídeo *Posse Festiva 2026 – SIMESPI (legendado)*, com faixa ciano para o cargo e caixa marinho SIMESPI para o nome em caixa-alta (sem laranja). O traço azul de antes saiu.
 - **Legendas:** seguem o padrão do mesmo vídeo, com caixa branca e texto ciano palavra a palavra.
 - **Lettering das doações:** foi para a parte de cima da tela.
 - **"Direto para as famílias atingidas":** está menor e mais no alto, sem cobrir a Valkíria.

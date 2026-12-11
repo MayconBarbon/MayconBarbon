@@ -34,7 +34,7 @@ def soft_band(y0, h, peak):
         u = y / (h - 1); v = min(1, u / 0.35, (1 - u) / 0.35); g.putpixel((0, y), int(peak * (0.5 - 0.5 * np.cos(np.pi * max(0, v)))))
     b = Image.new("RGBA", (W, h), (8, 20, 26, 255)); b.putalpha(g.resize((W, h))); c = canvas(); c.alpha_composite(b, (0, y0)); return c
 
-GC_CYAN = (91, 196, 222); GC_ORANGE = (240, 133, 58); CAP_CYAN = (87, 186, 213); CAP_NEXT = (178, 222, 235)
+GC_CYAN = (91, 196, 222); GC_ORANGE = (10, 54, 67); CAP_CYAN = (87, 186, 213); CAP_NEXT = (178, 222, 235)   # caixa do nome em marinho SIMESPI (sem laranja)
 def pop(w, s): return ImageFont.truetype(f"{F}/pop{w}.woff", s)
 def gc(name, role):
     """GC no padrão do vídeo 'Posse Festiva 2026 - SIMESPI': faixa ciano com o cargo + caixa laranja com o nome."""
@@ -58,7 +58,7 @@ def gc(name, role):
     d.rounded_rectangle((ox, oy, ox + ow, oy + oh), radius=18, fill=GC_ORANGE)
     tx = ox + 36
     d.text((tx, oy + oh / 2 + 3), first + " ", font=fn, fill=WHITE, anchor="lm")
-    d.text((tx + d.textlength(first + " ", font=fn), oy + oh / 2 + 3), last, font=fn, fill=(255, 241, 228), anchor="lm")
+    d.text((tx + d.textlength(first + " ", font=fn), oy + oh / 2 + 3), last, font=fn, fill=(214, 240, 248), anchor="lm")
     return shadowed(c, 6, 70, (0, 3))
 
 def donors():
