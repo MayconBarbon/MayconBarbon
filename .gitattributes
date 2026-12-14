@@ -1,0 +1,1 @@
+video-simespi-retrospectiva-2026/08_Exportados/master/*.mp4 filter=lfs diff=lfs merge=lfs -text
