@@ -3,7 +3,7 @@
 O arquivo `.prproj` é binário e só o próprio Premiere o gera. O projeto editável está em **07 — XML** (Final Cut Pro XML / xmeml v5), que o Premiere importa direto.
 
 ## Como abrir
-1. Copie para uma mesma pasta: os XMLs de `07_XML/`, a pasta `07_XML/midia/` e os vídeos finalizados (lista em `01_Mapeamento_dos_materiais/MAPEAMENTO.md`).
+1. Copie a pasta `07_XML/` inteira (3 XMLs + `midia_16x9/`, `midia_9x16/`, `midia_teaser/`) e coloque os vídeos finalizados na mesma pasta (lista em `01_Mapeamento_dos_materiais/MAPEAMENTO.md`).
 2. No Premiere: **Arquivo → Importar →** `Retrospectiva_SIMESPI_2026_16x9.xml` (repita para o 9:16 e o teaser).
 3. Se o Premiere pedir para localizar mídias, aponte para a pasta dos finalizados. Os vídeos são chamados pelo nome do arquivo de origem, com o prefixo do acontecimento usado aqui (ex.: `12_APEX V2.mp4` = `APEX V2.mp4` do Drive). Renomeie os arquivos ou use *Localizar* com “Corresponder nome de arquivo” desmarcado.
 4. Depois do relink, salve como `.prproj` em `06_Projeto_Premiere/`.
@@ -18,8 +18,8 @@ O arquivo `.prproj` é binário e só o próprio Premiere o gera. O projeto edit
 | V7 | Assinatura final |
 | A1 | Falas (voz isolada da trilha original de cada vídeo) |
 | A2 | Ambiência (vazia: os finalizados não têm som direto limpo) |
-| A3 | Trilha guia (trocar pela licenciada) |
-| A4 | SFX (whooshes de transição e impactos) |
+| A3 | Trilha guia `trilha_guia.mp3` (trocar pela licenciada) |
+| A4 | SFX `sfx.mp3` (whooshes de transição e impactos) |
 
 Marcadores: um por acontecimento e por bloco.
 
