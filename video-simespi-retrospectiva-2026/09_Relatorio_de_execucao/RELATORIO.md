@@ -3,9 +3,9 @@
 ## Entregas
 | Peça | Formato | Duração | Arquivo |
 |---|---|---|---|
-| Vídeo principal | 16:9, 1920×1080, 30 fps, H.264 + AAC 320k, −14 LUFS | 3:29 | `08_Exportados/` (revisão) e master na Release do GitHub |
-| Versão vertical | 9:16, 1080×1920, 30 fps, H.264, −14 LUFS | 3:29 | idem |
-| Teaser | 9:16, 1080×1920, 30 fps, H.264, −14 LUFS | 0:38 | idem |
+| Vídeo principal | 16:9, 1920×1080, 30 fps, H.264 + AAC 320k, −14 LUFS | 3:29 | `08_Exportados/master/` (14 Mbps) e `08_Exportados/` (revisão, 3,5 Mbps) |
+| Versão vertical | 9:16, 1080×1920, 30 fps, H.264, −14 LUFS | 3:29 | `08_Exportados/master/` (12 Mbps) e `08_Exportados/` (revisão) |
+| Teaser | 9:16, 1080×1920, 30 fps, H.264, −14 LUFS | 0:38 | `08_Exportados/` (arquivo único, 11 Mbps) |
 | Projeto editável | XML para Premiere (xmeml v5), 3 sequências | — | `07_XML/` (ver `06_Projeto_Premiere/PREMIERE.md`) |
 
 ## Regras cumpridas
