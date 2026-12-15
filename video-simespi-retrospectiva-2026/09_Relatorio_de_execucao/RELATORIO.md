@@ -48,3 +48,9 @@ Abertura “2026” → 8 flashes de acontecimentos no ritmo da trilha → “Um
 
 ## Ferramentas
 ffmpeg/x264 para a montagem e o render, Python (numpy, Pillow, OpenCV) para os grafismos, faster-whisper para transcrever as falas e achar os pontos de corte, e Demucs para separar as vozes. Os scripts estão em `scripts/` e refazem o vídeo a partir dos finalizados.
+
+## Revisão de 15/12/2026
+
+- **Versão cronológica (16:9, 1min53):** `08_Exportados/Retrospectiva_SIMESPI_2026_Cronologica_16x9_revisao.mp4` (revisão) e `08_Exportados/master/Retrospectiva_SIMESPI_2026_Cronologica_16x9.mp4` (master, LFS). XML em `07_XML/Retrospectiva_SIMESPI_2026_Cronologica_16x9.xml`. São os 14 acontecimentos em ordem de data. Outubro Rosa entra entre a Festa das Crianças (12/10) e a Apex (29/10), porque a data exata não foi confirmada. CongreCerva entra em setembro, pela data do post (TBT). O encerramento usa a fala do presidente no Celebra.
+- **Correção:** um plano da Posse (segundo 72 do vídeo finalizado) já tem queimado um GC laranja com o nome de outra pessoa (Wander Pereira Rossette Júnior, 1ª Vara da Fazenda Pública). Ele aparecia na versão 16:9 durante a fala do presidente, por cerca de 10 s, e no fim de outro plano da 16:9 e da 9:16. Os dois planos foram trocados por imagens da plateia da própria Posse, sem GC. Uma varredura automática de pixels laranja (`scripts/orange_scan.py`), com conferência visual, não encontrou outros GCs queimados. O teaser não usava esse trecho.
+- As versões antigas foram guardadas em `08_Exportados/_versoes_anteriores/`, sem apagar nada.
