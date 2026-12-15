@@ -1,106 +1,123 @@
-"""SIMESPI — Recesso Coletivo 2026 V2 (1080x1350), no padrão do comunicado de feriado aprovado."""
+"""SIMESPI — Recesso Coletivo 2026 V2 (nova composição): linha do tempo em calendários + traço em zigue-zague da marca."""
 import sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 S = "/tmp/claude-0/s/058449942270/scratchpad"; R = f"{S}/recesso"; F = f"{S}/fonts"
 G = "/home/user/MayconBarbon/video-simespi-dama/grafismos"
-W, H, K = 1080, 1350, 2                      # super-amostragem 2x
-TEAL, NAVY, PILL = (39, 110, 132), (13, 52, 69), (61, 147, 174)
-BOXT, BOXB, CYAN, WHITE = (84, 133, 150), (46, 110, 133), (110, 205, 230), (255, 255, 255)
-def mont(w, s):
-    f = ImageFont.truetype(f"{F}/mont{w}.woff", s * K)
-    return f
-def P(*v): return tuple(int(x * K) for x in v)
+W, H, K = 1080, 1350, 2
+NAVY, DEEP, TEAL, CYAN, LIGHT, WHITE = (10, 52, 67), (7, 38, 50), (31, 110, 134), (56, 196, 228), (244, 246, 247), (255, 255, 255)
+def mont(w, s): return ImageFont.truetype(f"{F}/mont{w}.woff", int(s * K))
+def P(*v): return tuple(int(round(x * K)) for x in v)
 
-img = Image.new("RGBA", P(W, H), TEAL + (255,)); d = ImageDraw.Draw(img)
+# ---------- fundo: gradiente diagonal marinho → petróleo ----------
+yy, xx = np.mgrid[0:H * K, 0:W * K].astype(np.float32) / K
+t = np.clip((xx * 0.55 + (H - yy) * 0.45) / (W * 0.55 + H * 0.45), 0, 1) ** 1.3
+bg = np.zeros((H * K, W * K, 3), np.float32)
+for i in range(3): bg[..., i] = DEEP[i] * (1 - t) + TEAL[i] * t
+img = Image.fromarray(bg.astype(np.uint8)).convert("RGBA")
 
-# ---- padrão geométrico (cubos isométricos em linha fina), como nas artes aprovadas ----
-def cubes(layer, ox, oy, cols, rows, s, col):
-    dd = ImageDraw.Draw(layer); h = s * 0.866
-    for r in range(rows):
-        for c in range(cols):
-            cx = ox + c * 2 * h + (h if r % 2 else 0); cy = oy + r * 1.5 * s
-            pts = [(cx, cy - s), (cx + h, cy - s / 2), (cx + h, cy + s / 2), (cx, cy + s), (cx - h, cy + s / 2), (cx - h, cy - s / 2)]
-            dd.line([P(*p) for p in pts + [pts[0]]], fill=col, width=2 * K)
-            dd.line([P(cx, cy), P(cx, cy + s)], fill=col, width=2 * K)
-            dd.line([P(cx, cy), P(cx - h, cy - s / 2)], fill=col, width=2 * K)
-            dd.line([P(cx, cy), P(cx + h, cy - s / 2)], fill=col, width=2 * K)
-            for p in (pts[1], pts[4]): dd.ellipse([P(p[0] - 4, p[1] - 4), P(p[0] + 4, p[1] + 4)], fill=col)
-def masked_pattern(ox, oy, cols, rows, s, col, cx, cy, rad):
-    lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); cubes(lay, ox, oy, cols, rows, s, col)
-    yy, xx = np.mgrid[0:img.size[1], 0:img.size[0]] / K
-    fade = np.clip(1 - np.hypot(xx - cx, yy - cy) / rad, 0, 1) ** 0.8
-    a = np.array(lay.split()[3], float) * fade; lay.putalpha(Image.fromarray(a.astype(np.uint8))); return lay
-img.alpha_composite(masked_pattern(760, -40, 5, 6, 62, (98, 178, 200, 150), 1080, 60, 470))
-
-# ---- base azul-marinho com cantos arredondados (como no comunicado de feriado) ----
-NY = 812
-d.rounded_rectangle([P(0, NY), P(W, H + 200)], radius=150 * K, fill=NAVY)
-img.alpha_composite(masked_pattern(-60, 1010, 5, 6, 62, (60, 120, 140, 150), 0, 1350, 430))
+# ---------- luzes de fim de ano (bokeh desenhado, nas cores da marca) ----------
+bok = Image.new("RGBA", img.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(bok)
+rng = np.random.default_rng(7)
+for _ in range(26):
+    cx, cy = rng.uniform(640, 1100), rng.uniform(-20, 470); r = rng.uniform(10, 46)
+    col = (CYAN if rng.random() < .6 else (150, 225, 240)) + (int(rng.uniform(26, 70)),)
+    bd.ellipse([P(cx - r, cy - r), P(cx + r, cy + r)], fill=col)
+bok = bok.filter(ImageFilter.GaussianBlur(3 * K)); img.alpha_composite(bok)
 d = ImageDraw.Draw(img)
 
-# ---- logo SIMESPI 35 anos em versão branca (arquivo oficial; vazios entre as formas preservados) ----
-lg = Image.open(f"{G}/card_35.png").convert("RGBA"); lg = lg.crop(lg.getbbox())
-a = np.array(lg).astype(int); al = a[..., 3] > 40
-q = (a[..., 0] // 48) * 100 + (a[..., 1] // 48) * 10 + a[..., 2] // 48          # regiões de cor
-edge = np.zeros_like(al)
-for dy, dx in ((1, 0), (0, 1), (-1, 0), (0, -1)):
-    sh = np.roll(np.roll(q, dy, 0), dx, 1); sa = np.roll(np.roll(al, dy, 0), dx, 1)
-    edge |= al & sa & (np.abs(sh - q) > 60)
-out = np.zeros_like(a); out[..., :3] = 255; out[..., 3] = np.where(edge, 0, a[..., 3])
-lgw = Image.fromarray(out.astype(np.uint8), "RGBA")
-LW = 200; lgw = lgw.resize((LW * K, int(lgw.height * LW / lgw.width) * K), Image.LANCZOS)
-img.alpha_composite(lgw, (int((W - LW) / 2 * K), 52 * K))
+# ---------- logos oficiais ----------
+def logo(name, w, white=False):
+    lg = Image.open(f"{G}/{name}.png").convert("RGBA"); lg = lg.crop(lg.getbbox())
+    if white:
+        a = np.array(lg).astype(int); al = a[..., 3] > 40
+        q = (a[..., 0] // 48) * 100 + (a[..., 1] // 48) * 10 + a[..., 2] // 48
+        e = np.zeros_like(al)
+        for dy, dx in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+            e |= al & np.roll(np.roll(al, dy, 0), dx, 1) & (np.abs(np.roll(np.roll(q, dy, 0), dx, 1) - q) > 60)
+        o = np.zeros_like(a); o[..., :3] = 255; o[..., 3] = np.where(e, 0, a[..., 3]); lg = Image.fromarray(o.astype(np.uint8), "RGBA")
+    return lg.resize((int(w * K), int(lg.height * w / lg.width * K)), Image.LANCZOS)
+img.alpha_composite(logo("card_35", 158, True), P(80, 58))
 
-# ---- texto com destaques ----
-def draw_lines(lines, cy, lh, anchor_center=True):
-    y = cy
-    for segs in lines:
-        tw = sum(d.textlength(t, font=f) for t, f, c in segs); x = (W * K - tw) / 2
-        for t, f, c in segs:
-            d.text((x, y * K), t, font=f, fill=c); x += d.textlength(t, font=f)
+# ---------- texto rico com quebra automática ----------
+def rich(segs, x, y, maxw, lh, align="left"):
+    words = []
+    for t_, f, c in segs:
+        glue = bool(words) and not t_.startswith((" ", "\n"))
+        for i, w_ in enumerate(t_.replace("\n", " \n ").split(" ")):
+            if w_ == "": continue
+            words.append([w_, f, c, glue and i == 0]); 
+    lines, cur, cw = [], [], 0
+    for w_, f, c, gl in words:
+        if w_ == "\n": lines.append(cur); cur, cw = [], 0; continue
+        ww = d.textlength(w_, font=f); sp = 0 if (gl or not cur) else d.textlength(" ", font=f)
+        if cur and not gl and cw + sp + ww > maxw * K: lines.append(cur); cur, cw = [], 0; sp = 0
+        cur.append((w_, f, c, sp)); cw += sp + ww
+    lines.append(cur)
+    for ln in lines:
+        lw = sum(d.textlength(w_, font=f) + sp for w_, f, c, sp in ln)
+        cx = x * K if align == "left" else (x * K + (maxw * K - lw) / 2)
+        for w_, f, c, sp in ln:
+            cx += sp; d.text((cx, y * K), w_, font=f, fill=c); cx += d.textlength(w_, font=f)
         y += lh
     return y
 
-# título
-ft = mont(800, 70); t = "RECESSO COLETIVO"; tw = d.textlength(t, font=ft)
-d.text(((W * K - tw) / 2, 228 * K), t, font=ft, fill=WHITE)
+# ---------- título: peso forte branco + peso leve ciano (linguagem das peças aprovadas) ----------
+d.rounded_rectangle([P(82, 222), P(150, 230)], radius=4 * K, fill=CYAN)
+d.text(P(76, 240), "RECESSO", font=mont(800, 120), fill=WHITE)
+d.text(P(74, 358), "COLETIVO", font=mont(300, 120), fill=CYAN)
 
-# foto (fachada do SIMESPI, do comunicado aprovado) + caixa branca
-ref = Image.open(f"{R}/ref/41.jpg").convert("RGB")
-X0, X1, Y0, YB, Y1 = 100, 980, 330, 690, 862
-ph = ref.crop((100, 262, 980, 262 + (YB - Y0))).resize(P(X1 - X0, YB - Y0), Image.LANCZOS)
-m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.size[0] - 1, ph.size[1] + 40 * K], radius=18 * K, fill=255)
-img.paste(ph, P(X0, Y0), m)
-d.rounded_rectangle([P(X0, YB), P(X1, Y1)], radius=10 * K, fill=WHITE)
-d.rectangle([P(X0, YB), P(X1, YB + 14)], fill=WHITE)
-r5, b7 = mont(500, 30), mont(700, 30)
-draw_lines([[("O ", r5, BOXT), ("SIMESPI", b7, BOXB), (" informa que estará em recesso", r5, BOXT)],
-            [("no período de ", r5, BOXT), ("21 de dezembro de 2026", b7, BOXB)],
-            [("a 3 de janeiro de 2027", b7, BOXB), (".", r5, BOXT)]], 718, 43)
+# ---------- linha do tempo em calendários ----------
+TY = 556; CW, CH, SH = 214, 196, 58
+def cal(x, day, month, hi=False, label=None):
+    body = CYAN if hi else WHITE; strip = NAVY if hi else TEAL; num = NAVY
+    if hi:  # brilho suave atrás do destaque
+        gl = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(gl).rounded_rectangle([P(x - 8, TY - 8), P(x + CW + 8, TY + CH + 8)], radius=26 * K, fill=CYAN + (90,))
+        img.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14 * K)))
+    dd = ImageDraw.Draw(img)
+    dd.rounded_rectangle([P(x, TY), P(x + CW, TY + CH)], radius=18 * K, fill=body)
+    dd.rounded_rectangle([P(x, TY), P(x + CW, TY + SH)], radius=18 * K, fill=strip)
+    dd.rectangle([P(x, TY + SH - 18), P(x + CW, TY + SH)], fill=strip)
+    for rx in (x + 58, x + CW - 58):   # argolas do calendário
+        dd.rounded_rectangle([P(rx - 6, TY - 16), P(rx + 6, TY + 14)], radius=6 * K, fill=LIGHT if not hi else WHITE)
+    fm = mont(700, 25); tw = dd.textlength(month, font=fm); dd.text(((x + CW / 2) * K - tw / 2, (TY + 17) * K), month, font=fm, fill=WHITE)
+    fd = mont(800, 92); tw = dd.textlength(day, font=fd); dd.text(((x + CW / 2) * K - tw / 2, (TY + SH + 14) * K), day, font=fd, fill=num)
+    if label:
+        fl = mont(700, 20); tw = dd.textlength(label, font=fl)
+        dd.text(((x + CW / 2) * K - tw / 2, (TY - 50) * K), label, font=fl, fill=CYAN if hi else (170, 215, 228))
+x1, x2, x3 = 80, 404, 786
+cal(x1, "21", "DEZ 2026", label="INÍCIO DO RECESSO"); cal(x2, "03", "JAN 2027", label="FIM DO RECESSO"); cal(x3, "04", "JAN 2027", hi=True, label="RETORNO")
+d = ImageDraw.Draw(img); my = TY + CH / 2
+for xs in np.arange(x1 + CW + 14, x2 - 14, 16): d.line([P(xs, my), P(xs + 8, my)], fill=(150, 210, 228), width=3 * K)
+pc = (x1 + CW + x2) / 2; d.ellipse([P(pc - 27, my - 27), P(pc + 27, my + 27)], fill=NAVY, outline=CYAN, width=3 * K)
+for bx in (pc - 8, pc + 4): d.rounded_rectangle([P(bx, my - 11), P(bx + 5, my + 11)], radius=2 * K, fill=CYAN)   # ícone de pausa
+ax0, ax1 = x2 + CW + 18, x3 - 22
+d.line([P(ax0, my), P(ax1 - 6, my)], fill=CYAN, width=5 * K)
+d.polygon([P(ax1, my), P(ax1 - 20, my - 13), P(ax1 - 20, my + 13)], fill=CYAN)
 
-# retorno + pílula com a data
-w4, w7 = mont(400, 33), mont(700, 33)
-y = draw_lines([[("Retomaremos", w7, WHITE), (" nossas atividades e o atendimento", w4, WHITE)],
-                [("às empresas associadas no dia", w4, WHITE)]], 908, 46)
-pf = mont(800, 36); pt = "4 DE JANEIRO DE 2027"; ps = " (SEGUNDA-FEIRA)."
-pf2 = mont(600, 26)
-pw = d.textlength(pt, font=pf) + d.textlength(ps, font=pf2) + 70 * K; px = (W * K - pw) / 2; py = (y + 14) * K
-d.rounded_rectangle([px, py, px + pw, py + 76 * K], radius=14 * K, fill=PILL)
-xx = px + 35 * K; d.text((xx, py + 17 * K), pt, font=pf, fill=NAVY); xx += d.textlength(pt, font=pf)
-d.text((xx, py + 27 * K), ps, font=pf2, fill=NAVY)
+# ---------- textos oficiais ----------
+r4, b7 = mont(400, 31), mont(700, 31)
+y = rich([("O SIMESPI informa que estará em recesso no período de", r4, WHITE),
+          ("\n21 de dezembro de 2026 a 3 de janeiro de 2027", b7, WHITE), (".", r4, WHITE)], 80, 800, 920, 44)
+y = rich([("Retomaremos nossas atividades e o atendimento\nàs empresas associadas no dia", r4, (205, 230, 238)),
+          ("\n4 de janeiro de 2027 (segunda-feira).", b7, CYAN)], 80, y + 18, 920, 44)
 
-# agradecimento
-g4, g7 = mont(400, 31), mont(700, 31)
-y2 = draw_lines([[("Agradecemos a parceria ao longo deste ano e", g4, (205, 228, 236))],
-                 [("desejamos a todos ", g7, CYAN), ("boas festas e um 2027", g7, CYAN)],
-                 [("de novas conquistas!", g7, CYAN)]], py / K + 76 + 50, 44)
+# ---------- faixa clara com o traço em zigue-zague da marca ----------
+Z = [(-20, 1150), (360, 1104), (408, 1146), (476, 1066), (520, 1112), (1100, 1040)]
+band = Z + [(1100, 1400), (-20, 1400)]
+d.polygon([P(*p) for p in band], fill=LIGHT)
+d.line([P(*p) for p in Z], fill=NAVY, width=16 * K, joint="curve")
+d.line([P(x_, y_ - 22) for x_, y_ in Z], fill=CYAN + (255,), width=4 * K, joint="curve")
 
-# detalhe comemorativo discreto: dois brilhos finos de 4 pontas
+g4, g7 = mont(400, 27), mont(700, 27)
+rich([("Agradecemos a parceria ao longo deste ano e desejamos a todos", g4, (40, 82, 98)),
+      (" boas festas e um 2027 de novas conquistas!", g7, TEAL)], 80, 1186, 600, 39)
+img.alpha_composite(logo("card_simespi", 230), P(770, 1176))
+
+# detalhe de boas festas: estrela fina de 4 pontas, discreta
 def spark(cx, cy, r, col):
-    pts = [(cx, cy - r), (cx + r * .16, cy - r * .16), (cx + r, cy), (cx + r * .16, cy + r * .16), (cx, cy + r), (cx - r * .16, cy + r * .16), (cx - r, cy), (cx - r * .16, cy - r * .16)]
-    d.polygon([P(*p) for p in pts], fill=col)
-spark(978, 1262, 20, (110, 205, 230, 230)); spark(1012, 1226, 10, (110, 205, 230, 180)); spark(96, 1150, 12, (110, 205, 230, 150))
+    pts = [(cx, cy - r), (cx + r * .15, cy - r * .15), (cx + r, cy), (cx + r * .15, cy + r * .15), (cx, cy + r), (cx - r * .15, cy + r * .15), (cx - r, cy), (cx - r * .15, cy - r * .15)]
+    ImageDraw.Draw(img).polygon([P(*p) for p in pts], fill=col)
+spark(800, 236, 24, WHITE + (235,)); spark(838, 200, 10, CYAN + (220,)); spark(770, 276, 7, WHITE + (170,))
 
 out = img.convert("RGB").resize((W, H), Image.LANCZOS)
-out.save(sys.argv[1] if len(sys.argv) > 1 else f"{R}/SIMESPI_RECESSO_COLETIVO_2026_V2.png", optimize=True)
-print("ok", y, py / K, y2)
+out.save(sys.argv[1] if len(sys.argv) > 1 else f"{R}/SIMESPI_RECESSO_COLETIVO_2026_V2.png", optimize=True); print("ok", y)
