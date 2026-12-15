@@ -62,12 +62,12 @@ def rich(segs, x, y, maxw, lh, align="left"):
     return y
 
 # ---------- título: peso forte branco + peso leve ciano (linguagem das peças aprovadas) ----------
-d.rounded_rectangle([P(82, 222), P(150, 230)], radius=4 * K, fill=CYAN)
-d.text(P(76, 240), "RECESSO", font=mont(800, 120), fill=WHITE)
-d.text(P(74, 358), "COLETIVO", font=mont(300, 120), fill=CYAN)
+d.rounded_rectangle([P(82, 204), P(150, 212)], radius=4 * K, fill=CYAN)
+d.text(P(76, 220), "RECESSO", font=mont(800, 120), fill=WHITE)
+d.text(P(74, 336), "COLETIVO", font=mont(300, 120), fill=CYAN)
 
 # ---------- linha do tempo em calendários ----------
-TY = 556; CW, CH, SH = 214, 196, 58
+TY = 532; CW, CH, SH = 214, 196, 58
 def cal(x, day, month, hi=False, label=None):
     body = CYAN if hi else WHITE; strip = NAVY if hi else TEAL; num = NAVY
     if hi:  # brilho suave atrás do destaque
@@ -97,21 +97,31 @@ d.polygon([P(ax1, my), P(ax1 - 20, my - 13), P(ax1 - 20, my + 13)], fill=CYAN)
 # ---------- textos oficiais ----------
 r4, b7 = mont(400, 31), mont(700, 31)
 y = rich([("O SIMESPI informa que estará em recesso no período de", r4, WHITE),
-          ("\n21 de dezembro de 2026 a 3 de janeiro de 2027", b7, WHITE), (".", r4, WHITE)], 80, 800, 920, 44)
+          ("\n21 de dezembro de 2026 a 3 de janeiro de 2027", b7, WHITE), (".", r4, WHITE)], 80, 768, 920, 44)
 y = rich([("Retomaremos nossas atividades e o atendimento\nàs empresas associadas no dia", r4, (205, 230, 238)),
           ("\n4 de janeiro de 2027 (segunda-feira).", b7, CYAN)], 80, y + 18, 920, 44)
 
-# ---------- faixa clara com o traço em zigue-zague da marca ----------
-Z = [(-20, 1150), (360, 1104), (408, 1146), (476, 1066), (520, 1112), (1100, 1040)]
-band = Z + [(1100, 1400), (-20, 1400)]
-d.polygon([P(*p) for p in band], fill=LIGHT)
-d.line([P(*p) for p in Z], fill=NAVY, width=16 * K, joint="curve")
-d.line([P(x_, y_ - 22) for x_, y_ in Z], fill=CYAN + (255,), width=4 * K, joint="curve")
+# ---------- faixa clara + "telhado" do logo SIMESPI (traço retirado do arquivo oficial do logo) ----------
+lgs = Image.open(f"{G}/card_simespi.png").convert("RGBA"); lgs = lgs.crop(lgs.getbbox())
+roof = np.array(lgs)[:60, :, 3].astype(np.float32) / 255          # só o telhado (acima das letras)
+RW, RH, RX, RY = 1400, 136, -236, 1018                              # telhado ampliado, cruzando a peça
+ra = Image.fromarray((roof * 255).astype(np.uint8)).resize((RW * K, RH * K), Image.BICUBIC)
+ra = np.clip((np.array(ra, np.float32) / 255 - 0.30) / 0.32, 0, 1)  # bordas nítidas na ampliação
+stroke = Image.new("RGBA", (RW * K, RH * K), CYAN + (0,)); stroke.putalpha(Image.fromarray((ra * 255).astype(np.uint8)))
+layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+layer.alpha_composite(stroke.crop((-RX * K, 0, min(RW * K, -RX * K + W * K), RH * K)), (0, RY * K))
+from scipy import ndimage
+sa = np.array(layer.split()[3]) > 70
+barrier = ndimage.binary_dilation(sa, iterations=4 * K)                      # fecha falhas do pincel seco
+lab, _ = ndimage.label(~barrier); comp = lab == lab[-1, W * K // 2]          # região abaixo do telhado
+comp = ndimage.binary_dilation(comp, iterations=6 * K) & (np.arange(H * K)[:, None] > RY * K - 4)
+white = Image.new("RGBA", img.size, LIGHT + (255,)); img.paste(white, (0, 0), Image.fromarray((comp * 255).astype(np.uint8)))
+img.alpha_composite(layer); d = ImageDraw.Draw(img)
 
 g4, g7 = mont(400, 27), mont(700, 27)
 rich([("Agradecemos a parceria ao longo deste ano e desejamos a todos", g4, (40, 82, 98)),
-      (" boas festas e um 2027 de novas conquistas!", g7, TEAL)], 80, 1186, 600, 39)
-img.alpha_composite(logo("card_simespi", 230), P(770, 1176))
+      (" boas festas e um 2027 de novas conquistas!", g7, TEAL)], 80, 1180, 600, 39)
+img.alpha_composite(logo("card_simespi", 230), P(770, 1172))
 
 # detalhe de boas festas: estrela fina de 4 pontas, discreta
 def spark(cx, cy, r, col):
