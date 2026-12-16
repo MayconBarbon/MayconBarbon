@@ -14,11 +14,22 @@ def gfx(kind, t0, dur, *args, **kw): GFX.append(dict(kind=kind, t0=round(t0, 3),
 def mark(name): MARK.append((round(T[0], 3), name))
 def label(title, sub, dur=4.4): gfx("event_label", T[0] - SEGS[-1]["d"] + 0.25, dur, title, sub)
 
+# Vídeo institucional SIMESPI 2026 (versão validada "Dezembro 2026", finalizado) e institucional Dama Bier v15.
+# O institucional tem legenda queimada na base (y > 0,82) e selo 35 anos no canto superior direito:
+# recorte z 1,25 ancorado no topo-esquerdo mostra só a área limpa (y 0,02–0,80; x 0,04–0,82).
+INST = "16_SIMESPI_Institucional_2026_horizontal_Dezembro"
+INSTV = "16_SIMESPI_Institucional_2026_vertical_Dezembro"   # usado na 9:16 (vt = tempo do mesmo plano no vertical)
+DAMA = "15_DamaBier_institucional_v15"
+def vi(i, vt=None, **k):
+    d = dict(z=1.25, cx=0.43, cy=0.41); d.update(k); p = v(INST, i, **d)
+    if vt is not None: p["vt"] = vt
+    return p
+
 # ---------- abertura ----------
 mark("Abertura")
-seg(2.6, "full", v(CE, 0.4, z=1.15, cy=0.45)); gfx("year_open", 0.2, 2.4)
-seg(1.2, "tri", v(FC, 9.2), v(BR, 57.0), v(AP, 75.0), st=0.08)
-seg(1.2, "tri", v(IA, 0.4), v(P, 210.4), v(CC, 147.0), st=0.08)
+seg(2.6, "full", v(DAMA, 80.8, spd=0.8, z=1.25, cx=0.45, cy=0.0)); gfx("year_open", 0.2, 2.4)   # sede (final do Dama Bier)
+seg(1.2, "full", vi(112.5, 93.0, spd=0.7, cy=0.45))   # parede SIMESPI (na 9:16: estante com logo, plano nativo vertical)
+seg(1.2, "tri", vi(74.0, 74.0), vi(119.2, 121.4, spd=0.8), vi(125.2, 125.2, spd=0.8), st=0.08)   # fachada, sala de curso, auditório
 
 # ---------- 01 · Posse · 27/01 ----------
 mark("Janeiro — Posse da Diretoria")
@@ -61,16 +72,17 @@ seg(4.0, "tri", v(AN, 24.2), v(AN, 48.2), v(AN, 90.0), st=0.1); label("Aniversá
 seg(4.4, "duo", v(AN, 36.2), v(AN, 30.2))
 
 # ---------- 07 · Brasília · 10/08 ----------
-mark("Agosto — Missão a Brasília")
+mark("Agosto — Encontro com o vice-presidente")
 SB = T[0] + 0.3
-say(SB, BR, 0.0, 4.95, "Paulo Estevam Camargo (Brasília)", "Acabamos de sair da reunião com o vice-presidente Geraldo Alckmin")
-seg(3.0, "tri", v(BR, 3.0), v(BR, 0.6), v(BR, 15.0), st=0.1); label("Missão a Brasília", "10 de agosto  •  Reunião com o vice-presidente Geraldo Alckmin")
+say(SB, BR, 0.0, 4.95, "Paulo Estevam Camargo (vice-presidente)", "Acabamos de sair da reunião com o vice-presidente Geraldo Alckmin")
+seg(3.0, "tri", v(BR, 3.0), v(BR, 0.6), v(BR, 15.0), st=0.1); label("Encontro com o vice-presidente", "10 de agosto  •  Geraldo Alckmin  •  São Paulo")
 seg(3.0, "wide_l", v(BR, 66.0, cx=0.45), v(BR, 120.5))
 
-# ---------- 08 · Indústria do Amanhã · 18/08 ----------
-mark("Agosto — Indústria do Amanhã")
-seg(3.0, "tri", v(IA, 0.6), v(IA, 9.2, cy=0.4), v(IA, 66.2, cy=0.4), st=0.1); label("Indústria do Amanhã", "18 de agosto")
-seg(2.6, "wide_l", v(IA, 105.2, cy=0.45), v(IA, 24.2)); gfx("number", T[0] - 2.5, 2.4, "100", "estudantes")
+# ---------- Cursos e capacitações (imagens do institucional 2026) ----------
+mark("Ao longo do ano — Cursos e capacitações")
+seg(3.0, "tri", vi(119.0, 120.95, spd=0.45), vi(121.0, 121.5, spd=0.5), vi(125.0, 125.0, spd=0.5), st=0.1)
+label("Cursos e capacitações", "Ao longo do ano  •  Sede do SIMESPI")
+seg(2.0, "full", vi(139.0, 139.0, spd=0.65))
 
 # ---------- 09 · CongreCerva · set ----------
 mark("Setembro — CongreCerva")
@@ -96,8 +108,8 @@ seg(3.0, "wide_l", v(AP, 75.2), v(AP, 36.0)); gfx("number", T[0] - 2.9, 2.8, "18
 
 # ---------- 13 · Celebra · 14/11 ----------
 mark("Novembro — Celebra SIMESPI")
-seg(3.0, "tri", v(CE, 3.2), v(CE, 6.2), v(CE, 12.2), st=0.1); label("Celebra SIMESPI", "14 de novembro  •  Golden Hall")
-seg(3.0, "duo", v(CE, 28.8, cy=0.4), v(CE, 21.0, cy=0.4))
+seg(3.0, "tri", v(CE, 3.2), v(CE, 6.2), v(CE, 9.2), st=0.1); label("Celebra SIMESPI", "14 de novembro  •  Golden Hall")
+seg(3.0, "duo", v(CE, 28.8, cy=0.4), v(CE, 32.0, cy=0.4))   # sem bar/bebidas (CE 23,5–28,4 e 100–101,5 evitados)
 
 # ---------- 14 · Novembro Azul · 19/11 ----------
 mark("Novembro — Novembro Azul COMESPI")
@@ -110,11 +122,11 @@ seg(3.2, "tri", v(NA, 48.2), v(NA, 60.2, cy=0.3), v(NA, 63.2, cy=0.3), st=0.1)
 mark("Encerramento")
 SE = T[0] + 0.3
 say(SE, CE, 73.8, 81.8, "Paulo Estevam Camargo (Celebra)", "Quando a indústria se une, sua voz ganha força. E quando essa união se transforma em ação, os resultados aparecem.")
-seg(2.0, "tri", v(BR, 183.0), v(CO, 21.0, cy=0.35), v(IA, 75.2), st=0.06)
+seg(2.0, "tri", v(BR, 183.0), v(CO, 21.0, cy=0.35), vi(70.0, 70.0, spd=0.5), st=0.06)
 seg(2.0, "tri", v(J2, 81.2), v(CP, 9.2), v(CC, 120.2), st=0.06)
 seg(2.0, "tri", v(FC, 150.2), v(AP, 84.2), v(P, 210.2), st=0.06)
-seg(2.6, "full", v(CE, 35.0, cy=0.45))
-seg(3.4, "full", v(CE, 100.6, cy=0.45, z=1.1))
+seg(2.6, "full", vi(125.0, 125.0, spd=0.55, cy=0.45))          # auditório cheio (sem abraço / sem chope)
+seg(3.4, "full", vi(169.0, None, spd=0.58, cy=0.45))           # sede vista de frente (institucional)
 gfx("statement", T[0] - 3.3, 3.3, [("35 anos", "caps"), ("construindo histórias.", "serif")])
 mark("Assinatura")
 SIG = T[0]; seg(4.5, "full", v(CE, 16.0)); gfx("signature", SIG, 4.5)
@@ -124,7 +136,7 @@ _m = dict((n.split(" — ")[-1], t) for t, n in MARK)
 B2, B3, B4 = _m["Reforma Tributária com CORECON-SP"], _m["Celebra SIMESPI"], _m["Encerramento"]
 MUSIC_SECT = [[0, B2, 1], [B2, B3, 2], [B3, SIG, 3], [SIG, END, 4]]
 HITS = [5.0, B2, B3, SE + 8.4]
-WHOOSH = [5.0, B2, _m["Missão a Brasília"], B3, B4]
+WHOOSH = [5.0, B2, _m["Encontro com o vice-presidente"], B3, B4]
 
 CAPS = {CP, CC, IA}
 for _s in SEGS:

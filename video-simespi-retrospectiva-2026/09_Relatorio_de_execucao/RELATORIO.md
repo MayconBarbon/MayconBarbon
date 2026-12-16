@@ -55,3 +55,33 @@ ffmpeg/x264 para a montagem e o render, Python (numpy, Pillow, OpenCV) para os g
 - **Correção:** um plano da Posse (segundo 72 do vídeo finalizado) já tem queimado um GC laranja com o nome de outra pessoa (Wander Pereira Rossette Júnior, 1ª Vara da Fazenda Pública). Ele aparecia na versão 16:9 durante a fala do presidente, por cerca de 10 s, e no fim de outro plano da 16:9 e da 9:16. Os dois planos foram trocados por imagens da plateia da própria Posse, sem GC. Uma varredura automática de pixels laranja (`scripts/orange_scan.py`), com conferência visual, não encontrou outros GCs queimados. O teaser não usava esse trecho.
 - As versões antigas foram guardadas em `08_Exportados/_versoes_anteriores/`, sem apagar nada.
 - **Versão cronológica 9:16 (1min53):** `08_Exportados/Retrospectiva_SIMESPI_2026_Cronologica_9x16_revisao.mp4` e master em `08_Exportados/master/`. Ela é derivada de `edl_c` por `scripts/edl_cv.py`, com os mesmos tempos, falas e grafismos da 16:9. Cada composição em painéis vira planos em tela cheia. XML em `07_XML/Retrospectiva_SIMESPI_2026_Cronologica_9x16.xml`.
+
+## Revisão de 16/12/2026 (noite) — versão cronológica rev2 (16:9 e 9:16, 1:52,8)
+
+Alterações pedidas pelo cliente, todas aplicadas:
+
+| Pedido | O que foi feito |
+|---|---|
+| Não abrir com a fachada do Golden Hall; abrir com a imagem do SIMESPI do final do vídeo Dama Bier | Abertura com a vista aérea da sede do vídeo finalizado *SIMESPI_DamaBier_institucional_v15* (80,8 s), recortada sem a legenda queimada e sem o selo. Em seguida, imagens do institucional (parede SIMESPI, fachada, sala de curso, auditório). |
+| Não é "Missão a Brasília": destacar só o encontro com o vice-presidente em SP | Bloco renomeado: **"Encontro com o vice-presidente"**, com a linha "10 de agosto • Geraldo Alckmin • São Paulo". |
+| Retirar a data de 18/08 da Indústria do Amanhã e pôr imagens de outros eventos | Bloco "Indústria do Amanhã / 18 de agosto / 100 estudantes" retirado. Os planos genéricos da Indústria do Amanhã na abertura e no encerramento também saíram. |
+| Cortar os 3 da Acipi se abraçando (01:43) | Saíram os planos Celebra 35,0 s (trio e abraço) e 100,6 s (abraço e chope). No lugar entram o auditório cheio e a sede vista de frente, ambos do institucional. |
+| Faltaram imagens de cursos (nas salas) | Novo bloco **"Cursos e capacitações — Ao longo do ano • Sede do SIMESPI"** com salas de aula, auditório e plateia, tirado do **institucional 2026, versão validada "Dezembro 2026"** (Drive). |
+| Excluir a imagem de bebidas alcoólicas do Celebra | Saíram os planos Celebra 12,2 s e 21,0 s (garrafas e bar). Entraram o telão 35 anos (9,2 s) e casais no painel (32,0 s). Nenhum trecho de bar, garrafas ou chope foi usado. |
+| Música mais animada | Nova trilha guia original **music_up.py**: 124 BPM, pop corporativo energético (bumbo 4x4, palmas, chimbal, baixo sincopado, arpejo de synth). Antes era 96 BPM, mais cinematográfica. Continua sendo trilha GUIA: para a versão final, sugere-se uma faixa licenciada no mesmo estilo. |
+
+**Fontes novas (finalizadas):**
+- `SIMESPI INSTITUCIONAL 2026 (horizontal)_Dezembro 2026.mp4` (183 s, 1920x1080).
+- `SIMESPI INSTITUCIONAL 2026 (vertical)_Dezemdro 2026.mp4` (183 s, 2160x3840). A 9:16 usa os planos nativos do vertical em 4K.
+- `SIMESPI_DamaBier_institucional_v15_16x9.mp4`.
+
+Nos dois institucionais a legenda queimada da base, o selo 35 anos e o crédito "Imagens: DocMe" ficam fora do recorte.
+
+**QC:**
+- Duração 112,8 s nas duas versões; loudness integrado −14,0 LUFS.
+- Contact sheets conferidos: sem Golden Hall na abertura, sem bebidas, sem o abraço e sem legendas do institucional.
+- Varredura de laranja: os acertos são conteúdo de cena (telhados da vista aérea, COPLACAMPO, CongreCerva). Nenhum grafismo laranja.
+
+**Versões anteriores preservadas** (nada foi apagado):
+- `08_Exportados/_versoes_anteriores/*Cronologica*_v1.mp4` e `master/*Cronologica*_v1.mp4`.
+- `07_XML/_versoes_anteriores/*Cronologica*_v1.xml` e as pastas `midia_cronologica_*_v1`.

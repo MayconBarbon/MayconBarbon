@@ -18,7 +18,17 @@ for sg in E.SEGS:
         d = frames(sg["d"] / n) if k < n - 1 else round(sg["d"] - acc, 3)
         q = copy.deepcopy(p); q["i"] = p["i"] + acc * p.get("spd", 1.0)
         lay = "full"
-        if "rect" in q: lay = "band"
+        if q["f"] == E.INST:   # institucional: plano nativo do institucional vertical 4K (mesmo plano), senão centro do horizontal
+            for k_ in ("cx", "cy", "z"): q.pop(k_, None)
+            if "vt" in q:
+                q["f"] = E.INSTV; q["i"] = q.pop("vt") + acc * p.get("spd", 1.0)
+                q["rect"] = (0, 614, 2160, 2366)          # sem selo 35 (topo), sem legenda queimada e sem crédito (base, y > 0,775)
+            else:
+                q["rect"] = (0, 0, 1920, 880)             # horizontal: corta a legenda queimada (y > 0,82)
+        elif q["f"] == E.DAMA:
+            q.pop("cy", None); q["z"] = 1.0; q["cx"] = 0.47; q["rect"] = (0, 0, 1920, 900)   # sem a legenda do Dama
+        elif "rect" in q: lay = "band"
+        if "rect" in q: pass
         else:
             q.pop("cx", None); q["z"] = min(q.get("z", 1.0), 1.15)
             if "cy" in q and q.get("z", 1) <= 1.0: q.pop("cy")
