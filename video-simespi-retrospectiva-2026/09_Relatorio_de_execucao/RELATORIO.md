@@ -102,3 +102,27 @@ Nos dois institucionais a legenda queimada da base, o selo 35 anos e o crédito 
 - Duração 113,8 s; loudness −14,1 LUFS.
 - Contact sheet completa da 9:16 conferida. Os pontos de corte do institucional foram medidos quadro a quadro, sem fusões nem legendas queimadas.
 - As versões v2 foram preservadas em `_versoes_anteriores`.
+
+## Retrospectiva cronológica — rev4 (17/12, noite): trilha mais empolgante
+
+Pedido: "Trocar a música algo empolgante, está muito leve".
+
+- Imagem idêntica à rev3; só o áudio foi trocado.
+- Nova trilha-guia: `scripts/music_epic.py`, orquestral épica/corporativa, com 3 trechos emendados por crossfade embaixo das falas, mantendo a regra "emendar embaixo de alguém falando":
+  - abertura: 122 BPM, D–A–Bm–G;
+  - meio: 128 BPM, Em–C–G–D;
+  - final em clima de hino: 120 BPM, acorde final com metais e tímpano.
+  - Instrumentação: ostinato de cordas em semicolcheias, violinos solando, metais, percussão épica (taiko/caixa/pratos).
+  - A trilha é cerca de 4 dB mais densa que a da rev3, então o abaixamento sob as falas ficou mais forte (duck 0.9, antes 0.72). A voz continua cerca de 9 dB acima da música, como na rev3.
+- Mixagem refeita com `scripts/remix_only.py`, a partir das stems e com o vídeo copiado sem reencode.
+- QC:
+  - 16:9 e 9:16 com 113,8 s;
+  - −14,0 LUFS;
+  - pico −1,3 dBFS;
+  - nível da música constante entre −13 e −18 dB nos blocos de 5 s.
+- Arquivos:
+  - `08_Exportados/*_revisao_v4.mp4`;
+  - `master/*_v4.mp4`;
+  - XML com a `trilha_guia.mp3` nova;
+  - v3 arquivada em `_versoes_anteriores` (vídeo, master, XML e mídia).
+- Observação: é trilha-guia gerada. Para a versão final, o recomendado é licenciar uma faixa "epic corporate / inspiring orchestral" no mesmo andamento.
