@@ -27,9 +27,9 @@ def vi(i, vt=None, **k):
 
 # ---------- abertura ----------
 mark("Abertura")
-seg(2.6, "full", v(DAMA, 80.8, spd=0.8, z=1.25, cx=0.45, cy=0.0)); gfx("year_open", 0.2, 2.4)   # sede (final do Dama Bier)
-seg(1.2, "full", vi(112.5, 93.0, spd=0.7, cy=0.45))   # parede SIMESPI (na 9:16: estante com logo, plano nativo vertical)
-seg(1.2, "tri", vi(74.0, 74.0), vi(119.2, 121.4, spd=0.8), vi(125.2, 125.2, spd=0.8), st=0.08)   # fachada, sala de curso, auditório
+# fachada da sede (institucional) e direto para a Posse; SIMESPI centralizado
+seg(2.6, "full", vi(73.8, 73.8, spd=0.72, z=1.35, cx=0.38, cy=0.4, vrect=(0, 614, 1331, 2366))); gfx("year_open", 0.2, 2.4)
+seg(2.4, "full", vi(169.0, 117.65, spd=0.55, z=1.35, cx=0.5, cy=0.4, vspd=0.52))   # sede vista de cima, de frente
 
 # ---------- 01 · Posse · 27/01 ----------
 mark("Janeiro — Posse da Diretoria")
@@ -80,9 +80,10 @@ seg(3.0, "wide_l", v(BR, 66.0, cx=0.45), v(BR, 120.5))
 
 # ---------- Cursos e capacitações (imagens do institucional 2026) ----------
 mark("Ao longo do ano — Cursos e capacitações")
-seg(3.0, "tri", vi(119.0, 120.95, spd=0.45), vi(121.0, 121.5, spd=0.5), vi(125.0, 125.0, spd=0.5), st=0.1)
-label("Cursos e capacitações", "Ao longo do ano  •  Sede do SIMESPI")
-seg(2.0, "full", vi(139.0, 139.0, spd=0.65))
+seg(1.6, "full", vi(121.1, 120.72, spd=0.5, vspd=0.45))   # sala de aula com telão (trechos limpos, sem fusão)
+seg(1.6, "full", vi(119.3, 121.72, spd=0.9, vspd=0.5))    # sala de aula (16:9: travelling pela coluna; 9:16: carteiras)
+gfx("event_label", T[0] - 3.2 + 0.25, 3.6, "Cursos e capacitações", "Ao longo do ano  •  Sede do SIMESPI")
+seg(1.2, "full", vi(114.5, 114.5, spd=0.75))                              # auditório da sede
 
 # ---------- 09 · CongreCerva · set ----------
 mark("Setembro — CongreCerva")
@@ -116,26 +117,29 @@ mark("Novembro — Novembro Azul COMESPI")
 SN = T[0] + 0.6
 say(SN, NA, 53.4, 59.4, "Fabrício Dorigati (Novembro Azul)", "Nós homens falamos muito pouco disso, muitas vezes fugimos inclusive a respeito disso,")
 t = T[0]; seg(3.6, "duo", v(NA, 18.2), sync(NA, SN, 53.4, t, cy=0.32, z=1.1)); label("Novembro Azul  •  COMESPI", "19 de novembro  •  Masculinidades e a saúde integral do homem")
-seg(3.2, "tri", v(NA, 48.2), v(NA, 60.2, cy=0.3), v(NA, 63.2, cy=0.3), st=0.1)
+seg(3.2, "tri", v(NA, 48.2), v(NA, 50.3), v(NA, 57.3), st=0.1)   # sem as fotos em grade (cabeças cortadas)
 
 # ---------- encerramento ----------
 mark("Encerramento")
 SE = T[0] + 0.3
 say(SE, CE, 73.8, 81.8, "Paulo Estevam Camargo (Celebra)", "Quando a indústria se une, sua voz ganha força. E quando essa união se transforma em ação, os resultados aparecem.")
-seg(2.0, "tri", v(BR, 183.0), v(CO, 21.0, cy=0.35), vi(70.0, 70.0, spd=0.5), st=0.06)
-seg(2.0, "tri", v(J2, 81.2), v(CP, 9.2), v(CC, 120.2), st=0.06)
-seg(2.0, "tri", v(FC, 150.2), v(AP, 84.2), v(P, 210.2), st=0.06)
-seg(2.6, "full", vi(125.0, 125.0, spd=0.55, cy=0.45))          # auditório cheio (sem abraço / sem chope)
-seg(3.4, "full", vi(169.0, None, spd=0.58, cy=0.45))           # sede vista de frente (institucional)
-gfx("statement", T[0] - 3.3, 3.3, [("35 anos", "caps"), ("construindo histórias.", "serif")])
+# imagens do institucional 2026: a importância do SIMESPI para a indústria (sob a fala do presidente)
+seg(2.0, "full", vi(106.3, 106.3))                                                                   # distrito industrial
+seg(2.0, "tri", vi(101.85, 101.85, spd=0.55), vi(42.4, 42.4, spd=0.5), vi(45.5, 45.5, spd=0.6), st=0.06)   # solda, usinagem, aço
+seg(2.0, "full", vi(103.05, 103.05, spd=0.78))                                                          # equipe na fábrica
+seg(2.0, "tri", vi(109.7, 109.7, spd=0.5), vi(164.85, 164.85, spd=0.45), vi(156.65, 156.65, spd=0.5), st=0.06)
+STM = T[0]; seg(3.0, "full", vi(86.65, 87.6, spd=0.8, vspd=0.49))                                              # vista industrial
+gfx("statement", STM + 0.15, 2.8, [("Geramos empregos,", "caps"), ("movimentamos cadeias produtivas", "serif"), ("e impulsionamos a inovação.", "serif")])
+seg(2.6, "full", vi(158.05, 158.0, spd=0.53, vspd=0.49))                                                         # Piracicaba vista de cima
+gfx("statement", T[0] - 2.5, 2.5, [("35 anos", "caps"), ("construindo histórias.", "serif")])
 mark("Assinatura")
 SIG = T[0]; seg(4.5, "full", v(CE, 16.0)); gfx("signature", SIG, 4.5)
 END = round(T[0], 3)
 WM = (5.0, SIG - 0.2)
 _m = dict((n.split(" — ")[-1], t) for t, n in MARK)
 B2, B3, B4 = _m["Reforma Tributária com CORECON-SP"], _m["Celebra SIMESPI"], _m["Encerramento"]
-MUSIC_SECT = [[0, B2, 1], [B2, B3, 2], [B3, SIG, 3], [SIG, END, 4]]
-HITS = [5.0, B2, B3, SE + 8.4]
+MUSIC_SECT = [[0, S6, 1], [S6, SE, 2], [SE, SIG, 3], [SIG, END, 4]]
+HITS = [5.0, B2, B3, STM]
 WHOOSH = [5.0, B2, _m["Encontro com o vice-presidente"], B3, B4]
 
 CAPS = {CP, CC, IA}

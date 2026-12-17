@@ -20,9 +20,11 @@ for sg in E.SEGS:
         lay = "full"
         if q["f"] == E.INST:   # institucional: plano nativo do institucional vertical 4K (mesmo plano), senão centro do horizontal
             for k_ in ("cx", "cy", "z"): q.pop(k_, None)
+            q.pop("vrect", None) if "vt" not in q else None
             if "vt" in q:
-                q["f"] = E.INSTV; q["i"] = q.pop("vt") + acc * p.get("spd", 1.0)
-                q["rect"] = (0, 614, 2160, 2366)          # sem selo 35 (topo), sem legenda queimada e sem crédito (base, y > 0,775)
+                if "vspd" in q: q["spd"] = q.pop("vspd")
+                q["f"] = E.INSTV; q["i"] = q.pop("vt") + acc * q.get("spd", 1.0)
+                q["rect"] = q.pop("vrect", (0, 614, 2160, 2366))          # sem selo 35 (topo), sem legenda queimada e sem crédito (base, y > 0,775)
             else:
                 q["rect"] = (0, 0, 1920, 880)             # horizontal: corta a legenda queimada (y > 0,82)
         elif q["f"] == E.DAMA:

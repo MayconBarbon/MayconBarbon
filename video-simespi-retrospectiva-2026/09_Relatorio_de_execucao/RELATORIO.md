@@ -85,3 +85,20 @@ Nos dois institucionais a legenda queimada da base, o selo 35 anos e o crédito 
 **Versões anteriores preservadas** (nada foi apagado):
 - `08_Exportados/_versoes_anteriores/*Cronologica*_v1.mp4` e `master/*Cronologica*_v1.mp4`.
 - `07_XML/_versoes_anteriores/*Cronologica*_v1.xml` e as pastas `midia_cronologica_*_v1`.
+
+## Revisão de 17/12/2026: versão cronológica rev3 (16:9 e 9:16, 1:53,8)
+
+| Pedido | O que foi feito |
+|---|---|
+| No início, mostrar a fachada pelo institucional e ir direto para a Posse | A abertura tem dois planos do institucional Dezembro 2026: a fachada com o "2026" e a sede vista de cima, de frente. Em seguida vem a Posse, a partir de 0:05. A vista aérea do Dama Bier saiu. |
+| Centralizar o SIMESPI | Fachada e sede reenquadradas com a marca/prédio no centro, tanto na 16:9 quanto na 9:16. |
+| Retirar a cena de baixa qualidade (auditório) e as vizinhas | Saíram todas as imagens de celular com o crédito "Imagens: DocMe" do institucional: o auditório cheio e o evento COMESPI. Saíram da abertura, do bloco de cursos e do encerramento. O bloco de cursos ficou só com salas de aula e auditório em 4K, nos trechos sem fusão. |
+| Cabeças cortadas | Saíram as fotos em grade do Novembro Azul (NA 60,2 e 63,2). No lugar entram a plateia e a palestra (NA 50,3 e 57,3). |
+| Alckmin de novo não precisa | Saiu do encerramento. Ele aparece só no bloco "Encontro com o vice-presidente". |
+| Usar bastante o institucional e mostrar a importância do SIMESPI para a indústria | O encerramento ganhou uma montagem do institucional sob a fala do presidente ("Quando a indústria se une, sua voz ganha força..."): distrito industrial, solda, usinagem, aço, equipe na fábrica, CNC e painel. Depois vem a frase do próprio institucional, "Geramos empregos, movimentamos cadeias produtivas e impulsionamos a inovação.", sobre a vista industrial. Por fim, "35 anos construindo histórias." sobre Piracicaba vista de cima. |
+| Música corporativa, com sentimento de realização e homenagem, cordas, violino, empolgante; pode usar mais de uma trilha emendada sob falas | Nova trilha guia orquestral (music_orch.py), com três faixas: 1) Inspiração, 100 BPM, spiccato de cordas, piano e violino; 2) Conquista, 116 BPM, ostinato, percussão épica e violino solo; 3) Homenagem, 88 BPM, cordas legato, violino solo, tímpanos e acorde final. As emendas são fusões de 1,6 s que ficam sob a fala do aniversário (0:40,5) e sob a fala do encerramento (1:36). |
+
+**QC:**
+- Duração 113,8 s; loudness −14,1 LUFS.
+- Contact sheet completa da 9:16 conferida. Os pontos de corte do institucional foram medidos quadro a quadro, sem fusões nem legendas queimadas.
+- As versões v2 foram preservadas em `_versoes_anteriores`.
