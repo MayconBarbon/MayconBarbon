@@ -26,3 +26,8 @@ O texto oficial está na íntegra. As datas aparecem em destaque, e os calendár
 
 ## Como gerar de novo
 `python3 scripts/gera_recesso_v2.py`
+
+## Versão para e-mail (17/12/2026)
+- **SIMESPI_RECESSO_COLETIVO_2026_V2_EMAIL.png** (1080 x 1492): a arte V2 aprovada, sem nenhuma alteração, com uma faixa final na mesma cor clara:
+  "Em caso de urgência, entre em contato pelo e-mail **gerencia@simespi.com.br**", com ícone de envelope.
+- Gerada por `scripts/gera_recesso_v2_email.py`. A peça V2 original (1080 x 1350, para redes sociais) continua igual.
