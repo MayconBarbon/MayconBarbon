@@ -61,8 +61,8 @@ mus_p = f"{S}/build/music_{OUTN}.wav"
 if not os.path.exists(mus_p) or "--remus" in sys.argv:
     subprocess.run([sys.executable, f"{S}/" + os.environ.get("MUSIC_GEN", "music.py"), mus_p, f"{END:.2f}", json.dumps(E.MUSIC_SECT), json.dumps(E.HITS)], check=True)
 M, _ = sf.read(mus_p); M = M[:n]; M = np.pad(M, ((0, n - len(M)), (0, 0)))
-env = np.convolve(np.abs(VO), np.ones(int(0.08 * SR)) / int(0.08 * SR), "same")
-duck = 1 - 0.72 * np.clip(env / 0.03, 0, 1); duck = np.convolve(duck, np.ones(int(0.5 * SR)) / int(0.5 * SR), "same")
+from scipy.signal import fftconvolve as _fc; env = _fc(np.abs(VO), np.ones(int(0.08 * SR)) / int(0.08 * SR), "same")
+duck = 1 - float(os.environ.get("DUCK", "0.72")) * np.clip(env / 0.03, 0, 1); from scipy.signal import fftconvolve; duck = fftconvolve(duck, np.ones(int(0.5 * SR)) / int(0.5 * SR), "same")
 M = M * (duck * 0.9)[:, None]
 # SFX: whoosh nas aberturas de bloco
 rng = np.random.default_rng(3); SFX = np.zeros(n)

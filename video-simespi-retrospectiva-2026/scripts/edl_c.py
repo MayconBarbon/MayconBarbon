@@ -20,6 +20,7 @@ def label(title, sub, dur=4.4): gfx("event_label", T[0] - SEGS[-1]["d"] + 0.25, 
 INST = "16_SIMESPI_Institucional_2026_horizontal_Dezembro"
 INSTV = "16_SIMESPI_Institucional_2026_vertical_Dezembro"   # usado na 9:16 (vt = tempo do mesmo plano no vertical)
 DAMA = "15_DamaBier_institucional_v15"
+MANIF = "17_Manifesto_SIMESPI_v5_LIBRAS"   # manifesto finalizado (versão com LIBRAS e legenda queimadas: só recortes limpos)
 def vi(i, vt=None, **k):
     d = dict(z=1.25, cx=0.43, cy=0.41); d.update(k); p = v(INST, i, **d)
     if vt is not None: p["vt"] = vt
@@ -28,8 +29,9 @@ def vi(i, vt=None, **k):
 # ---------- abertura ----------
 mark("Abertura")
 # fachada da sede (institucional) e direto para a Posse; SIMESPI centralizado
-seg(2.6, "full", vi(73.8, 73.8, spd=0.72, z=1.35, cx=0.38, cy=0.4, vrect=(0, 614, 1331, 2366))); gfx("year_open", 0.2, 2.4)
-seg(2.4, "full", vi(169.0, 117.65, spd=0.55, z=1.35, cx=0.5, cy=0.4, vspd=0.52))   # sede vista de cima, de frente
+# rev5: abertura do manifesto (finalizado) — fachada "clareando" (timelapse noite → dia), 5,55–9,35 s do manifesto,
+# antes do texto "UM ELO"; recorte sem a intérprete de LIBRAS (x > 1540) e sem a legenda (y > 980). Logo comemorativa por cima.
+seg(5.0, "full", v(MANIF, 5.55, rect=(40, 140, 1476, 830), spd=0.76)); gfx("open35", 0.45, 4.35)
 
 # ---------- 01 · Posse · 27/01 ----------
 mark("Janeiro — Posse da Diretoria")

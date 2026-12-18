@@ -126,3 +126,36 @@ Pedido: "Trocar a música algo empolgante, está muito leve".
   - XML com a `trilha_guia.mp3` nova;
   - v3 arquivada em `_versoes_anteriores` (vídeo, master, XML e mídia).
 - Observação: é trilha-guia gerada. Para a versão final, o recomendado é licenciar uma faixa "epic corporate / inspiring orchestral" no mesmo andamento.
+
+## Retrospectiva cronológica — rev5 (18/12): trilha do Manifesto e nova abertura
+
+Pedidos do cliente:
+- "Ainda achamos a trilha sem emoção. Consegue trocar por essa?" (referência: Manifesto SIMESPI 2025).
+- "Sobre a abertura, consegue pegar ... a fachada clareando e colocar a logo comemorativa?"
+
+**Abertura (0:00–0:05):**
+- Timelapse da fachada passando da noite para o dia. Vem do manifesto finalizado (`Editado manifesto - simespi v5 LIBRAS legendado.mp4`, 5,55–9,45 s, a 0,76× de velocidade).
+- Por cima, o selo 35 anos em branco e "RETROSPECTIVA 2026" (gfx `open35`).
+- No Drive só existe a versão com LIBRAS e legenda queimadas, então o enquadramento é um recorte limpo:
+  - 16:9: área 1476×830;
+  - 9:16: área 467×830 centrada na fachada (ampliação de 2,3×, um pouco mais macia).
+- O intérprete e a legenda ficam fora do quadro.
+- Os tempos depois da abertura não mudaram (Posse em 0:05).
+
+**Trilha:**
+- A música do manifesto foi separada da narração (Demucs) e editada para 113,8 s com `scripts/music_manif.py`. Detalhes em `04_Trilhas_sonoras/TRILHAS.md`.
+- O final da música do manifesto cai na assinatura.
+- Ducking de 65% sob as falas; a voz fica cerca de 10 dB acima da música.
+
+**QC:**
+- 16:9 e 9:16 com 113,8 s;
+- −14,1 LUFS;
+- frames da abertura conferidos, sem intérprete e sem legenda.
+
+**Arquivos:**
+- `08_Exportados/*_revisao_v5.mp4`;
+- `master/*_v5.mp4`;
+- XML v5, com a abertura nova e a `trilha_guia.mp3` nova;
+- v4 arquivada em `_versoes_anteriores`.
+
+**Pendente com o cliente:** confirmar que a licença da faixa do manifesto cobre este novo vídeo.

@@ -126,6 +126,25 @@ def year_open(W=1920, H=1080):
     s = layer(W, H); ds = ImageDraw.Draw(s); tracked(ds, (W / 2, H / 2 + 190), "RETROSPECTIVA SIMESPI", mont(600, 34), CYAN, 10, "ms")
     return [part(shadowed(t, 14, 170), 0, 0, 0.0, 40), part(shadowed(s), 0, 0, 0.35)]
 
+def logo35_white(w):
+    """logo 35 anos em branco preservando os vazios entre as formas (não vira silhueta chapada)"""
+    import numpy as np
+    lg = logo("card_35", w); a = np.array(lg).astype(int); al = a[..., 3] > 40
+    q = (a[..., 0] // 48) * 100 + (a[..., 1] // 48) * 10 + a[..., 2] // 48
+    e = np.zeros_like(al)
+    for dy, dx in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+        e |= al & np.roll(np.roll(al, dy, 0), dx, 1) & (np.abs(np.roll(np.roll(q, dy, 0), dx, 1) - q) > 60)
+    o = np.zeros_like(a); o[..., :3] = 255; o[..., 3] = np.where(e, 0, a[..., 3]); return Image.fromarray(o.astype(np.uint8), "RGBA")
+
+def open35(W=1920, H=1080):
+    """abertura: logo comemorativa 35 anos + RETROSPECTIVA 2026 sobre a fachada do manifesto"""
+    V = H > W; lg = logo35_white(600 if V else 480)
+    y = 330 if V else 92                                    # bloco inteiro no céu (o prédio começa em ~45% da altura)
+    s = layer(W, H); ds = ImageDraw.Draw(s)
+    tracked(ds, (W / 2, y + lg.height + (110 if V else 82)), "RETROSPECTIVA 2026", mont(700, 46 if V else 36), WHITE, 12, "ms")
+    ds.rounded_rectangle([W / 2 - 40, y + lg.height + (140 if V else 104), W / 2 + 40, y + lg.height + (147 if V else 110)], radius=3, fill=CYAN)
+    return [part(shadowed(lg, 14, 150), (W - lg.width) // 2, y, 0.0, 20), part(shadowed(s, 10, 150), 0, 0, 0.45)]
+
 def logo35_center(W=1920, H=1080, w=560, white=True):
     lg = logo("card_35", w, WHITE if white else None)
     return [part(shadowed(lg, 10, 120), (W - lg.width) // 2, (H - lg.height) // 2 - 10, 0.0, 20)]

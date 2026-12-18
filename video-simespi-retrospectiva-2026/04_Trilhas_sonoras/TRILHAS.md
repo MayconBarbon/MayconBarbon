@@ -26,3 +26,18 @@ Pontos de impacto (boom/riser) na guia: 0:15 (abertura → capítulo 01), 0:57.8
 - Trilha abaixa 72% durante as falas (ducking com ataque e soltura suaves).
 - Master em **−14 LUFS integrado**, com pico limitado (padrão de Instagram e YouTube).
 - Na troca de trilha, manter o ducking: em Premiere, use *Essential Sound → Music → Ducking* sobre A1 ou keyframes.
+
+## Retrospectiva cronológica — v5 (18/12): trilha do Manifesto SIMESPI
+Pedido do cliente: "Ainda achamos a trilha sem emoção. Consegue trocar por essa?" (referência: *Editado manifesto – simespi v5 LIBRAS legendado.mp4*, 2025).
+- Música separada da narração do manifesto com Demucs (htdemucs, two-stems). O manifesto usa duas músicas em sequência:
+  - A: 0–59 s, ~120 BPM;
+  - B: 60–167 s, ~125 BPM, com final para logo.
+- Edição (`scripts/music_manif.py`), 113,8 s:
+  - A 0–8 s na abertura da fachada;
+  - crossfade de 1,2 s sob a fala da Posse;
+  - B de 60,2 s até o fim, alinhada para que o final da música (o mesmo final de logo do manifesto) caia na assinatura.
+  - Os crescendos da música B caem nos respiros sem fala: 0:27–0:40, 0:53–1:12, 1:16–1:29 e 1:44–1:53.
+- A trilha original foi mixada abaixada sob a narração. O ganho foi devolvido com uma curva lenta (só sobe, no máximo +16 dB).
+- Ducking sob as falas: 65%. A voz fica cerca de 10 dB acima da música.
+- Arquivo limpo, sem ducking: `trilha_cronologica_v5_manifesto.mp3`.
+- **Licença:** confirmar que a licença da faixa usada no manifesto cobre este novo vídeo.

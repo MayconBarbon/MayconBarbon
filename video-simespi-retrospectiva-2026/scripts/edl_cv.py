@@ -29,6 +29,9 @@ for sg in E.SEGS:
                 q["rect"] = (0, 0, 1920, 880)             # horizontal: corta a legenda queimada (y > 0,82)
         elif q["f"] == E.DAMA:
             q.pop("cy", None); q["z"] = 1.0; q["cx"] = 0.47; q["rect"] = (0, 0, 1920, 900)   # sem a legenda do Dama
+        elif q["f"] == E.MANIF:   # fachada do manifesto: recorte vertical centrado na placa SIMESPI, longe da intérprete e da legenda
+            for k_ in ("cx", "cy"): q.pop(k_, None)
+            q["z"] = 1.0; q["rect"] = (877, 140, 467, 830)
         elif "rect" in q: lay = "band"
         if "rect" in q: pass
         else:
