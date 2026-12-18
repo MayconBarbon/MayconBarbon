@@ -62,3 +62,13 @@ O script da V2 é `scripts/gera_folha_v2.py`.
 - **V3 com o "JANEIRO" claro:** está em `_versoes_anteriores/` (`_v3_janeiro_claro`).
 - **V2 (foto recortada):** está em `_versoes_anteriores/`.
 - **V1 (paleta azul-marinho):** está em `_versoes_anteriores/`. O script é `scripts/gera_folha_v1.py`.
+
+## PDF de impressão (jornal)
+O arquivo `..._24,5x20cm_IMPRESSAO_CMYK_600dpi.pdf` é o que vai para a gráfica do jornal:
+- tamanho exato de 245 × 200 mm, sem sangria;
+- 600 dpi;
+- CMYK convertido por perfil ICC (sRGB → ISO Coated v2);
+- tinta total limitada a 240%, adequado a papel jornal;
+- JPEG em qualidade máxima.
+
+O PDF é gerado a partir da arte V5 renderizada em 600 dpi, com `scripts/gera_folha_v5.py` (DPI = 600) seguido de `scripts/gera_pdf_impressao.py`.
