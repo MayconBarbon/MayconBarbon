@@ -46,7 +46,7 @@ jd.text((LW + (W - LW) / 2, H - m(1)), "JANEIRO", font=pop(800, jfs), fill=(110,
 img.alpha_composite(jl); d = ImageDraw.Draw(img)
 
 # ---------- coluna esquerda: foto da capa + painel petróleo (layout da capa e do card de inscrição) ----------
-cap = src.crop((215, 140, 915, 556))                       # trecho da foto da capa acima do título original
+cap = src.crop((250, 40, 870, 556))                       # trecho da foto da capa acima do título original
 cap = cap.resize((LW, round(cap.height * LW / cap.width)), Image.LANCZOS)
 img.paste(cap, (0, 0))
 PY = cap.height - m(3)
@@ -57,15 +57,15 @@ img.alpha_composite(pn); d = ImageDraw.Draw(img)
 d.arc([LW - m(30), -m(30), LW + m(14), m(30)], 90, 180, fill=WHITE, width=m(0.45))  # arco branco das artes originais
 
 cx = LW // 2
-y = PY + m(19)
-d.text((cx, y), "CURSOS", font=mont(800, 44), fill=WHITE, anchor="ms")
-y += m(14); d.text((cx, y), "JANEIRO", font=mont(300, 31), fill=WHITE, anchor="ms")
-y += m(7); bw, bh = m(66), m(11)                          # botão laranja no estilo "CONFIRA A AGENDA!"
+y = PY + m(21)
+d.text((cx, y), "CURSOS", font=mont(800, 46), fill=WHITE, anchor="ms")
+y += m(14.5); d.text((cx, y), "JANEIRO", font=mont(300, 32), fill=WHITE, anchor="ms")
+y += m(8); bw, bh = m(66), m(11)                          # botão laranja no estilo "CONFIRA A AGENDA!"
 d.rounded_rectangle([cx - bw // 2, y, cx + bw // 2, y + bh], radius=bh // 2, fill=LARANJA)
 bf1, bf2 = mont(400, 11), mont(700, 11); t1, t2 = "FAÇA SUA ", "INSCRIÇÃO"
 tw = d.textlength(t1, font=bf1) + d.textlength(t2, font=bf2); tx = cx - tw / 2
 d.text((tx, y + bh / 2), t1, font=bf1, fill=WHITE, anchor="lm"); d.text((tx + d.textlength(t1, font=bf1), y + bh / 2), t2, font=bf2, fill=WHITE, anchor="lm")
-y += bh + m(11); sf = mont(800, 13.5)
+y += bh + m(12); sf = mont(800, 13.5)
 parts = [("WWW.", WHITE), ("SIMESPI", SITE), (".COM.BR", WHITE)]
 tw = sum(d.textlength(t, font=sf) for t, _ in parts); tx = cx - tw / 2
 for t, c in parts:
@@ -81,7 +81,7 @@ def logo(name, w):  # logo oficial SIMESPI 35 anos em branco (vazios entre as fo
     o = np.zeros_like(a); o[..., :3] = 255; o[..., 3] = np.where(e, 0, a[..., 3])
     lg = Image.fromarray(o.astype(np.uint8), "RGBA")
     return lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
-lg = logo("card_35", m(44)); img.alpha_composite(lg, (cx - lg.width // 2 + m(2), H - m(9) - lg.height))
+lg = logo("card_35", m(46)); ly = round(y + (H - y - lg.height) / 2 - m(1)); img.alpha_composite(lg, (cx - lg.width // 2 + m(2), ly))
 d = ImageDraw.Draw(img)
 
 # ---------- coluna direita: agenda (faixas azul/laranja alternadas, como o card original) ----------
