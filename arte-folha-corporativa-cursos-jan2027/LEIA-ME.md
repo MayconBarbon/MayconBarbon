@@ -16,14 +16,17 @@ O conteúdo foi transcrito do carrossel "Cursos Janeiro" publicado em 14/12; a p
 4. **21/01:** Líder de Produção.
 5. **25/01:** MOD I – Gestão de Processos.
 6. **25/01:** Da Meta à Rotina.
-7. **27/01:** Palestra O Fator Humano na Indústria do Futuro.
+7. **26/01:** Palestra O Fator Humano na Indústria do Futuro (data alterada de 27/01 para 26/01 a pedido do cliente em 18/12).
 8. **28/01:** Competências Coletivas.
 
 Quando dois eventos começam no mesmo dia, vem primeiro o de horário mais cedo e, depois, o que termina antes.
 
 A frase "*Programação sujeita a alterações." foi incluída, como o cliente pediu.
 
-## Versão atual: V4 (18/12): layout da arte de Recesso Coletivo
+## Versão atual: V5 (18/12): palestra em 26/01
+É a V4 com uma única mudança: a palestra "O Fator Humano na Indústria do Futuro" passou de 27/01 para 26/01, no mini-calendário e na linha de datas. A ordem cronológica continua a mesma. O script é `scripts/gera_folha_v5.py`, e a V4, com a data 27/01, está em `_versoes_anteriores/` (`_v4_palestra_27`).
+
+## V4 (18/12): layout da arte de Recesso Coletivo
 O conteúdo é o mesmo da V3: os 8 eventos em ordem cronológica, horários, site e "*Programação sujeita a alterações". O que muda é a linguagem visual, que agora é a da arte de recesso aprovada:
 - **Fundo:** gradiente azul-marinho → azul-petróleo, com luzes desfocadas.
 - **Topo:** selo de 35 anos em branco.
