@@ -26,7 +26,10 @@ A frase "*Programação sujeita a alterações." foi incluída, como o cliente p
 ## Versão atual: V3 (18/12)
 A coluna da esquerda agora traz a capa do carrossel completa no topo, com a foto inteira e todas as pessoas, sem corte. Embaixo dela fica o painel de inscrição no layout do card 3: caixa laranja com "Faça sua inscrição pelo site", ícones da arte original e www.simespi.com.br. A agenda não mudou.
 
-O "JANEIRO" grande do fundo está no azul-marinho escuro da arte original, sobre o rodapé mais claro, como no card.
+Ajuste de cores pedido pelo cliente:
+- O "JANEIRO" grande do fundo fica em branco.
+- O texto das faixas (datas, horários e cursos) fica no azul-marinho escuro da arte, (18, 48, 78), com peso mais forte para ganhar leitura sobre o azul.
+- O aviso "*Programação sujeita a alterações." vai numa caixa escura, para não sumir sobre o "JANEIRO" branco.
 
 O script é `scripts/gera_folha_v3.py`.
 
@@ -41,6 +44,7 @@ Atende ao pedido "siga o layout, as cores e o logo". A peça segue o carrossel o
 O script da V2 é `scripts/gera_folha_v2.py`.
 
 ## Versões anteriores
+- **V3 com o "JANEIRO" escuro:** está em `_versoes_anteriores/` (`_v3_janeiro_escuro`).
 - **V3 com o "JANEIRO" claro:** está em `_versoes_anteriores/` (`_v3_janeiro_claro`).
 - **V2 (foto recortada):** está em `_versoes_anteriores/`.
 - **V1 (paleta azul-marinho):** está em `_versoes_anteriores/`. O script é `scripts/gera_folha_v1.py`.

@@ -10,6 +10,7 @@ OUT = "/home/user/MayconBarbon/arte-folha-corporativa-cursos-jan2027"
 DPI = 300; MM = DPI / 25.4
 W, H = round(245 * MM), round(200 * MM)
 # cores amostradas das artes originais
+ESCURO = (18, 48, 78)   # azul-marinho escuro da arte (amostrado do JANEIRO original)
 AZUL, LARANJA, FUNDO, PETROLEO, SITE, WHITE = (1, 117, 167), (245, 110, 20), (21, 58, 94), (8, 60, 81), (70, 190, 223), (255, 255, 255)
 def m(v): return int(round(v * MM))
 def pt(v): return int(round(v * DPI / 72))
@@ -34,9 +35,6 @@ bg = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
 bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H)).filter(ImageFilter.GaussianBlur(m(2.2)))
 b = np.array(bg).astype(float); lum = b.mean(2, keepdims=True) / 255
 tint = np.array(FUNDO)[None, None, :] * (0.55 + 0.9 * lum)
-# rodapé mais claro (cinza-azulado), como no card original, para o "JANEIRO" escuro aparecer
-gy = np.clip((np.arange(H) / H - 0.62) / 0.38, 0, 1)[:, None, None] ** 1.1
-tint = tint * (1 - gy) + (np.array((89, 107, 125))[None, None, :] * (0.8 + 0.45 * lum)) * gy
 img = Image.fromarray(np.clip(tint, 0, 255).astype(np.uint8)).convert("RGBA")
 d = ImageDraw.Draw(img)
 
@@ -45,7 +43,7 @@ LW = m(90)
 jl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); jd = ImageDraw.Draw(jl)
 jfs = 150
 while ImageDraw.Draw(jl).textlength("JANEIRO", font=pop(800, jfs)) > (W - LW) - m(6): jfs -= 2
-jd.text((LW + (W - LW) / 2, H - m(1)), "JANEIRO", font=pop(800, jfs), fill=(18, 48, 78, 255), anchor="ms")
+jd.text((LW + (W - LW) / 2, H - m(1)), "JANEIRO", font=pop(800, jfs), fill=(255, 255, 255, 215), anchor="ms")   # JANEIRO em branco
 img.alpha_composite(jl); d = ImageDraw.Draw(img)
 
 # ---------- coluna esquerda: capa completa do carrossel + painel de inscrição (layout do card 3) ----------
@@ -90,20 +88,24 @@ rh = (bot - top - gap * (len(CURSOS) - 1)) / len(CURSOS)
 def block(lines, font, x, cy, anchor_x="l", lead=1.2):
     lh = font.size * lead; y0 = cy - lh * (len(lines) - 1) / 2
     for i, ln in enumerate(lines):
-        d.text((x, y0 + i * lh), ln, font=font, fill=WHITE, anchor=anchor_x + "m")
+        d.text((x, y0 + i * lh), ln, font=font, fill=ESCURO, anchor=anchor_x + "m")
 for k, (datas, hora, curso) in enumerate(CURSOS):
     y0 = top + k * (rh + gap); y1 = y0 + rh; cy = (y0 + y1) / 2
     d.rounded_rectangle([RX0, y0, RX1, y1], radius=m(2.6), fill=AZUL if k % 2 == 0 else LARANJA)
     for xs in (RX0 + CD, RX0 + CD + CH):
         d.line([xs, y0 + m(3), xs, y1 - m(3)], fill=WHITE, width=m(0.4))
     dl = datas.split("|"); block(dl, pop(700, 12.5 if len(dl) == 1 else 11.5), RX0 + m(4), cy)
-    hl = hora.split("|"); block(hl, mont(400, 11), RX0 + CD + CH / 2, cy, "m")
+    hl = hora.split("|"); hs = 11
+    while max(d.textlength(t, font=mont(600, hs)) for t in hl) > CH - m(5): hs -= 0.2
+    block(hl, mont(600, hs), RX0 + CD + CH / 2, cy, "m")
     cl = curso.upper().split("|"); fsz = {1: 11, 2: 10.5, 3: 9.5, 4: 8.6}[len(cl)]
     maxw = RX1 - (RX0 + CD + CH) - m(6)
-    while max(d.textlength(t, font=mont(500, fsz)) for t in cl) > maxw: fsz -= 0.2
-    block(cl, mont(500, fsz), RX0 + CD + CH + m(4), cy, lead=1.18)
+    while max(d.textlength(t, font=mont(700, fsz)) for t in cl) > maxw: fsz -= 0.2
+    block(cl, mont(700, fsz), RX0 + CD + CH + m(4), cy, lead=1.18)
 
-d.text((RX0 + m(1), H - m(14)), "*Programação sujeita a alterações.", font=mont(600, 10.5), fill=WHITE, anchor="ls")
+df = mont(600, 10.5); dt = "*Programação sujeita a alterações."; dw = d.textlength(dt, font=df)
+d.rounded_rectangle([RX0, H - m(19.5), RX0 + dw + m(8), H - m(11)], radius=m(2), fill=ESCURO)
+d.text((RX0 + m(4), H - m(15.25)), dt, font=df, fill=WHITE, anchor="lm")
 
 os.makedirs(OUT, exist_ok=True)
 rgb = img.convert("RGB")
