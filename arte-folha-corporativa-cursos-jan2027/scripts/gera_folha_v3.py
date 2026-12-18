@@ -34,6 +34,9 @@ bg = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
 bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H)).filter(ImageFilter.GaussianBlur(m(2.2)))
 b = np.array(bg).astype(float); lum = b.mean(2, keepdims=True) / 255
 tint = np.array(FUNDO)[None, None, :] * (0.55 + 0.9 * lum)
+# rodapé mais claro (cinza-azulado), como no card original, para o "JANEIRO" escuro aparecer
+gy = np.clip((np.arange(H) / H - 0.62) / 0.38, 0, 1)[:, None, None] ** 1.1
+tint = tint * (1 - gy) + (np.array((89, 107, 125))[None, None, :] * (0.8 + 0.45 * lum)) * gy
 img = Image.fromarray(np.clip(tint, 0, 255).astype(np.uint8)).convert("RGBA")
 d = ImageDraw.Draw(img)
 
@@ -42,7 +45,7 @@ LW = m(90)
 jl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); jd = ImageDraw.Draw(jl)
 jfs = 150
 while ImageDraw.Draw(jl).textlength("JANEIRO", font=pop(800, jfs)) > (W - LW) - m(6): jfs -= 2
-jd.text((LW + (W - LW) / 2, H - m(1)), "JANEIRO", font=pop(800, jfs), fill=(110, 140, 170, 95), anchor="ms")
+jd.text((LW + (W - LW) / 2, H - m(1)), "JANEIRO", font=pop(800, jfs), fill=(18, 48, 78, 255), anchor="ms")
 img.alpha_composite(jl); d = ImageDraw.Draw(img)
 
 # ---------- coluna esquerda: capa completa do carrossel + painel de inscrição (layout do card 3) ----------
