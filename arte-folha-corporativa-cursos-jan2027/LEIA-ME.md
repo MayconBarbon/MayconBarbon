@@ -23,7 +23,12 @@ Quando dois eventos começam no mesmo dia, vem primeiro o de horário mais cedo 
 
 A frase "*Programação sujeita a alterações." foi incluída, como o cliente pediu.
 
-## Versão atual: V2 (18/12)
+## Versão atual: V3 (18/12)
+A coluna da esquerda agora traz a capa do carrossel completa no topo, com a foto inteira e todas as pessoas, sem corte. Embaixo dela fica o painel de inscrição no layout do card 3: caixa laranja com "Faça sua inscrição pelo site", ícones da arte original e www.simespi.com.br. A agenda não mudou.
+
+O script é `scripts/gera_folha_v3.py`.
+
+## V2 (18/12)
 Atende ao pedido "siga o layout, as cores e o logo". A peça segue o carrossel original:
 - **Agenda:** faixas alternando azul e laranja, com as cores amostradas da arte, separadores brancos e datas em negrito. Ao fundo, a foto da fábrica em tom azul, com "JANEIRO" grande e vazado no rodapé.
 - **Coluna da esquerda:** foto da capa e o título "CURSOS / JANEIRO" no estilo da capa.
@@ -34,4 +39,5 @@ Atende ao pedido "siga o layout, as cores e o logo". A peça segue o carrossel o
 O script da V2 é `scripts/gera_folha_v2.py`.
 
 ## Versões anteriores
+- **V2 (foto recortada):** está em `_versoes_anteriores/`.
 - **V1 (paleta azul-marinho):** está em `_versoes_anteriores/`. O script é `scripts/gera_folha_v1.py`.
