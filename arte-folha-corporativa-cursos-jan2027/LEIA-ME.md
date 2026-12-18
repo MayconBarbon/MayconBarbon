@@ -6,7 +6,6 @@ Este é o anúncio da programação de cursos de janeiro de 2027 para a Folha Co
 - `..._24,5x20cm.pdf`: arquivo para enviar ao jornal, no tamanho exato.
 - `..._CMYK.jpg`: versão em CMYK, caso o jornal peça imagem.
 - `..._RGB.png`: versão em RGB, para aprovação e visualização.
-- `scripts/gera_folha.py`: script que gera a peça.
 
 ## Conteúdo
 O conteúdo foi transcrito do carrossel "Cursos Janeiro" publicado em 14/12; a peça não traz nenhuma informação nova. Os eventos estão em ordem cronológica, pela data do primeiro encontro:
@@ -24,7 +23,15 @@ Quando dois eventos começam no mesmo dia, vem primeiro o de horário mais cedo 
 
 A frase "*Programação sujeita a alterações." foi incluída, como o cliente pediu.
 
-## Cores
-Seguem a paleta da marca: azul-marinho e azul-petróleo, sem laranja.
+## Versão atual: V2 (18/12)
+Atende ao pedido "siga o layout, as cores e o logo". A peça segue o carrossel original:
+- **Agenda:** faixas alternando azul e laranja, com as cores amostradas da arte, separadores brancos e datas em negrito. Ao fundo, a foto da fábrica em tom azul, com "JANEIRO" grande e vazado no rodapé.
+- **Coluna da esquerda:** foto da capa e o título "CURSOS / JANEIRO" no estilo da capa.
+- **Botão:** laranja, com "FAÇA SUA INSCRIÇÃO".
+- **Site:** www.simespi.com.br, com "SIMESPI" em azul-claro, como no card de inscrição.
+- **Selo:** selo oficial SIMESPI 35 anos em branco.
 
-O contorno fino em azul-marinho separa o anúncio do conteúdo editorial do jornal.
+O script da V2 é `scripts/gera_folha_v2.py`.
+
+## Versões anteriores
+- **V1 (paleta azul-marinho):** está em `_versoes_anteriores/`. O script é `scripts/gera_folha_v1.py`.
