@@ -52,14 +52,20 @@ def cubos(w, h, s, alpha, fade):
     a = np.asarray(L).astype(np.float32); yy, xx = np.mgrid[0:h, 0:w]
     a[..., 3] *= fade(xx / w, yy / h); return Image.fromarray(a.astype(np.uint8), "RGBA")
 
-def logo_branco(w):
-    lg = Image.open(f"{G}/card_simespi.png").convert("RGBA"); lg = lg.crop(lg.getbbox())
-    a = np.array(lg); a[..., :3] = 255; lg = Image.fromarray(a, "RGBA")
+def logo_branco(w, nome="card_35"):
+    """Selo 35 anos em branco, preservando os vãos entre as formas (mesma técnica da arte da Folha)."""
+    lg = Image.open(f"{G}/{nome}.png").convert("RGBA"); lg = lg.crop(lg.getbbox())
+    a = np.array(lg).astype(int); al = a[..., 3] > 40
+    q = (a[..., 0] // 48) * 100 + (a[..., 1] // 48) * 10 + a[..., 2] // 48
+    e = np.zeros_like(al)
+    for dy, dx in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+        e |= al & np.roll(np.roll(al, dy, 0), dx, 1) & (np.abs(np.roll(np.roll(q, dy, 0), dx, 1) - q) > 60)
+    o = np.zeros_like(a); o[..., :3] = 255; o[..., 3] = np.where(e, 0, a[..., 3]); lg = Image.fromarray(o.astype(np.uint8), "RGBA")
     return lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
 
 PAT_TL = cubos(330, 360, 62, 150, lambda x, y: np.clip(1.25 - 1.6 * np.hypot(x, y * 1.1), 0, 1))
 PAT_BR = cubos(260, 230, 62, 150, lambda x, y: np.clip(1.6 * np.hypot(x, y) - 0.55, 0, 1))
-LOGO = logo_branco(160)
+LOGO = logo_branco(190)
 
 def slide(fotos, rotulo, titulo, nome, focos=None, fundo=None):
     """Um item de fotos pode ser "VIDEO": o espaço fica reservado e a função devolve a base e o encaixe (x, y, w, h)."""
@@ -92,7 +98,7 @@ def slide(fotos, rotulo, titulo, nome, focos=None, fundo=None):
         x = X0 + k * (cw + GAP)
         if isinstance(f, str): slot = (x, Y0, cw, BH, R); continue
         img.alpha_composite(rounded(cover(f, cw, BH, fy=fy, fx=fx, z=z), R), (x, Y0))
-    img.alpha_composite(LOGO, ((W - LOGO.width) // 2, 1172))
+    img.alpha_composite(LOGO, ((W - LOGO.width) // 2, 1118 + (H - 1118 - LOGO.height) // 2))
     p = f"{OUT}/{nome}"
     if slot: return img, slot
     img.convert("RGB").save(p + ".png"); img.convert("RGB").save(p + ".jpg", quality=95)

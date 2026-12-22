@@ -4,7 +4,7 @@ Carrossel de 5 slides (4 de conteúdo + card final) para o feed, em 1080 × 1350
 - topo azul-marinho com a foto do slide desfocada ao fundo e o padrão de cubos em linha;
 - tarja azul com "FORMATURA" em fonte leve e "SENAI" em branco extra-negrito;
 - foto ou fotos com cantos arredondados e sombra suave;
-- base ciano com o padrão de cubos e o logo SIMESPI em branco.
+- base ciano com o padrão de cubos e o selo SIMESPI 35 anos em branco (v2: substituiu o logo SIMESPI, a pedido; a v1 está em `_versoes_anteriores`).
 
 | Slide | Arquivo | Conteúdo |
 |---|---|---|
