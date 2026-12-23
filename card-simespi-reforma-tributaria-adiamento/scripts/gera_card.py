@@ -20,7 +20,7 @@ img.alpha_composite(cubos(300, 300, 62, 90, lambda x, y: np.clip(1.25 - 1.5 * np
 
 # base ciano arredondada (como no card de site do feed)
 BY = 1130
-g = np.linspace(0, 1, H - BY)[:, None, None]; base = Image.fromarray(np.broadcast_to(np.array(C1) * (1 - g) + np.array(C2) * g, (H - BY, W, 3)).astype(np.uint8))
+g = np.linspace(0, 1, H - BY)[:, None, None]; base = Image.new("RGB", (W, H - BY), "white")
 m = Image.new("L", base.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, W - 1, H - BY + 80), 60, fill=255)
 sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((0, BY - 6, W, H + 80), 60, fill=(0, 15, 25, 120))
 img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18))); img.paste(base, (0, BY), m)
@@ -32,7 +32,10 @@ cn = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(cn).ellipse((-520, 
 img.alpha_composite(cn.filter(ImageFilter.GaussianBlur(16)))
 ImageDraw.Draw(img).ellipse((-520, -580, 520, 290), fill="white")
 L35 = Image.open(f"{G}/card_35.png").convert("RGBA"); L35 = L35.crop(L35.getbbox()); L35 = L35.resize((300, round(L35.height * 300 / L35.width)), Image.LANCZOS)
-img.alpha_composite(L35, (70, 70))
+# centraliza o logo na área branca visível do canto (elipse centro (0,-145), semieixos 520x435, recortada em y>=0)
+yy0, xx0 = np.mgrid[0:300, 0:540]; msk = ((xx0 / 520) ** 2 + ((yy0 + 145) / 435) ** 2) <= 1
+gx, gy = xx0[msk].mean(), yy0[msk].mean()
+img.alpha_composite(L35, (round(gx - L35.width / 2), round(gy - L35.height / 2)))
 
 # tarja + título
 f1 = mont(600, 44); tt = "REFORMA TRIBUTÁRIA"; tw = d.textlength(tt, font=f1)
@@ -69,9 +72,8 @@ for ln in linhas:
 # chamada na base
 fc = mont(700, 40); tc = "VEJA MAIS NA LEGENDA"; wc = d.textlength(tc, font=fc)
 px, py = (W - wc - 110) / 2, BY + (H - BY - 80) / 2
-d.rounded_rectangle((px, py, px + wc + 110, py + 80), 40, fill="white")
-d.text((px + 40, py + 40), tc, font=fc, fill=NAVY, anchor="lm")
-ax = px + wc + 62; d.ellipse((ax - 4, py + 16, ax + 44, py + 64), fill=TARJA)
+d.text((px + 40, py + 40), tc, font=fc, fill=DEEP, anchor="lm")
+ax = px + wc + 62; d.ellipse((ax - 4, py + 16, ax + 44, py + 64), fill=DEEP)
 d.line([(ax + 14, py + 28), (ax + 26, py + 40), (ax + 14, py + 52)], fill="white", width=6, joint="curve")
 
 
