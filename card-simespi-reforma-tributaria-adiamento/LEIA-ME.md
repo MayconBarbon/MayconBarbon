@@ -2,7 +2,7 @@
 
 Card para o feed em 1080 × 1350, no padrão SIMESPI:
 - fundo petróleo/marinho com o padrão de cubos em linha;
-- selo 35 anos em branco;
+- logo 35 anos colorido num canto branco curvo, como nos posts de curso do feed (v2; a v1, com o selo branco, está em `_versoes_anteriores`);
 - tarja azul;
 - título branco extra-negrito, com a data em destaque ciano;
 - ícone de calendário;

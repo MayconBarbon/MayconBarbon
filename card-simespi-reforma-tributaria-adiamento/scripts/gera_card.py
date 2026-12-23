@@ -27,7 +27,12 @@ img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18))); img.paste(base, (0
 d = ImageDraw.Draw(img)
 
 # selo 35 anos
-L = logo_branco(230); img.alpha_composite(L, (80, 78))
+# canto branco curvo com o logo 35 anos colorido (padrão dos posts de curso do feed)
+cn = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(cn).ellipse((-520, -560, 520, 300), fill=(0, 10, 20, 110))
+img.alpha_composite(cn.filter(ImageFilter.GaussianBlur(16)))
+ImageDraw.Draw(img).ellipse((-520, -580, 520, 290), fill="white")
+L35 = Image.open(f"{G}/card_35.png").convert("RGBA"); L35 = L35.crop(L35.getbbox()); L35 = L35.resize((300, round(L35.height * 300 / L35.width)), Image.LANCZOS)
+img.alpha_composite(L35, (70, 70))
 
 # tarja + título
 f1 = mont(600, 44); tt = "REFORMA TRIBUTÁRIA"; tw = d.textlength(tt, font=f1)
