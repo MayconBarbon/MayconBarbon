@@ -12,3 +12,5 @@ O texto segue exatamente a copy enviada:
 > REFORMA TRIBUTÁRIA / Cobrança adiada para 1º de março de 2027 / Decisão está em vigor, mas ainda depende de confirmação pelo Plenário do Supremo Tribunal Federal (STF). / Veja mais na legenda.
 
 Não foi usada foto de banco de imagens. Script: `scripts/gera_card.py` (usa `scripts/helpers.py`).
+
+v4: a seta da chamada aponta para baixo, indicando a legenda.

@@ -74,7 +74,7 @@ fc = mont(700, 40); tc = "VEJA MAIS NA LEGENDA"; wc = d.textlength(tc, font=fc)
 px, py = (W - wc - 110) / 2, BY + (H - BY - 80) / 2
 d.text((px + 40, py + 40), tc, font=fc, fill=DEEP, anchor="lm")
 ax = px + wc + 62; d.ellipse((ax - 4, py + 16, ax + 44, py + 64), fill=DEEP)
-d.line([(ax + 14, py + 28), (ax + 26, py + 40), (ax + 14, py + 52)], fill="white", width=6, joint="curve")
+d.line([(ax + 8, py + 34), (ax + 20, py + 46), (ax + 32, py + 34)], fill="white", width=6, joint="curve")  # seta para baixo (legenda)
 
 
 rgb = img.convert("RGB"); rgb.save(OUT + ".png"); rgb.save(OUT + ".jpg", quality=95)
