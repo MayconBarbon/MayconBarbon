@@ -317,6 +317,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .case-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .case-vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
 .case-wide{grid-template-columns:.8fr 1.2fr}
+.case-ai{grid-template-columns:1fr;gap:28px}
+.case-ai .ai-head{max-width:760px}
+.yt-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.yt{margin:0;min-width:0}
+.yt button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000 center/cover no-repeat}
+.yt button::after{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.yt button::before{content:"";position:absolute;left:50%;top:50%;margin:-14px 0 0 -8px;border-left:24px solid #0d1a2e;border-top:14px solid transparent;border-bottom:14px solid transparent;z-index:1}
+.yt button:focus-visible{outline:3px solid #2cc6b8;outline-offset:3px}
+.yt iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;display:block}
+.yt figcaption{font-size:.78rem;color:var(--ink-muted);margin-top:8px;text-align:center}
+@media (max-width:820px){.yt-grid{grid-template-columns:1fr}}
 .wide-vid{margin:0;min-width:0}
 .wide-vid video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#000;display:block}
 .wide-vid figcaption{font-size:.78rem;color:var(--ink-muted);margin-top:8px;text-align:center}
@@ -602,6 +613,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
           <ul><li>Roteiro e apresentação</li><li>Drone</li><li>Versões para site e Instagram</li></ul>
         </div>
         <figure class="wide-vid"><video src="assets/reels/unio-institucional-v4.mp4" poster="assets/reels/unio-institucional-v4.jpg" controls playsinline preload="none" aria-label="Filme institucional da Unio Imóveis apresentado por Lilian Geraldini, com a equipe, o escritório, imagens aéreas e imóveis"></video><figcaption>Unio Imóveis · filme institucional</figcaption></figure>
+      </div>
+      <div class="case case-ai reveal">
+        <div class="ai-head">
+          <p class="eyebrow">Vídeos com inteligência artificial</p>
+          <h3>Ambientes decorados e em movimento, criados com IA.</h3>
+          <p>Para imobiliárias e empreendimentos, criamos vídeos com ambientes gerados por inteligência artificial: decoração, luz e movimento de câmera para mostrar o potencial do espaço. São visualizações ilustrativas, sempre identificadas como IA.</p>
+        </div>
+        <div class="yt-grid">
+          <figure class="yt"><button type="button" data-yt="3t0g3wET6JU" style="background-image:url(assets/yt/3t0g3wET6JU.webp)" aria-label="Assistir ao vídeo da Imobiliária Menegalli, com ambientes criados por IA"></button><figcaption>Imobiliária Menegalli · ambientes criados com IA</figcaption></figure>
+          <figure class="yt"><button type="button" data-yt="vAZ3AbUa2t0" style="background-image:url(assets/yt/vAZ3AbUa2t0.webp)" aria-label="Assistir ao vídeo de um empreendimento em São Paulo, com ambientes criados por IA"></button><figcaption>Empreendimento em São Paulo · ambientes criados com IA</figcaption></figure>
+        </div>
+        <script>document.querySelectorAll('.yt button').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f);});});</script>
       </div>
       <div class="more reveal">
         <a class="link" href="https://www.instagram.com/video.imoveloficial/" target="_blank" rel="noopener">Ver mais no Instagram @video.imoveloficial →</a>
