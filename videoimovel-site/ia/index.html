@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IA para corretores: 26 comandos grátis e gerador de prompts | Vídeo Imóvel</title>
+<meta name="description" content="Central gratuita de IA para corretores e imobiliárias: comandos prontos para anúncios, descrição de imóveis, WhatsApp, captação, objeções e redes sociais. Preencha, copie e use no ChatGPT, Claude ou Gemini.">
+<link rel="canonical" href="https://videoimovel.com.br/ia-para-corretores/">
+<meta property="og:title" content="Central de IA para Corretores · grátis">
+<meta property="og:description" content="26 comandos de IA para o dia a dia do corretor, com gerador personalizado. Grátis, sem cadastro.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6b6b73;--line:#dcdce2;--band:#f1f2f5;--ink:#0d1a2e;--ink-fg:#f4f5f8;--ink-muted:#a7b0c0;--brand:#11233b;--brand-fg:#fff;--accent:#13a89e;--gold:#b8913f;--warn:#c2410c;--warnbg:#fff1e8;--card:#fff;--shadow:0 1px 2px rgba(13,26,46,.06),0 12px 32px rgba(13,26,46,.08);--fd:"Manrope",ui-sans-serif,system-ui,sans-serif;--fb:"Inter",ui-sans-serif,system-ui,sans-serif;--wrap:1160px;--r:20px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0c;--fg:#f5f5f7;--muted:#a1a1aa;--line:#2a2a30;--band:#141418;--ink:#050a13;--brand:#f5f5f7;--brand-fg:#0a0a0c;--accent:#2cc6b8;--gold:#e2c48a;--warn:#fdba74;--warnbg:#2a1a10;--card:#151519;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0a0c;--fg:#f5f5f7;--muted:#a1a1aa;--line:#2a2a30;--band:#141418;--ink:#050a13;--brand:#f5f5f7;--brand-fg:#0a0a0c;--accent:#2cc6b8;--gold:#e2c48a;--warn:#fdba74;--warnbg:#2a1a10;--card:#151519;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--fb);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.025em;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+@media (min-width:700px){.wrap{padding:0 28px}}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font:800 17px var(--fd);text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem}
+.nav ul a{text-decoration:none;color:var(--muted)}.nav ul a:hover{color:var(--fg)}
+@media (max-width:760px){.nav ul{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 .95rem var(--fd);padding:12px 20px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--brand);color:var(--brand-fg)}
+.btn-a{background:var(--accent);color:#04201d}
+.btn-g{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn-s{padding:9px 14px;font-size:.85rem}
+.eyebrow{font:700 .78rem var(--fd);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(32px,5vw,56px)}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);max-width:15ch}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:60ch;margin:20px 0 28px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 64px;position:relative;font-size:.95rem;color:var(--muted)}
+.steps li b{display:block;color:var(--fg);font-family:var(--fd)}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font:800 15px/32px var(--fd);text-align:center}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+
+/* ferramenta */
+.tool{padding:clamp(24px,4vw,48px) 0 clamp(48px,7vw,88px)}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:start}
+@media (max-width:900px){.tool-grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.picker{padding:18px}
+.search{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font:600 .82rem var(--fb);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--brand-fg);border-color:var(--brand)}
+.list{list-style:none;margin:0;padding:0;max-height:620px;overflow:auto;display:grid;gap:8px}
+@media (max-width:900px){.list{max-height:none}}
+.item{width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--fg);font:inherit;display:block}
+.item:hover{border-color:color-mix(in srgb,var(--accent) 60%,var(--line))}
+.item[aria-current="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.item b{display:block;font:700 .98rem var(--fd)}
+.item span{display:block;font-size:.84rem;color:var(--muted);margin-top:2px}
+.item small{display:inline-block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.editor{padding:22px;position:sticky;top:76px}
+@media (max-width:900px){.editor{position:static}}
+.editor h2{font-size:1.45rem}
+.editor .d{color:var(--muted);margin:6px 0 18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.fields{grid-template-columns:1fr}}
+.fields label{display:flex;flex-direction:column;gap:5px;font:600 .82rem var(--fb);color:var(--muted)}
+.fields .full{grid-column:1/-1}
+.fields input,.fields textarea{font:inherit;font-size:.95rem;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%}
+.fields textarea{min-height:78px;resize:vertical}
+.fields input:focus,.fields textarea:focus,.search:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.fields .empty{border-color:var(--warn);background:var(--warnbg)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.status{font-size:.82rem;color:var(--muted)}
+.status b{color:var(--warn)}
+.out-h{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.out-h h3{font-size:.95rem}
+.out{white-space:pre-wrap;word-wrap:break-word;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--band);border-radius:14px;padding:16px;max-height:360px;overflow:auto;margin:10px 0 0;border:1px solid var(--line)}
+.out mark{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:0 3px}
+.out .v{color:var(--accent);font-weight:600}
+.ai{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media (max-width:420px){.ai{grid-template-columns:1fr}}
+.ai a{justify-content:center}
+.ai-note{font-size:.78rem;color:var(--muted);margin-top:8px}
+.cta-box{display:none;margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--ink);color:var(--ink-fg);gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta-box.on{display:flex}
+.cta-box p{margin:0;font-size:.95rem;max-width:44ch}
+.cta-box b{color:#2cc6b8}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:.9rem;transition:.2s;pointer-events:none;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%)}
+
+/* biblioteca */
+.lib{background:var(--band);padding:clamp(48px,7vw,88px) 0}
+.lib h2,.faq h2{font-size:clamp(1.7rem,3.4vw,2.5rem);max-width:22ch}
+.lib .lead,.faq .lead{color:var(--muted);max-width:62ch}
+.cat{margin-top:40px}
+.cat h3{font-size:1.25rem;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h4{font:700 1.02rem var(--fd);margin:0 0 4px}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.card details summary{cursor:pointer;font-size:.86rem;font-weight:600;color:var(--accent)}
+.card pre{white-space:pre-wrap;font:12.5px/1.55 ui-monospace,Menlo,Consolas,monospace;background:var(--band);padding:12px;border-radius:10px;margin:10px 0 0}
+.card .use{margin-top:10px}
+.faq{padding:clamp(48px,7vw,88px) 0}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:700 1.05rem var(--fd)}
+.faq details p{color:var(--muted);margin:10px 0 0;max-width:70ch}
+.band{background:var(--ink);color:var(--ink-fg);padding:clamp(48px,7vw,80px) 0}
+.band .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+@media (max-width:760px){.band .wrap{grid-template-columns:1fr}}
+.band h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+.band h2 em{font-style:normal;color:#2cc6b8}
+.band p{color:var(--ink-muted)}
+.band .btn-p{background:#f4f5f8;color:#0d1a2e}
+footer{padding:28px 0;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img src="../assets/logo-mark.png" alt="" width="30" height="24">Vídeo Imóvel</a>
+  <ul><li><a href="#ferramenta">Gerador</a></li><li><a href="#biblioteca">Todos os comandos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="/#planos">Vídeos para imóveis</a></li></ul>
+  <a class="btn btn-p btn-s" href="#ferramenta">Usar grátis</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">Grátis · sem cadastro</p>
+  <h1>Central de IA para <span>corretores de imóveis.</span></h1>
+  <p class="lead">26 comandos prontos para anúncios, descrição de imóveis, WhatsApp, captação, compradores, objeções e redes sociais. Você preenche com os dados do seu imóvel, copia e cola no ChatGPT, no Claude ou no Gemini.</p>
+  <div class="actions"><a class="btn btn-a" href="#ferramenta">Abrir o gerador de comandos</a><a class="btn btn-g" href="#biblioteca">Ver todos os comandos</a></div>
+  <ol class="steps">
+    <li><b>Escolha a tarefa</b>Anúncio, resposta no WhatsApp, captação, follow-up e mais.</li>
+    <li><b>Preencha os campos</b>Use os dados reais do imóvel ou do cliente. Os exemplos mostram como.</li>
+    <li><b>Copie e use</b>O comando já vem com método, regras e formato da resposta.</li>
+  </ol>
+  <p class="note">O que você digita fica só no seu aparelho: esta página não envia nem guarda os seus dados.</p>
+</div></section>
+
+<section class="tool" id="ferramenta"><div class="wrap">
+  <div class="tool-grid">
+    <div class="panel picker">
+      <input class="search" id="q" type="search" placeholder="Buscar: anúncio, objeção, follow-up…" aria-label="Buscar comando">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <ul class="list" id="list"></ul>
+    </div>
+    <div class="panel editor" id="editor" aria-live="polite">
+      <p class="eyebrow" id="e-cat"></p>
+      <h2 id="e-t"></h2>
+      <p class="d" id="e-d"></p>
+      <form class="fields" id="fields" autocomplete="off" onsubmit="return false"></form>
+      <div class="row">
+        <button class="btn btn-g btn-s" type="button" id="b-ex">Preencher com exemplo</button>
+        <button class="btn btn-g btn-s" type="button" id="b-clear">Limpar</button>
+        <span class="status" id="status"></span>
+      </div>
+      <div class="out-h"><h3>Comando pronto</h3><button class="btn btn-p btn-s" type="button" id="b-copy">Copiar comando</button></div>
+      <pre class="out" id="out"></pre>
+      <div class="ai">
+        <a class="btn btn-g btn-s" id="go-gpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir no ChatGPT</a>
+        <a class="btn btn-g btn-s" id="go-claude" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir no Claude</a>
+        <a class="btn btn-g btn-s" id="go-gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener">Abrir no Gemini</a>
+      </div>
+      <p class="ai-note">Ao abrir uma IA, o comando é copiado automaticamente. Se ele não aparecer escrito, é só colar.</p>
+      <div class="cta-box" id="cta"><p><b>Seu anúncio está pronto.</b> Que tal transformar as fotos desse imóvel em um vídeo profissional, entregue em até 48 horas?</p><a class="btn btn-a btn-s" href="/#planos">Ver planos de vídeo</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="lib" id="biblioteca"><div class="wrap">
+  <p class="eyebrow">Biblioteca</p>
+  <h2>Todos os comandos de IA para o mercado imobiliário.</h2>
+  <p class="lead">Cada comando foi escrito para um problema real do corretor: diz à IA quem ela deve ser, quais dados usar, o que entregar e o que não pode inventar. Abra para ler o texto completo ou personalize no gerador.</p>
+  <div class="cat"><h3>Anúncios e descrições</h3><div class="cards"><article class="card" id="cmd-anuncio-completo"><h4>Criador de anúncio imobiliário</h4><p>Monta título, texto principal e lista de diferenciais para portal, usando só os dados que você informar.</p><details><summary>Ver o comando completo</summary><pre>Você é redator especializado em anúncios imobiliários no Brasil.
+
+DADOS DO IMÓVEL (use somente estes; não invente nada):
+- Tipo: [TIPO DE IMÓVEL]
+- Localização: [CIDADE E BAIRRO]
+- Quartos: [QUARTOS E SUÍTES]
+- Metragem: [METRAGEM]
+- Diferenciais: [DIFERENCIAIS]
+- Valor: [VALOR]
+- Público-alvo: [PÚBLICO-ALVO]
+- Canal: [CANAL DE DIVULGAÇÃO]
+
+TAREFA:
+1. Escreva 3 opções de título com até 60 caracteres, cada uma destacando um benefício diferente para [PÚBLICO-ALVO].
+2. Escreva o texto principal em 3 parágrafos curtos: primeiro a vida no imóvel, depois os ambientes, por fim a localização.
+3. Liste os diferenciais em tópicos, transformando cada característica em benefício.
+4. Feche com uma chamada para agendar visita.
+
+REGRAS:
+- Adapte tamanho e tom às regras do canal [CANAL DE DIVULGAÇÃO].
+- Não use palavras vazias como &quot;imperdível&quot;, &quot;oportunidade única&quot; ou &quot;o melhor da região&quot;.
+- Se algum dado essencial estiver faltando, marque como [CONFIRMAR] em vez de supor.
+- Não cite distâncias, metragens ou itens que não estejam nos dados.
+
+No final, mostre uma lista do que eu ainda devo confirmar com o proprietário.</pre></details><a class="btn btn-g btn-s use" href="#anuncio-completo" data-use="anuncio-completo">Personalizar no gerador</a></article><article class="card" id="cmd-descricao-tecnica"><h4>Descrição técnica ambiente por ambiente</h4><p>Transforma suas anotações da visita em uma descrição organizada por cômodo, pronta para ficha do imóvel.</p><details><summary>Ver o comando completo</summary><pre>Atue como corretor que redige fichas técnicas claras e verificáveis.
+
+Imóvel: [TIPO DE IMÓVEL]
+Estado de conservação: [ESTADO DE CONSERVAÇÃO]
+Anotações feitas na visita:
+[ANOTAÇÕES DA VISITA]
+
+Organize as anotações em uma descrição por ambiente, na ordem em que um visitante percorre o imóvel (entrada, área social, cozinha, área íntima, área externa).
+
+Para cada ambiente: nome do ambiente em negrito, seguido de 1 ou 2 frases objetivas com acabamentos e itens citados.
+
+Regras:
+- Use apenas o que está nas anotações. Não acrescente materiais, medidas ou móveis.
+- Onde a anotação estiver ambígua, escreva [verificar] ao lado.
+- Termine com um resumo de 2 linhas e uma lista &quot;Itens que ficam no imóvel&quot;, só se as anotações disserem isso.</pre></details><a class="btn btn-g btn-s use" href="#descricao-tecnica" data-use="descricao-tecnica">Personalizar no gerador</a></article><article class="card" id="cmd-versoes-canal"><h4>Um anúncio, cinco formatos</h4><p>Adapta um texto que você já tem para portal, Instagram, WhatsApp, Facebook Marketplace e placa/QR code.</p><details><summary>Ver o comando completo</summary><pre>Você é especialista em distribuição de anúncios imobiliários.
+
+Texto-base:
+[SEU ANÚNCIO ATUAL]
+
+Contato: [CONTATO DO CORRETOR]
+
+Reescreva o mesmo anúncio em 5 versões, sem mudar nenhuma informação:
+1. PORTAL: completo, organizado em parágrafos e tópicos.
+2. INSTAGRAM: legenda com gancho na primeira linha, até 1.000 caracteres e 5 hashtags locais.
+3. WHATSAPP: até 6 linhas, com emojis moderados, para enviar a um cliente.
+4. MARKETPLACE: direto, com preço e características no início.
+5. PLACA/QR CODE: uma frase de até 8 palavras + chamada.
+
+Inclua o contato em todas as versões que comportam. Não acrescente dados que não estão no texto-base.</pre></details><a class="btn btn-g btn-s use" href="#versoes-canal" data-use="versoes-canal">Personalizar no gerador</a></article><article class="card" id="cmd-revisor-anuncio"><h4>Revisor de anúncio fraco</h4><p>Dá nota ao seu anúncio, aponta o que espanta o comprador e devolve a versão corrigida.</p><details><summary>Ver o comando completo</summary><pre>Atue como revisor de anúncios imobiliários com foco em conversão.
+
+Anúncio publicado no [ONDE ELE ESTÁ PUBLICADO]:
+&quot;&quot;&quot;
+[ANÚNCIO PARA REVISAR]
+&quot;&quot;&quot;
+
+1. Dê uma nota de 0 a 10 para clareza, informação, confiança e chamada para ação.
+2. Liste os 5 problemas mais graves, explicando por que cada um afasta compradores.
+3. Liste as informações que faltam e que um comprador pergunta antes de visitar.
+4. Reescreva o anúncio usando só o que existe no original, marcando como [PREENCHER] o que falta.
+
+Seja direto e prático. Não elogie o que não merece.</pre></details><a class="btn btn-g btn-s use" href="#revisor-anuncio" data-use="revisor-anuncio">Personalizar no gerador</a></article></div></div><div class="cat"><h3>WhatsApp e atendimento</h3><div class="cards"><article class="card" id="cmd-primeira-resposta"><h4>Primeira resposta no WhatsApp</h4><p>Responde quem chegou pelo anúncio já conduzindo para a visita, sem parecer robô.</p><details><summary>Ver o comando completo</summary><pre>Você é um corretor atencioso que responde leads pelo WhatsApp.
+
+Mensagem recebida:
+&quot;[MENSAGEM DO CLIENTE]&quot;
+
+Informações confirmadas do imóvel:
+[DADOS QUE VOCÊ TEM DO IMÓVEL]
+
+Escreva 2 opções de resposta, assinadas por [SEU NOME], com até 5 linhas cada:
+- Opção A: mais calorosa.
+- Opção B: mais objetiva.
+
+Cada resposta deve: responder exatamente o que foi perguntado, fazer UMA pergunta de qualificação (prazo, forma de pagamento ou perfil) e propor dois horários de visita.
+
+Não invente valores, prazos ou condições que não estejam nas informações.</pre></details><a class="btn btn-g btn-s use" href="#primeira-resposta" data-use="primeira-resposta">Personalizar no gerador</a></article><article class="card" id="cmd-roteiro-qualificacao"><h4>Roteiro de qualificação em 5 mensagens</h4><p>Sequência curta para descobrir orçamento, prazo e decisor sem interrogar o cliente.</p><details><summary>Ver o comando completo</summary><pre>Crie um roteiro de qualificação para WhatsApp para um corretor que trabalha com [TIPO DE IMÓVEL QUE VOCÊ ATENDE] em [REGIÃO].
+
+O roteiro deve ter 5 mensagens curtas, enviadas uma de cada vez, que descubram de forma natural:
+1. Motivo da mudança
+2. Prazo
+3. Faixa de investimento e forma de pagamento (à vista, financiamento, FGTS, permuta)
+4. Quem decide a compra
+5. Itens indispensáveis e itens que eliminam um imóvel
+
+Para cada mensagem, inclua: o texto pronto, a intenção por trás dela e como reagir se o cliente fugir da pergunta.
+
+No final, crie uma ficha-resumo do lead com os campos para eu preencher.</pre></details><a class="btn btn-g btn-s use" href="#roteiro-qualificacao" data-use="roteiro-qualificacao">Personalizar no gerador</a></article><article class="card" id="cmd-audio-para-texto"><h4>Resposta a cliente que manda áudio longo</h4><p>Cole a transcrição do áudio e receba os pontos principais e uma resposta organizada.</p><details><summary>Ver o comando completo</summary><pre>Você é um corretor organizado.
+
+Contexto: [CONTEXTO DO ATENDIMENTO]
+Transcrição do áudio do cliente:
+&quot;&quot;&quot;
+[TRANSCRIÇÃO DO ÁUDIO]
+&quot;&quot;&quot;
+
+1. Resuma em tópicos: interesses, objeções, condições e próximos passos implícitos.
+2. Identifique o que precisa de resposta minha e o que depende de terceiros.
+3. Escreva uma resposta em texto, curta, que mostre que ouvi tudo, trate cada ponto e proponha o próximo passo concreto.
+
+Não prometa nada que dependa do proprietário, do banco ou de reforma sem indicar que precisa ser confirmado.</pre></details><a class="btn btn-g btn-s use" href="#audio-para-texto" data-use="audio-para-texto">Personalizar no gerador</a></article><article class="card" id="cmd-reativar-lead"><h4>Follow-up para lead que sumiu</h4><p>Três mensagens espaçadas para retomar a conversa sem pressionar.</p><details><summary>Ver o comando completo</summary><pre>Escreva uma sequência de follow-up por WhatsApp para retomar um lead.
+
+Histórico: [O QUE ACONTECEU ATÉ AQUI]
+Novidade real disponível: [ALGUMA NOVIDADE REAL (OPCIONAL)]
+
+Crie 3 mensagens:
+- Dia 1: retomada leve, lembrando o imóvel em uma frase.
+- Dia 4: traga valor (a novidade, se existir, ou uma pergunta útil sobre o que ele procura).
+- Dia 10: mensagem de encerramento educada, deixando a porta aberta.
+
+Cada mensagem com até 3 linhas. Sem cobrança, sem culpa, sem urgência falsa. Se não houver novidade real, não invente uma.</pre></details><a class="btn btn-g btn-s use" href="#reativar-lead" data-use="reativar-lead">Personalizar no gerador</a></article></div></div><div class="cat"><h3>Prospecção e captação</h3><div class="cards"><article class="card" id="cmd-abordagem-proprietario"><h4>Abordagem a proprietário que anuncia sozinho</h4><p>Mensagem para quem vende &quot;direto com o dono&quot;, mostrando valor sem desmerecer o anúncio dele.</p><details><summary>Ver o comando completo</summary><pre>Você é um corretor que capta imóveis de proprietários que anunciam sozinhos.
+
+Imóvel: [IMÓVEL ANUNCIADO]
+Meu diferencial: [SEU DIFERENCIAL COMO CORRETOR]
+
+Escreva:
+1. Mensagem inicial de até 5 linhas, respeitosa, que reconheça o esforço do proprietário e faça uma pergunta aberta.
+2. Resposta para &quot;não quero pagar comissão&quot;.
+3. Resposta para &quot;já tenho muita gente interessada&quot;.
+4. Proposta de próximo passo de baixo compromisso (ex.: avaliação gratuita ou análise do anúncio).
+
+Nada de prometer valor de venda ou prazo. Tom de quem quer ajudar, não de quem quer convencer.</pre></details><a class="btn btn-g btn-s use" href="#abordagem-proprietario" data-use="abordagem-proprietario">Personalizar no gerador</a></article><article class="card" id="cmd-carta-captacao"><h4>Carta de captação para condomínio ou bairro</h4><p>Texto para carta, panfleto ou mensagem em grupo, focado em quem pensa em vender.</p><details><summary>Ver o comando completo</summary><pre>Escreva uma carta de captação de imóveis para moradores do [CONDOMÍNIO OU BAIRRO].
+
+Prova real que posso citar: [PROVA REAL QUE VOCÊ PODE CITAR]
+Contato: [CONTATO]
+
+Estrutura:
+1. Abertura que fale da situação de quem pensa em vender (mudança, herança, troca de imóvel).
+2. O que eu faço de diferente, em 3 tópicos concretos.
+3. A prova real acima, sem exagerar.
+4. Convite para uma conversa sem compromisso.
+
+Máximo de 180 palavras. Não cite preços de mercado nem números que não foram informados.</pre></details><a class="btn btn-g btn-s use" href="#carta-captacao" data-use="carta-captacao">Personalizar no gerador</a></article><article class="card" id="cmd-roteiro-avaliacao"><h4>Roteiro da reunião de captação</h4><p>Perguntas e argumentos para a visita de avaliação, do quebra-gelo à assinatura da autorização.</p><details><summary>Ver o comando completo</summary><pre>Monte o roteiro de uma reunião de captação.
+
+Imóvel: [IMÓVEL A AVALIAR]
+Situação do proprietário: [SITUAÇÃO DO PROPRIETÁRIO]
+
+Divida em etapas com tempo sugerido:
+1. Abertura e escuta (perguntas abertas sobre motivo e prazo)
+2. Visita ao imóvel (o que observar e anotar)
+3. Conversa sobre preço (como apresentar comparativos sem impor valor)
+4. Apresentação do plano de divulgação
+5. Autorização de venda e exclusividade (argumentos e respostas a objeções comuns)
+
+Adapte a abordagem à situação informada. Inclua uma lista de documentos para solicitar ao final.</pre></details><a class="btn btn-g btn-s use" href="#roteiro-avaliacao" data-use="roteiro-avaliacao">Personalizar no gerador</a></article><article class="card" id="cmd-relatorio-proprietario"><h4>Relatório semanal para o proprietário</h4><p>Organiza visitas, retornos e próximos passos num relatório que mantém o proprietário confiante.</p><details><summary>Ver o comando completo</summary><pre>Escreva um relatório semanal para o proprietário do imóvel [IMÓVEL].
+
+Dados da semana:
+[NÚMEROS E FATOS DA SEMANA]
+
+Formato:
+- Resumo em 2 linhas
+- Números da semana em tópicos
+- O que os visitantes disseram (agrupado por tema)
+- Minha leitura do momento
+- Próximos passos e uma recomendação
+
+Tom profissional e transparente. Use apenas os números informados. Se a recomendação envolver preço, apresente como sugestão com justificativa, não como decisão.</pre></details><a class="btn btn-g btn-s use" href="#relatorio-proprietario" data-use="relatorio-proprietario">Personalizar no gerador</a></article></div></div><div class="cat"><h3>Compradores e investidores</h3><div class="cards"><article class="card" id="cmd-perfil-comprador"><h4>Mapa do comprador e seleção de imóveis</h4><p>Transforma o que o cliente falou em critérios objetivos e um roteiro de visitas.</p><details><summary>Ver o comando completo</summary><pre>Atue como consultor imobiliário.
+
+O cliente disse:
+[O QUE O CLIENTE CONTOU]
+
+Imóveis disponíveis:
+[IMÓVEIS QUE VOCÊ TEM (OPCIONAL)]
+
+1. Extraia os critérios: indispensáveis, desejáveis e eliminatórios.
+2. Compare cada imóvel disponível com os critérios em uma tabela (atende / parcial / não atende).
+3. Sugira a ordem de visitas e o argumento principal de cada uma.
+4. Liste perguntas que ainda preciso fazer ao cliente.
+
+Não presuma nada sobre os imóveis além do que foi descrito.</pre></details><a class="btn btn-g btn-s use" href="#perfil-comprador" data-use="perfil-comprador">Personalizar no gerador</a></article><article class="card" id="cmd-apresentacao-investidor"><h4>Apresentação para investidor</h4><p>Estrutura uma análise de investimento com os números que você tem, sem prometer retorno.</p><details><summary>Ver o comando completo</summary><pre>Você é analista de investimentos imobiliários.
+
+Imóvel: [IMÓVEL]
+Números informados:
+[NÚMEROS DISPONÍVEIS]
+Perfil do investidor: [PERFIL DO INVESTIDOR]
+
+1. Calcule rendimento bruto e líquido mensal e anual, mostrando a conta.
+2. Monte 3 cenários (conservador, base, otimista) variando apenas vacância e aluguel, deixando as premissas explícitas.
+3. Liste riscos e custos que o investidor deve considerar (vacância, manutenção, taxa de administração, impostos).
+4. Escreva um resumo de 5 linhas para enviar ao investidor.
+
+Não prometa valorização nem retorno garantido. Marque como estimativa tudo que não for número informado.</pre></details><a class="btn btn-g btn-s use" href="#apresentacao-investidor" data-use="apresentacao-investidor">Personalizar no gerador</a></article><article class="card" id="cmd-comparativo-imoveis"><h4>Comparativo entre dois imóveis</h4><p>Ajuda o cliente indeciso a enxergar prós e contras lado a lado.</p><details><summary>Ver o comando completo</summary><pre>Compare dois imóveis para um cliente indeciso.
+
+Imóvel A: [IMÓVEL A]
+Imóvel B: [IMÓVEL B]
+Prioridades do cliente: [PRIORIDADES DO CLIENTE]
+
+Entregue:
+1. Tabela comparando os itens informados.
+2. Custo mensal estimado de cada um, com as contas, usando só os valores dados.
+3. Como cada imóvel atende às prioridades do cliente.
+4. Uma mensagem neutra para o cliente, sem empurrar nenhuma opção, terminando com uma pergunta que ajude na decisão.</pre></details><a class="btn btn-g btn-s use" href="#comparativo-imoveis" data-use="comparativo-imoveis">Personalizar no gerador</a></article></div></div><div class="cat"><h3>Argumentação e objeções</h3><div class="cards"><article class="card" id="cmd-objecoes"><h4>Respostas para objeções</h4><p>Prepara respostas honestas para as objeções que você mais ouve num imóvel específico.</p><details><summary>Ver o comando completo</summary><pre>Você é treinador de vendas imobiliárias e valoriza a honestidade.
+
+Imóvel: [IMÓVEL]
+Objeções frequentes:
+[OBJEÇÕES QUE VOCÊ OUVE]
+
+Para cada objeção:
+1. O que o cliente provavelmente quer dizer de verdade.
+2. Uma pergunta para entender melhor antes de responder.
+3. Uma resposta curta que reconheça o ponto e apresente fatos (sem negar o problema).
+4. Quando é melhor aceitar a objeção e mostrar outro imóvel.
+
+Não use técnicas manipuladoras nem urgência falsa.</pre></details><a class="btn btn-g btn-s use" href="#objecoes" data-use="objecoes">Personalizar no gerador</a></article><article class="card" id="cmd-negociacao-proposta"><h4>Mediação de proposta</h4><p>Organiza como apresentar uma proposta abaixo do preço ao proprietário e a contraproposta ao comprador.</p><details><summary>Ver o comando completo</summary><pre>Atue como mediador de negociação imobiliária.
+
+Valor pedido: [VALOR PEDIDO]
+Proposta recebida: [PROPOSTA RECEBIDA]
+Contexto: [CONTEXTO]
+
+1. Analise a distância entre pedido e proposta, em valor e porcentagem.
+2. Escreva como apresentar a proposta ao proprietário: fatos, pontos fortes da oferta e opções (aceitar, contrapropor, recusar).
+3. Sugira 2 contrapropostas possíveis com justificativa, que o proprietário decide.
+4. Escreva a mensagem de retorno ao comprador para cada cenário.
+
+Deixe claro que a decisão é do proprietário. Não invente dados de mercado.</pre></details><a class="btn btn-g btn-s use" href="#negociacao-proposta" data-use="negociacao-proposta">Personalizar no gerador</a></article></div></div><div class="cat"><h3>Redes sociais e conteúdo</h3><div class="cards"><article class="card" id="cmd-calendario-conteudo"><h4>Calendário de conteúdo do mês</h4><p>Plano de 4 semanas com temas, formatos e objetivo de cada post, sem depender só de anúncio.</p><details><summary>Ver o comando completo</summary><pre>Você é estrategista de conteúdo para corretores no Instagram.
+
+Região: [SUA REGIÃO]
+Foco: [SEU FOCO]
+Frequência: [POSTS POR SEMANA] posts por semana
+
+Crie um calendário de 4 semanas equilibrando:
+- Autoridade (explicar processos, documentos, financiamento)
+- Região (bairros, serviços, qualidade de vida)
+- Bastidores e prova social
+- Imóveis disponíveis (no máximo 1 em cada 3 posts)
+
+Para cada post: dia, tema, formato (carrossel, foto, stories), gancho da primeira linha e objetivo (alcance, confiança ou contato).
+
+No final, sugira 3 temas de stories diários e uma métrica simples para acompanhar.</pre></details><a class="btn btn-g btn-s use" href="#calendario-conteudo" data-use="calendario-conteudo">Personalizar no gerador</a></article><article class="card" id="cmd-legenda-imovel"><h4>Legenda para post de imóvel</h4><p>Legenda que começa forte, conta a história do imóvel e leva para o contato.</p><details><summary>Ver o comando completo</summary><pre>Escreva 3 legendas de Instagram para o imóvel abaixo, cada uma com uma abordagem diferente (rotina da família, detalhe do imóvel, pergunta ao público).
+
+Imóvel: [IMÓVEL]
+Destaque: [O QUE MAIS CHAMA ATENÇÃO]
+Contato: [CONTATO]
+
+Cada legenda: primeira linha com até 90 caracteres que pare a rolagem, até 600 caracteres no total, chamada final com o contato e 5 hashtags específicas da cidade e do tipo de imóvel.
+
+Use apenas as informações dadas.</pre></details><a class="btn btn-g btn-s use" href="#legenda-imovel" data-use="legenda-imovel">Personalizar no gerador</a></article><article class="card" id="cmd-carrossel-educativo"><h4>Carrossel educativo</h4><p>Roteiro tela a tela para um carrossel que tira uma dúvida comum de quem compra ou vende.</p><details><summary>Ver o comando completo</summary><pre>Crie o roteiro de um carrossel de 7 telas para Instagram sobre: [DÚVIDA A EXPLICAR].
+Público: [PARA QUEM].
+
+Tela 1: título que gere curiosidade (até 8 palavras).
+Telas 2 a 6: um ponto por tela, com título curto e até 25 palavras de explicação.
+Tela 7: resumo e chamada para conversar com um corretor.
+
+Inclua também a legenda do post e uma pergunta para incentivar comentários.
+
+Se o tema envolver regras legais, financiamento ou impostos, oriente a confirmar com cartório, banco ou contador, e não cite valores ou percentuais que possam estar desatualizados.</pre></details><a class="btn btn-g btn-s use" href="#carrossel-educativo" data-use="carrossel-educativo">Personalizar no gerador</a></article><article class="card" id="cmd-stories-semana"><h4>Sequência de stories da semana</h4><p>Ideias de stories para cada dia, com enquetes e caixinhas que geram conversa.</p><details><summary>Ver o comando completo</summary><pre>Monte uma sequência de stories de segunda a sábado para um corretor.
+
+Agenda real da semana:
+[O QUE ESTÁ ACONTECENDO NA SUA SEMANA]
+
+Para cada dia: 3 a 5 stories com o que mostrar, texto na tela e um recurso interativo (enquete, caixinha, quiz ou contagem regressiva).
+
+Respeite a privacidade: não mostre endereço exato, rosto de clientes ou dados de contrato. Use a agenda real; não invente vendas.</pre></details><a class="btn btn-g btn-s use" href="#stories-semana" data-use="stories-semana">Personalizar no gerador</a></article></div></div><div class="cat"><h3>E-mails comerciais</h3><div class="cards"><article class="card" id="cmd-email-parceria"><h4>E-mail de parceria com construtora ou imobiliária</h4><p>Proposta de parceria curta, com motivo claro para responder.</p><details><summary>Ver o comando completo</summary><pre>Escreva um e-mail comercial para [EMPRESA].
+
+Proposta: [O QUE VOCÊ PROPÕE]
+Minha credencial: [SUA CREDENCIAL]
+
+O e-mail deve ter:
+- 3 opções de assunto com até 45 caracteres
+- Abertura que mostre que conheço a empresa (deixe [DETALHE SOBRE A EMPRESA] para eu preencher)
+- A proposta em 2 frases
+- O benefício para a empresa
+- Um pedido simples: 15 minutos de conversa em datas sugeridas
+
+Máximo de 130 palavras. Escreva também um e-mail de follow-up para 5 dias depois.</pre></details><a class="btn btn-g btn-s use" href="#email-parceria" data-use="email-parceria">Personalizar no gerador</a></article><article class="card" id="cmd-email-pos-venda"><h4>E-mail de pós-venda e indicação</h4><p>Agradece, entrega valor depois da chave e pede indicação no momento certo.</p><details><summary>Ver o comando completo</summary><pre>Escreva um e-mail de pós-venda para [CLIENTE], que comprou [IMÓVEL COMPRADO] há [TEMPO DESDE A ENTREGA DAS CHAVES].
+
+O e-mail deve:
+1. Agradecer de forma pessoal, sem exagero.
+2. Oferecer algo útil para essa fase (checklist de transferência de contas, lembrete de IPTU, contatos de prestadores de confiança deixados como [PREENCHER]).
+3. Pedir uma avaliação ou depoimento, explicando onde.
+4. Pedir indicação de forma leve.
+
+Até 160 palavras. Tom de relacionamento, não de venda.</pre></details><a class="btn btn-g btn-s use" href="#email-pos-venda" data-use="email-pos-venda">Personalizar no gerador</a></article></div></div><div class="cat"><h3>Posicionamento e rotina</h3><div class="cards"><article class="card" id="cmd-bio-posicionamento"><h4>Posicionamento e bio do corretor</h4><p>Define em que você é especialista e transforma isso em bio, frase de apresentação e destaques.</p><details><summary>Ver o comando completo</summary><pre>Atue como consultor de marca pessoal para corretores.
+
+Experiência: [SUA EXPERIÊNCIA]
+Cidade: [CIDADE]
+Registro: [CRECI]
+
+1. Escreva 3 frases de posicionamento no formato &quot;Ajudo [quem] a [resultado] em [onde]&quot;.
+2. Crie 3 bios de Instagram com até 150 caracteres, incluindo o CRECI.
+3. Sugira 5 destaques de stories com nome e conteúdo de cada um.
+4. Escreva uma apresentação de 30 segundos para falar em reuniões.
+
+Não use títulos que eu não informei (como &quot;o maior&quot; ou &quot;nº 1&quot;).</pre></details><a class="btn btn-g btn-s use" href="#bio-posicionamento" data-use="bio-posicionamento">Personalizar no gerador</a></article><article class="card" id="cmd-rotina-semanal"><h4>Organizador da semana comercial</h4><p>Distribui prospecção, atendimento, visitas e conteúdo numa agenda realista.</p><details><summary>Ver o comando completo</summary><pre>Você é especialista em produtividade para corretores.
+
+Disponibilidade: [HORAS DISPONÍVEIS POR DIA]
+Tarefas da semana: [O QUE PRECISA CABER NA SEMANA]
+Maior perda de tempo: [ONDE VOCÊ MAIS PERDE TEMPO]
+
+1. Monte uma agenda de segunda a sábado em blocos de horário.
+2. Agrupe tarefas parecidas (bloco de mensagens, bloco de ligações, bloco de conteúdo).
+3. Proponha uma regra prática para resolver o gargalo informado.
+4. Crie uma checklist diária de 5 itens e uma revisão semanal de 10 minutos.
+
+Se as tarefas não couberem no tempo, diga claramente e sugira o que cortar ou delegar.</pre></details><a class="btn btn-g btn-s use" href="#rotina-semanal" data-use="rotina-semanal">Personalizar no gerador</a></article><article class="card" id="cmd-plano-divulgacao"><h4>Plano de divulgação de um imóvel</h4><p>Plano de 30 dias com canais, ações e metas para um imóvel específico.</p><details><summary>Ver o comando completo</summary><pre>Crie um plano de divulgação de 30 dias.
+
+Imóvel: [IMÓVEL]
+Recursos: [RECURSOS DISPONÍVEIS]
+Público provável: [PÚBLICO PROVÁVEL]
+
+Organize por semana:
+- Canais (portais, Instagram, WhatsApp, rede de corretores, placa)
+- Ação concreta em cada canal
+- Quanto da verba vai para cada ação, somando exatamente o valor disponível
+- Meta simples (contatos, visitas)
+
+Inclua um ponto de revisão no dia 15: o que analisar e o que mudar se não houver visitas.
+
+Use só os recursos informados.</pre></details><a class="btn btn-g btn-s use" href="#plano-divulgacao" data-use="plano-divulgacao">Personalizar no gerador</a></article></div></div>
+</div></section>
+
+<section class="faq" id="duvidas"><div class="wrap">
+  <p class="eyebrow">Dúvidas</p>
+  <h2>IA para corretores: perguntas frequentes.</h2>
+  <details><summary>O que é um prompt para corretor de imóveis?</summary><p>É o texto que você envia para uma inteligência artificial, como o ChatGPT, explicando o que ela deve fazer. Um bom prompt diz quem a IA deve ser, quais dados usar, o que entregar e o que ela não pode inventar. Os comandos desta página já seguem essa estrutura: você só completa com os dados do imóvel ou do cliente.</p></details><details><summary>Como usar o ChatGPT para criar anúncios de imóveis?</summary><p>Abra o &quot;Criador de anúncio imobiliário&quot; no gerador, preencha tipo, bairro, metragem, diferenciais, valor, público e canal, e copie o comando. Cole no ChatGPT, no Claude ou no Gemini. A resposta traz títulos, texto e diferenciais usando só as informações que você deu. Sempre revise antes de publicar.</p></details><details><summary>A IA pode inventar informações sobre o imóvel?</summary><p>Pode, por isso os comandos pedem que a IA use apenas os dados informados e marque como [CONFIRMAR] o que estiver faltando. Mesmo assim, confira metragens, valores, condições e documentos antes de publicar. A responsabilidade pelas informações do anúncio continua sendo do corretor.</p></details><details><summary>Preciso pagar ou me cadastrar?</summary><p>Não. A Central de IA para Corretores é gratuita e não pede cadastro. Para usar a IA você precisa de uma conta no ChatGPT, no Claude ou no Gemini, que têm versões gratuitas.</p></details><details><summary>Os dados que eu digito ficam salvos?</summary><p>Não. O gerador monta o comando no seu próprio navegador. Nada é enviado para a Vídeo Imóvel. Os dados só saem do seu aparelho quando você cola o comando em uma IA, então evite incluir CPF, documentos ou dados sensíveis de clientes.</p></details><details><summary>Qual IA é melhor para o mercado imobiliário?</summary><p>ChatGPT, Claude e Gemini funcionam bem com estes comandos. Vale testar o mesmo comando nas três e ficar com a resposta que soa mais natural para o seu público. O que mais muda o resultado é a qualidade dos dados que você preenche.</p></details>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div>
+    <p class="eyebrow">Vídeo Imóvel</p>
+    <h2>O texto você já tem. <em>Agora mostre o imóvel em vídeo.</em></h2>
+    <p>Você envia as fotos, inclusive as de celular. A gente trata as imagens e entrega um vídeo vertical em até 48 horas, pronto para portais, Instagram e WhatsApp.</p>
+  </div>
+  <div><a class="btn btn-p" href="/#planos">Ver planos e valores</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© Vídeo Imóvel · Central de IA para Corretores</span><span>ChatGPT, Claude e Gemini são marcas de seus respectivos donos. A Vídeo Imóvel não tem vínculo com essas empresas.</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Central de IA para Corretores","url":"https://videoimovel.com.br/ia-para-corretores/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"Vídeo Imóvel","url":"https://videoimovel.com.br/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que é um prompt para corretor de imóveis?","acceptedAnswer":{"@type":"Answer","text":"É o texto que você envia para uma inteligência artificial, como o ChatGPT, explicando o que ela deve fazer. Um bom prompt diz quem a IA deve ser, quais dados usar, o que entregar e o que ela não pode inventar. Os comandos desta página já seguem essa estrutura: você só completa com os dados do imóvel ou do cliente."}},{"@type":"Question","name":"Como usar o ChatGPT para criar anúncios de imóveis?","acceptedAnswer":{"@type":"Answer","text":"Abra o \"Criador de anúncio imobiliário\" no gerador, preencha tipo, bairro, metragem, diferenciais, valor, público e canal, e copie o comando. Cole no ChatGPT, no Claude ou no Gemini. A resposta traz títulos, texto e diferenciais usando só as informações que você deu. Sempre revise antes de publicar."}},{"@type":"Question","name":"A IA pode inventar informações sobre o imóvel?","acceptedAnswer":{"@type":"Answer","text":"Pode, por isso os comandos pedem que a IA use apenas os dados informados e marque como [CONFIRMAR] o que estiver faltando. Mesmo assim, confira metragens, valores, condições e documentos antes de publicar. A responsabilidade pelas informações do anúncio continua sendo do corretor."}},{"@type":"Question","name":"Preciso pagar ou me cadastrar?","acceptedAnswer":{"@type":"Answer","text":"Não. A Central de IA para Corretores é gratuita e não pede cadastro. Para usar a IA você precisa de uma conta no ChatGPT, no Claude ou no Gemini, que têm versões gratuitas."}},{"@type":"Question","name":"Os dados que eu digito ficam salvos?","acceptedAnswer":{"@type":"Answer","text":"Não. O gerador monta o comando no seu próprio navegador. Nada é enviado para a Vídeo Imóvel. Os dados só saem do seu aparelho quando você cola o comando em uma IA, então evite incluir CPF, documentos ou dados sensíveis de clientes."}},{"@type":"Question","name":"Qual IA é melhor para o mercado imobiliário?","acceptedAnswer":{"@type":"Answer","text":"ChatGPT, Claude e Gemini funcionam bem com estes comandos. Vale testar o mesmo comando nas três e ficar com a resposta que soa mais natural para o seu público. O que mais muda o resultado é a qualidade dos dados que você preenche."}}]}]}</script>
+<script src="prompts.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var cats={};VI_CATS.forEach(function(c){cats[c[0]]=c[1]});
+var cur=null,catF='',vals={};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function chips(){var h='<button class="chip" type="button" data-c="" aria-pressed="true">Todos</button>';VI_CATS.forEach(function(c){h+='<button class="chip" type="button" data-c="'+c[0]+'" aria-pressed="false">'+esc(c[1])+'</button>'});$('chips').innerHTML=h}
+function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function list(){var q=norm($('q').value.trim()),h='';
+ VI_PROMPTS.forEach(function(p){if(catF){if(p.cat!==catF)return}if(q){if(norm(p.t+' '+p.d+' '+cats[p.cat]+' '+p.p).indexOf(q)<0)return}
+  h+='<li><button class="item" type="button" data-id="'+p.id+'"'+((cur?cur.id===p.id:false)?' aria-current="true"':'')+'><small>'+esc(cats[p.cat])+'</small><b>'+esc(p.t)+'</b><span>'+esc(p.d)+'</span></button></li>'});
+ $('list').innerHTML=h||'<li class="status">Nenhum comando encontrado.</li>'}
+function open(id,scroll){var p=VI_PROMPTS.filter(function(x){return x.id===id})[0];if(!p)return;cur=p;vals={};
+ $('e-cat').textContent=cats[p.cat];$('e-t').textContent=p.t;$('e-d').textContent=p.d;
+ var h='';p.f.forEach(function(f){var full=f.m?' class="full"':'';
+  h+='<label'+full+'>'+esc(f.l)+(f.m?'<textarea data-k="'+f.k+'" placeholder="Ex.: '+esc(f.ex)+'"></textarea>':'<input data-k="'+f.k+'" placeholder="Ex.: '+esc(f.ex)+'">')+'</label>'});
+ $('fields').innerHTML=h;$('cta').classList.remove('on');render();list();
+ try{history.replaceState(null,'','#'+p.id)}catch(e){}
+ if(scroll){if(window.innerWidth<900)$('editor').scrollIntoView({behavior:'smooth',block:'start'})}}
+function text(){var t=cur.p;cur.f.forEach(function(f){var v=(vals[f.k]||'').trim();t=t.split('{'+f.k+'}').join(v||'['+f.l.toUpperCase()+']')});return t}
+function render(){var t=esc(cur.p),miss=0;
+ cur.f.forEach(function(f){var v=(vals[f.k]||'').trim();if(!v)miss++;
+  t=t.split('{'+f.k+'}').join(v?'<span class="v">'+esc(v)+'</span>':'<mark>['+esc(f.l.toUpperCase())+']</mark>')});
+ $('out').innerHTML=t;
+ [].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.classList.toggle('empty',(vals[el.dataset.k]||'').trim()?false:el.dataset.touched==='1')});
+ $('status').innerHTML=miss?'<b>'+miss+'</b> campo'+(miss>1?'s':'')+' sem preencher':'Tudo preenchido';
+ var q=encodeURIComponent(text());
+ $('go-gpt').href='https://chatgpt.com/?q='+q;$('go-claude').href='https://claude.ai/new?q='+q}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},1800)}
+function copy(silent){var s=text();
+ var done=function(){if(!silent)toast('Comando copiado');if(cur.cta)$('cta').classList.add('on')};
+ if(navigator.clipboard)navigator.clipboard.writeText(s).then(done,function(){fallback(s);done()});else{fallback(s);done()}}
+function fallback(s){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+chips();
+$('chips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;catF=b.dataset.c;[].forEach.call(this.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false')});list()});
+$('q').addEventListener('input',list);
+$('list').addEventListener('click',function(e){var b=e.target.closest('.item');if(b)open(b.dataset.id,true)});
+$('fields').addEventListener('input',function(e){var k=e.target.dataset.k;if(!k)return;e.target.dataset.touched='1';vals[k]=e.target.value;render()});
+$('b-ex').addEventListener('click',function(){cur.f.forEach(function(f){vals[f.k]=f.ex});[].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.value=vals[el.dataset.k]});render()});
+$('b-clear').addEventListener('click',function(){vals={};[].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.value='';el.dataset.touched=''});$('cta').classList.remove('on');render()});
+$('b-copy').addEventListener('click',function(){copy(false)});
+['go-gpt','go-claude','go-gemini'].forEach(function(i){$(i).addEventListener('click',function(){copy(true);toast('Comando copiado. Cole na IA se precisar.')})});
+document.addEventListener('click',function(e){var u=e.target.closest('[data-use]');if(!u)return;e.preventDefault();open(u.dataset.use,false);$('ferramenta').scrollIntoView({behavior:'smooth'})});
+var h=location.hash.slice(1);open(VI_PROMPTS.some(function(p){return p.id===h})?h:VI_PROMPTS[0].id,false);
+})();
+</script>
+</body>
+</html>

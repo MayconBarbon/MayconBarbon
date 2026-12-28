@@ -1,0 +1,215 @@
+/* Central de IA para Corretores · Vídeo Imóvel
+   Coleção original de comandos. Cada item: id, cat, t (título), d (o que resolve),
+   f (campos: k, l rótulo, ex exemplo, m multilinha), p (modelo do comando), cta (mostra chamada de vídeo). */
+var VI_CATS = [
+  ['anuncio','Anúncios e descrições'],
+  ['whatsapp','WhatsApp e atendimento'],
+  ['captacao','Prospecção e captação'],
+  ['comprador','Compradores e investidores'],
+  ['vendas','Argumentação e objeções'],
+  ['social','Redes sociais e conteúdo'],
+  ['email','E-mails comerciais'],
+  ['rotina','Posicionamento e rotina']
+];
+
+var VI_PROMPTS = [
+/* ---------- ANÚNCIOS E DESCRIÇÕES ---------- */
+{id:'anuncio-completo',cat:'anuncio',cta:true,
+ t:'Criador de anúncio imobiliário',
+ d:'Monta título, texto principal e lista de diferenciais para portal, usando só os dados que você informar.',
+ f:[{k:'tipo',l:'Tipo de imóvel',ex:'Apartamento'},{k:'local',l:'Cidade e bairro',ex:'Piracicaba, Bairro Alto'},
+    {k:'quartos',l:'Quartos e suítes',ex:'3 quartos, 1 suíte'},{k:'area',l:'Metragem',ex:'92 m² de área privativa'},
+    {k:'difs',l:'Diferenciais',ex:'varanda gourmet, 2 vagas, lazer completo, próximo ao shopping',m:1},
+    {k:'valor',l:'Valor',ex:'R$ 690.000'},{k:'publico',l:'Público-alvo',ex:'casal com filhos pequenos'},
+    {k:'canal',l:'Canal de divulgação',ex:'ZAP Imóveis'}],
+ p:'Você é redator especializado em anúncios imobiliários no Brasil.\n\nDADOS DO IMÓVEL (use somente estes; não invente nada):\n- Tipo: {tipo}\n- Localização: {local}\n- Quartos: {quartos}\n- Metragem: {area}\n- Diferenciais: {difs}\n- Valor: {valor}\n- Público-alvo: {publico}\n- Canal: {canal}\n\nTAREFA:\n1. Escreva 3 opções de título com até 60 caracteres, cada uma destacando um benefício diferente para {publico}.\n2. Escreva o texto principal em 3 parágrafos curtos: primeiro a vida no imóvel, depois os ambientes, por fim a localização.\n3. Liste os diferenciais em tópicos, transformando cada característica em benefício.\n4. Feche com uma chamada para agendar visita.\n\nREGRAS:\n- Adapte tamanho e tom às regras do canal {canal}.\n- Não use palavras vazias como "imperdível", "oportunidade única" ou "o melhor da região".\n- Se algum dado essencial estiver faltando, marque como [CONFIRMAR] em vez de supor.\n- Não cite distâncias, metragens ou itens que não estejam nos dados.\n\nNo final, mostre uma lista do que eu ainda devo confirmar com o proprietário.'},
+
+{id:'descricao-tecnica',cat:'anuncio',cta:true,
+ t:'Descrição técnica ambiente por ambiente',
+ d:'Transforma suas anotações da visita em uma descrição organizada por cômodo, pronta para ficha do imóvel.',
+ f:[{k:'tipo',l:'Tipo de imóvel',ex:'Casa térrea em condomínio'},
+    {k:'notas',l:'Anotações da visita',ex:'sala 2 ambientes com porcelanato; cozinha planejada com ilha; 3 suítes, a master com closet; quintal com piscina 8x4; edícula com lavanderia',m:1},
+    {k:'estado',l:'Estado de conservação',ex:'reformada em 2024'}],
+ p:'Atue como corretor que redige fichas técnicas claras e verificáveis.\n\nImóvel: {tipo}\nEstado de conservação: {estado}\nAnotações feitas na visita:\n{notas}\n\nOrganize as anotações em uma descrição por ambiente, na ordem em que um visitante percorre o imóvel (entrada, área social, cozinha, área íntima, área externa).\n\nPara cada ambiente: nome do ambiente em negrito, seguido de 1 ou 2 frases objetivas com acabamentos e itens citados.\n\nRegras:\n- Use apenas o que está nas anotações. Não acrescente materiais, medidas ou móveis.\n- Onde a anotação estiver ambígua, escreva [verificar] ao lado.\n- Termine com um resumo de 2 linhas e uma lista "Itens que ficam no imóvel", só se as anotações disserem isso.'},
+
+{id:'versoes-canal',cat:'anuncio',cta:true,
+ t:'Um anúncio, cinco formatos',
+ d:'Adapta um texto que você já tem para portal, Instagram, WhatsApp, Facebook Marketplace e placa/QR code.',
+ f:[{k:'texto',l:'Seu anúncio atual',ex:'Apartamento 3 dormitórios no Bairro Alto, 92 m², varanda gourmet, 2 vagas, lazer completo. R$ 690 mil.',m:1},
+    {k:'contato',l:'Contato do corretor',ex:'Ana Souza · CRECI 000000-F · (19) 90000-0000'}],
+ p:'Você é especialista em distribuição de anúncios imobiliários.\n\nTexto-base:\n{texto}\n\nContato: {contato}\n\nReescreva o mesmo anúncio em 5 versões, sem mudar nenhuma informação:\n1. PORTAL: completo, organizado em parágrafos e tópicos.\n2. INSTAGRAM: legenda com gancho na primeira linha, até 1.000 caracteres e 5 hashtags locais.\n3. WHATSAPP: até 6 linhas, com emojis moderados, para enviar a um cliente.\n4. MARKETPLACE: direto, com preço e características no início.\n5. PLACA/QR CODE: uma frase de até 8 palavras + chamada.\n\nInclua o contato em todas as versões que comportam. Não acrescente dados que não estão no texto-base.'},
+
+{id:'revisor-anuncio',cat:'anuncio',cta:true,
+ t:'Revisor de anúncio fraco',
+ d:'Dá nota ao seu anúncio, aponta o que espanta o comprador e devolve a versão corrigida.',
+ f:[{k:'texto',l:'Anúncio para revisar',ex:'LINDO IMÓVEL!!! Oportunidade única, aceita proposta, ligue já.',m:1},
+    {k:'canal',l:'Onde ele está publicado',ex:'OLX'}],
+ p:'Atue como revisor de anúncios imobiliários com foco em conversão.\n\nAnúncio publicado no {canal}:\n"""\n{texto}\n"""\n\n1. Dê uma nota de 0 a 10 para clareza, informação, confiança e chamada para ação.\n2. Liste os 5 problemas mais graves, explicando por que cada um afasta compradores.\n3. Liste as informações que faltam e que um comprador pergunta antes de visitar.\n4. Reescreva o anúncio usando só o que existe no original, marcando como [PREENCHER] o que falta.\n\nSeja direto e prático. Não elogie o que não merece.'},
+
+/* ---------- WHATSAPP E ATENDIMENTO ---------- */
+{id:'primeira-resposta',cat:'whatsapp',
+ t:'Primeira resposta no WhatsApp',
+ d:'Responde quem chegou pelo anúncio já conduzindo para a visita, sem parecer robô.',
+ f:[{k:'msg',l:'Mensagem do cliente',ex:'Oi, vi o apartamento do Bairro Alto, ainda está disponível? Qual o valor do condomínio?',m:1},
+    {k:'dados',l:'Dados que você tem do imóvel',ex:'disponível; condomínio R$ 780; aceita financiamento; visitas de segunda a sábado',m:1},
+    {k:'nome',l:'Seu nome',ex:'Ana'}],
+ p:'Você é um corretor atencioso que responde leads pelo WhatsApp.\n\nMensagem recebida:\n"{msg}"\n\nInformações confirmadas do imóvel:\n{dados}\n\nEscreva 2 opções de resposta, assinadas por {nome}, com até 5 linhas cada:\n- Opção A: mais calorosa.\n- Opção B: mais objetiva.\n\nCada resposta deve: responder exatamente o que foi perguntado, fazer UMA pergunta de qualificação (prazo, forma de pagamento ou perfil) e propor dois horários de visita.\n\nNão invente valores, prazos ou condições que não estejam nas informações.'},
+
+{id:'roteiro-qualificacao',cat:'whatsapp',
+ t:'Roteiro de qualificação em 5 mensagens',
+ d:'Sequência curta para descobrir orçamento, prazo e decisor sem interrogar o cliente.',
+ f:[{k:'perfil',l:'Tipo de imóvel que você atende',ex:'apartamentos de 2 e 3 quartos para compra'},
+    {k:'regiao',l:'Região',ex:'Piracicaba e Americana'}],
+ p:'Crie um roteiro de qualificação para WhatsApp para um corretor que trabalha com {perfil} em {regiao}.\n\nO roteiro deve ter 5 mensagens curtas, enviadas uma de cada vez, que descubram de forma natural:\n1. Motivo da mudança\n2. Prazo\n3. Faixa de investimento e forma de pagamento (à vista, financiamento, FGTS, permuta)\n4. Quem decide a compra\n5. Itens indispensáveis e itens que eliminam um imóvel\n\nPara cada mensagem, inclua: o texto pronto, a intenção por trás dela e como reagir se o cliente fugir da pergunta.\n\nNo final, crie uma ficha-resumo do lead com os campos para eu preencher.'},
+
+{id:'audio-para-texto',cat:'whatsapp',
+ t:'Resposta a cliente que manda áudio longo',
+ d:'Cole a transcrição do áudio e receba os pontos principais e uma resposta organizada.',
+ f:[{k:'transcricao',l:'Transcrição do áudio',ex:'Então, a gente gostou da casa mas achou a cozinha pequena, e meu marido quer ver se dá pra reformar, e também a gente precisa vender o nosso apartamento antes...',m:1},
+    {k:'contexto',l:'Contexto do atendimento',ex:'casal visitou a casa do Jardim Europa no sábado'}],
+ p:'Você é um corretor organizado.\n\nContexto: {contexto}\nTranscrição do áudio do cliente:\n"""\n{transcricao}\n"""\n\n1. Resuma em tópicos: interesses, objeções, condições e próximos passos implícitos.\n2. Identifique o que precisa de resposta minha e o que depende de terceiros.\n3. Escreva uma resposta em texto, curta, que mostre que ouvi tudo, trate cada ponto e proponha o próximo passo concreto.\n\nNão prometa nada que dependa do proprietário, do banco ou de reforma sem indicar que precisa ser confirmado.'},
+
+{id:'reativar-lead',cat:'whatsapp',
+ t:'Follow-up para lead que sumiu',
+ d:'Três mensagens espaçadas para retomar a conversa sem pressionar.',
+ f:[{k:'historico',l:'O que aconteceu até aqui',ex:'pediu informações do sobrado no Park Campestre há 12 dias, gostou das fotos e parou de responder',m:1},
+    {k:'novidade',l:'Alguma novidade real (opcional)',ex:'o proprietário aceitou avaliar propostas'}],
+ p:'Escreva uma sequência de follow-up por WhatsApp para retomar um lead.\n\nHistórico: {historico}\nNovidade real disponível: {novidade}\n\nCrie 3 mensagens:\n- Dia 1: retomada leve, lembrando o imóvel em uma frase.\n- Dia 4: traga valor (a novidade, se existir, ou uma pergunta útil sobre o que ele procura).\n- Dia 10: mensagem de encerramento educada, deixando a porta aberta.\n\nCada mensagem com até 3 linhas. Sem cobrança, sem culpa, sem urgência falsa. Se não houver novidade real, não invente uma.'},
+
+/* ---------- PROSPECÇÃO E CAPTAÇÃO ---------- */
+{id:'abordagem-proprietario',cat:'captacao',
+ t:'Abordagem a proprietário que anuncia sozinho',
+ d:'Mensagem para quem vende "direto com o dono", mostrando valor sem desmerecer o anúncio dele.',
+ f:[{k:'imovel',l:'Imóvel anunciado',ex:'casa de 3 quartos no Jardim Elite, anunciada há 2 meses'},
+    {k:'diferencial',l:'Seu diferencial como corretor',ex:'carteira de compradores com crédito aprovado e divulgação em 6 portais'}],
+ p:'Você é um corretor que capta imóveis de proprietários que anunciam sozinhos.\n\nImóvel: {imovel}\nMeu diferencial: {diferencial}\n\nEscreva:\n1. Mensagem inicial de até 5 linhas, respeitosa, que reconheça o esforço do proprietário e faça uma pergunta aberta.\n2. Resposta para "não quero pagar comissão".\n3. Resposta para "já tenho muita gente interessada".\n4. Proposta de próximo passo de baixo compromisso (ex.: avaliação gratuita ou análise do anúncio).\n\nNada de prometer valor de venda ou prazo. Tom de quem quer ajudar, não de quem quer convencer.'},
+
+{id:'carta-captacao',cat:'captacao',
+ t:'Carta de captação para condomínio ou bairro',
+ d:'Texto para carta, panfleto ou mensagem em grupo, focado em quem pensa em vender.',
+ f:[{k:'local',l:'Condomínio ou bairro',ex:'Condomínio Villa Bella'},
+    {k:'prova',l:'Prova real que você pode citar',ex:'vendi 2 casas no condomínio em 2026'},
+    {k:'contato',l:'Contato',ex:'Ana Souza · CRECI 000000-F · (19) 90000-0000'}],
+ p:'Escreva uma carta de captação de imóveis para moradores do {local}.\n\nProva real que posso citar: {prova}\nContato: {contato}\n\nEstrutura:\n1. Abertura que fale da situação de quem pensa em vender (mudança, herança, troca de imóvel).\n2. O que eu faço de diferente, em 3 tópicos concretos.\n3. A prova real acima, sem exagerar.\n4. Convite para uma conversa sem compromisso.\n\nMáximo de 180 palavras. Não cite preços de mercado nem números que não foram informados.'},
+
+{id:'roteiro-avaliacao',cat:'captacao',
+ t:'Roteiro da reunião de captação',
+ d:'Perguntas e argumentos para a visita de avaliação, do quebra-gelo à assinatura da autorização.',
+ f:[{k:'imovel',l:'Imóvel a avaliar',ex:'apartamento de 2 quartos no Centro'},
+    {k:'situacao',l:'Situação do proprietário',ex:'herdeiros, três irmãos, querem vender rápido'}],
+ p:'Monte o roteiro de uma reunião de captação.\n\nImóvel: {imovel}\nSituação do proprietário: {situacao}\n\nDivida em etapas com tempo sugerido:\n1. Abertura e escuta (perguntas abertas sobre motivo e prazo)\n2. Visita ao imóvel (o que observar e anotar)\n3. Conversa sobre preço (como apresentar comparativos sem impor valor)\n4. Apresentação do plano de divulgação\n5. Autorização de venda e exclusividade (argumentos e respostas a objeções comuns)\n\nAdapte a abordagem à situação informada. Inclua uma lista de documentos para solicitar ao final.'},
+
+{id:'relatorio-proprietario',cat:'captacao',
+ t:'Relatório semanal para o proprietário',
+ d:'Organiza visitas, retornos e próximos passos num relatório que mantém o proprietário confiante.',
+ f:[{k:'dados',l:'Números e fatos da semana',ex:'4 visitas, 2 pediram segunda visita, 1 achou o preço alto, anúncio teve 380 visualizações',m:1},
+    {k:'imovel',l:'Imóvel',ex:'casa no Jardim Europa'}],
+ p:'Escreva um relatório semanal para o proprietário do imóvel {imovel}.\n\nDados da semana:\n{dados}\n\nFormato:\n- Resumo em 2 linhas\n- Números da semana em tópicos\n- O que os visitantes disseram (agrupado por tema)\n- Minha leitura do momento\n- Próximos passos e uma recomendação\n\nTom profissional e transparente. Use apenas os números informados. Se a recomendação envolver preço, apresente como sugestão com justificativa, não como decisão.'},
+
+/* ---------- COMPRADORES E INVESTIDORES ---------- */
+{id:'perfil-comprador',cat:'comprador',
+ t:'Mapa do comprador e seleção de imóveis',
+ d:'Transforma o que o cliente falou em critérios objetivos e um roteiro de visitas.',
+ f:[{k:'fala',l:'O que o cliente contou',ex:'trabalho em home office, tenho dois cachorros, quero perto de parque, até R$ 800 mil, financiamento',m:1},
+    {k:'opcoes',l:'Imóveis que você tem (opcional)',ex:'A: casa 3q Jardim Elite R$ 780 mil; B: apto 3q Centro R$ 650 mil; C: casa 2q Vila Rezende R$ 520 mil',m:1}],
+ p:'Atue como consultor imobiliário.\n\nO cliente disse:\n{fala}\n\nImóveis disponíveis:\n{opcoes}\n\n1. Extraia os critérios: indispensáveis, desejáveis e eliminatórios.\n2. Compare cada imóvel disponível com os critérios em uma tabela (atende / parcial / não atende).\n3. Sugira a ordem de visitas e o argumento principal de cada uma.\n4. Liste perguntas que ainda preciso fazer ao cliente.\n\nNão presuma nada sobre os imóveis além do que foi descrito.'},
+
+{id:'apresentacao-investidor',cat:'comprador',
+ t:'Apresentação para investidor',
+ d:'Estrutura uma análise de investimento com os números que você tem, sem prometer retorno.',
+ f:[{k:'imovel',l:'Imóvel',ex:'studio de 32 m² perto da universidade'},
+    {k:'numeros',l:'Números disponíveis',ex:'preço R$ 290 mil; aluguel médio na região R$ 1.800; condomínio R$ 350; IPTU R$ 90/mês',m:1},
+    {k:'perfil',l:'Perfil do investidor',ex:'busca renda mensal, primeira compra para alugar'}],
+ p:'Você é analista de investimentos imobiliários.\n\nImóvel: {imovel}\nNúmeros informados:\n{numeros}\nPerfil do investidor: {perfil}\n\n1. Calcule rendimento bruto e líquido mensal e anual, mostrando a conta.\n2. Monte 3 cenários (conservador, base, otimista) variando apenas vacância e aluguel, deixando as premissas explícitas.\n3. Liste riscos e custos que o investidor deve considerar (vacância, manutenção, taxa de administração, impostos).\n4. Escreva um resumo de 5 linhas para enviar ao investidor.\n\nNão prometa valorização nem retorno garantido. Marque como estimativa tudo que não for número informado.'},
+
+{id:'comparativo-imoveis',cat:'comprador',
+ t:'Comparativo entre dois imóveis',
+ d:'Ajuda o cliente indeciso a enxergar prós e contras lado a lado.',
+ f:[{k:'a',l:'Imóvel A',ex:'apto 3q, 92 m², Bairro Alto, R$ 690 mil, condomínio R$ 780, lazer completo',m:1},
+    {k:'b',l:'Imóvel B',ex:'casa 3q, 140 m², Vila Rezende, R$ 640 mil, sem condomínio, quintal',m:1},
+    {k:'prioridade',l:'Prioridades do cliente',ex:'segurança, espaço para as crianças, custo mensal baixo'}],
+ p:'Compare dois imóveis para um cliente indeciso.\n\nImóvel A: {a}\nImóvel B: {b}\nPrioridades do cliente: {prioridade}\n\nEntregue:\n1. Tabela comparando os itens informados.\n2. Custo mensal estimado de cada um, com as contas, usando só os valores dados.\n3. Como cada imóvel atende às prioridades do cliente.\n4. Uma mensagem neutra para o cliente, sem empurrar nenhuma opção, terminando com uma pergunta que ajude na decisão.'},
+
+/* ---------- ARGUMENTAÇÃO E OBJEÇÕES ---------- */
+{id:'objecoes',cat:'vendas',
+ t:'Respostas para objeções',
+ d:'Prepara respostas honestas para as objeções que você mais ouve num imóvel específico.',
+ f:[{k:'imovel',l:'Imóvel',ex:'apartamento no 2º andar, sem elevador, R$ 420 mil'},
+    {k:'objecoes',l:'Objeções que você ouve',ex:'não tem elevador; preço acima do vizinho; condomínio antigo',m:1}],
+ p:'Você é treinador de vendas imobiliárias e valoriza a honestidade.\n\nImóvel: {imovel}\nObjeções frequentes:\n{objecoes}\n\nPara cada objeção:\n1. O que o cliente provavelmente quer dizer de verdade.\n2. Uma pergunta para entender melhor antes de responder.\n3. Uma resposta curta que reconheça o ponto e apresente fatos (sem negar o problema).\n4. Quando é melhor aceitar a objeção e mostrar outro imóvel.\n\nNão use técnicas manipuladoras nem urgência falsa.'},
+
+{id:'negociacao-proposta',cat:'vendas',
+ t:'Mediação de proposta',
+ d:'Organiza como apresentar uma proposta abaixo do preço ao proprietário e a contraproposta ao comprador.',
+ f:[{k:'pedido',l:'Valor pedido',ex:'R$ 690.000'},{k:'oferta',l:'Proposta recebida',ex:'R$ 630.000 com 40% de entrada e financiamento'},
+    {k:'contexto',l:'Contexto',ex:'imóvel há 5 meses no mercado; proprietário precisa vender até março'}],
+ p:'Atue como mediador de negociação imobiliária.\n\nValor pedido: {pedido}\nProposta recebida: {oferta}\nContexto: {contexto}\n\n1. Analise a distância entre pedido e proposta, em valor e porcentagem.\n2. Escreva como apresentar a proposta ao proprietário: fatos, pontos fortes da oferta e opções (aceitar, contrapropor, recusar).\n3. Sugira 2 contrapropostas possíveis com justificativa, que o proprietário decide.\n4. Escreva a mensagem de retorno ao comprador para cada cenário.\n\nDeixe claro que a decisão é do proprietário. Não invente dados de mercado.'},
+
+/* ---------- REDES SOCIAIS E CONTEÚDO ---------- */
+{id:'calendario-conteudo',cat:'social',
+ t:'Calendário de conteúdo do mês',
+ d:'Plano de 4 semanas com temas, formatos e objetivo de cada post, sem depender só de anúncio.',
+ f:[{k:'regiao',l:'Sua região',ex:'Piracicaba-SP'},{k:'foco',l:'Seu foco',ex:'imóveis de médio padrão para famílias'},
+    {k:'frequencia',l:'Posts por semana',ex:'4'}],
+ p:'Você é estrategista de conteúdo para corretores no Instagram.\n\nRegião: {regiao}\nFoco: {foco}\nFrequência: {frequencia} posts por semana\n\nCrie um calendário de 4 semanas equilibrando:\n- Autoridade (explicar processos, documentos, financiamento)\n- Região (bairros, serviços, qualidade de vida)\n- Bastidores e prova social\n- Imóveis disponíveis (no máximo 1 em cada 3 posts)\n\nPara cada post: dia, tema, formato (carrossel, foto, stories), gancho da primeira linha e objetivo (alcance, confiança ou contato).\n\nNo final, sugira 3 temas de stories diários e uma métrica simples para acompanhar.'},
+
+{id:'legenda-imovel',cat:'social',cta:true,
+ t:'Legenda para post de imóvel',
+ d:'Legenda que começa forte, conta a história do imóvel e leva para o contato.',
+ f:[{k:'imovel',l:'Imóvel',ex:'sobrado 3 suítes com piscina, Park Campestre, R$ 1,25 mi'},
+    {k:'destaque',l:'O que mais chama atenção',ex:'área gourmet integrada à piscina'},
+    {k:'contato',l:'Contato',ex:'link na bio ou (19) 90000-0000'}],
+ p:'Escreva 3 legendas de Instagram para o imóvel abaixo, cada uma com uma abordagem diferente (rotina da família, detalhe do imóvel, pergunta ao público).\n\nImóvel: {imovel}\nDestaque: {destaque}\nContato: {contato}\n\nCada legenda: primeira linha com até 90 caracteres que pare a rolagem, até 600 caracteres no total, chamada final com o contato e 5 hashtags específicas da cidade e do tipo de imóvel.\n\nUse apenas as informações dadas.'},
+
+{id:'carrossel-educativo',cat:'social',
+ t:'Carrossel educativo',
+ d:'Roteiro tela a tela para um carrossel que tira uma dúvida comum de quem compra ou vende.',
+ f:[{k:'tema',l:'Dúvida a explicar',ex:'quais documentos pedir antes de comprar um imóvel usado'},
+    {k:'publico',l:'Para quem',ex:'quem vai comprar o primeiro imóvel'}],
+ p:'Crie o roteiro de um carrossel de 7 telas para Instagram sobre: {tema}.\nPúblico: {publico}.\n\nTela 1: título que gere curiosidade (até 8 palavras).\nTelas 2 a 6: um ponto por tela, com título curto e até 25 palavras de explicação.\nTela 7: resumo e chamada para conversar com um corretor.\n\nInclua também a legenda do post e uma pergunta para incentivar comentários.\n\nSe o tema envolver regras legais, financiamento ou impostos, oriente a confirmar com cartório, banco ou contador, e não cite valores ou percentuais que possam estar desatualizados.'},
+
+{id:'stories-semana',cat:'social',
+ t:'Sequência de stories da semana',
+ d:'Ideias de stories para cada dia, com enquetes e caixinhas que geram conversa.',
+ f:[{k:'momento',l:'O que está acontecendo na sua semana',ex:'2 visitas marcadas, 1 captação nova, assinatura de contrato na sexta',m:1}],
+ p:'Monte uma sequência de stories de segunda a sábado para um corretor.\n\nAgenda real da semana:\n{momento}\n\nPara cada dia: 3 a 5 stories com o que mostrar, texto na tela e um recurso interativo (enquete, caixinha, quiz ou contagem regressiva).\n\nRespeite a privacidade: não mostre endereço exato, rosto de clientes ou dados de contrato. Use a agenda real; não invente vendas.'},
+
+/* ---------- E-MAILS ---------- */
+{id:'email-parceria',cat:'email',
+ t:'E-mail de parceria com construtora ou imobiliária',
+ d:'Proposta de parceria curta, com motivo claro para responder.',
+ f:[{k:'empresa',l:'Empresa',ex:'Construtora Exemplo'},{k:'proposta',l:'O que você propõe',ex:'vender as unidades remanescentes do lançamento no Centro'},
+    {k:'credencial',l:'Sua credencial',ex:'12 anos de mercado, 40 vendas em 2026'}],
+ p:'Escreva um e-mail comercial para {empresa}.\n\nProposta: {proposta}\nMinha credencial: {credencial}\n\nO e-mail deve ter:\n- 3 opções de assunto com até 45 caracteres\n- Abertura que mostre que conheço a empresa (deixe [DETALHE SOBRE A EMPRESA] para eu preencher)\n- A proposta em 2 frases\n- O benefício para a empresa\n- Um pedido simples: 15 minutos de conversa em datas sugeridas\n\nMáximo de 130 palavras. Escreva também um e-mail de follow-up para 5 dias depois.'},
+
+{id:'email-pos-venda',cat:'email',
+ t:'E-mail de pós-venda e indicação',
+ d:'Agradece, entrega valor depois da chave e pede indicação no momento certo.',
+ f:[{k:'cliente',l:'Cliente',ex:'família Oliveira'},{k:'imovel',l:'Imóvel comprado',ex:'casa no Jardim Europa'},
+    {k:'tempo',l:'Tempo desde a entrega das chaves',ex:'30 dias'}],
+ p:'Escreva um e-mail de pós-venda para {cliente}, que comprou {imovel} há {tempo}.\n\nO e-mail deve:\n1. Agradecer de forma pessoal, sem exagero.\n2. Oferecer algo útil para essa fase (checklist de transferência de contas, lembrete de IPTU, contatos de prestadores de confiança deixados como [PREENCHER]).\n3. Pedir uma avaliação ou depoimento, explicando onde.\n4. Pedir indicação de forma leve.\n\nAté 160 palavras. Tom de relacionamento, não de venda.'},
+
+/* ---------- POSICIONAMENTO E ROTINA ---------- */
+{id:'bio-posicionamento',cat:'rotina',
+ t:'Posicionamento e bio do corretor',
+ d:'Define em que você é especialista e transforma isso em bio, frase de apresentação e destaques.',
+ f:[{k:'experiencia',l:'Sua experiência',ex:'8 anos, especialista em casas em condomínio, atendo famílias que estão trocando de apartamento por casa',m:1},
+    {k:'cidade',l:'Cidade',ex:'Piracicaba-SP'},{k:'creci',l:'CRECI',ex:'CRECI 000000-F'}],
+ p:'Atue como consultor de marca pessoal para corretores.\n\nExperiência: {experiencia}\nCidade: {cidade}\nRegistro: {creci}\n\n1. Escreva 3 frases de posicionamento no formato "Ajudo [quem] a [resultado] em [onde]".\n2. Crie 3 bios de Instagram com até 150 caracteres, incluindo o CRECI.\n3. Sugira 5 destaques de stories com nome e conteúdo de cada um.\n4. Escreva uma apresentação de 30 segundos para falar em reuniões.\n\nNão use títulos que eu não informei (como "o maior" ou "nº 1").'},
+
+{id:'rotina-semanal',cat:'rotina',
+ t:'Organizador da semana comercial',
+ d:'Distribui prospecção, atendimento, visitas e conteúdo numa agenda realista.',
+ f:[{k:'horas',l:'Horas disponíveis por dia',ex:'9h às 18h, sábado até 13h'},
+    {k:'tarefas',l:'O que precisa caber na semana',ex:'6 visitas, 2 captações, 30 contatos de prospecção, 4 posts, retornar 15 leads',m:1},
+    {k:'gargalo',l:'Onde você mais perde tempo',ex:'respondendo mensagens o dia todo'}],
+ p:'Você é especialista em produtividade para corretores.\n\nDisponibilidade: {horas}\nTarefas da semana: {tarefas}\nMaior perda de tempo: {gargalo}\n\n1. Monte uma agenda de segunda a sábado em blocos de horário.\n2. Agrupe tarefas parecidas (bloco de mensagens, bloco de ligações, bloco de conteúdo).\n3. Proponha uma regra prática para resolver o gargalo informado.\n4. Crie uma checklist diária de 5 itens e uma revisão semanal de 10 minutos.\n\nSe as tarefas não couberem no tempo, diga claramente e sugira o que cortar ou delegar.'},
+
+{id:'plano-divulgacao',cat:'rotina',cta:true,
+ t:'Plano de divulgação de um imóvel',
+ d:'Plano de 30 dias com canais, ações e metas para um imóvel específico.',
+ f:[{k:'imovel',l:'Imóvel',ex:'apartamento 3q no Bairro Alto, R$ 690 mil'},
+    {k:'recursos',l:'Recursos disponíveis',ex:'fotos profissionais, R$ 300 para anúncios, lista de 200 contatos',m:1},
+    {k:'publico',l:'Público provável',ex:'famílias jovens que moram de aluguel na região'}],
+ p:'Crie um plano de divulgação de 30 dias.\n\nImóvel: {imovel}\nRecursos: {recursos}\nPúblico provável: {publico}\n\nOrganize por semana:\n- Canais (portais, Instagram, WhatsApp, rede de corretores, placa)\n- Ação concreta em cada canal\n- Quanto da verba vai para cada ação, somando exatamente o valor disponível\n- Meta simples (contatos, visitas)\n\nInclua um ponto de revisão no dia 15: o que analisar e o que mudar se não houver visitas.\n\nUse só os recursos informados.'}
+];

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IA para corretores: 26 comandos grátis e gerador de prompts | Vídeo Imóvel</title>
+<meta name="description" content="Central gratuita de IA para corretores e imobiliárias: comandos prontos para anúncios, descrição de imóveis, WhatsApp, captação, objeções e redes sociais. Preencha, copie e use no ChatGPT, Claude ou Gemini.">
+<link rel="canonical" href="https://videoimovel.com.br/ia-para-corretores/">
+<meta property="og:title" content="Central de IA para Corretores · grátis">
+<meta property="og:description" content="26 comandos de IA para o dia a dia do corretor, com gerador personalizado. Grátis, sem cadastro.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6b6b73;--line:#dcdce2;--band:#f1f2f5;--ink:#0d1a2e;--ink-fg:#f4f5f8;--ink-muted:#a7b0c0;--brand:#11233b;--brand-fg:#fff;--accent:#13a89e;--gold:#b8913f;--warn:#c2410c;--warnbg:#fff1e8;--card:#fff;--shadow:0 1px 2px rgba(13,26,46,.06),0 12px 32px rgba(13,26,46,.08);--fd:"Manrope",ui-sans-serif,system-ui,sans-serif;--fb:"Inter",ui-sans-serif,system-ui,sans-serif;--wrap:1160px;--r:20px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0c;--fg:#f5f5f7;--muted:#a1a1aa;--line:#2a2a30;--band:#141418;--ink:#050a13;--brand:#f5f5f7;--brand-fg:#0a0a0c;--accent:#2cc6b8;--gold:#e2c48a;--warn:#fdba74;--warnbg:#2a1a10;--card:#151519;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0a0c;--fg:#f5f5f7;--muted:#a1a1aa;--line:#2a2a30;--band:#141418;--ink:#050a13;--brand:#f5f5f7;--brand-fg:#0a0a0c;--accent:#2cc6b8;--gold:#e2c48a;--warn:#fdba74;--warnbg:#2a1a10;--card:#151519;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--fb);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.025em;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+@media (min-width:700px){.wrap{padding:0 28px}}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font:800 17px var(--fd);text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem}
+.nav ul a{text-decoration:none;color:var(--muted)}.nav ul a:hover{color:var(--fg)}
+@media (max-width:760px){.nav ul{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 .95rem var(--fd);padding:12px 20px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--brand);color:var(--brand-fg)}
+.btn-a{background:var(--accent);color:#04201d}
+.btn-g{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn-s{padding:9px 14px;font-size:.85rem}
+.eyebrow{font:700 .78rem var(--fd);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(32px,5vw,56px)}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.6rem);max-width:15ch}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:60ch;margin:20px 0 28px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 18px 64px;position:relative;font-size:.95rem;color:var(--muted)}
+.steps li b{display:block;color:var(--fg);font-family:var(--fd)}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font:800 15px/32px var(--fd);text-align:center}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+
+/* ferramenta */
+.tool{padding:clamp(24px,4vw,48px) 0 clamp(48px,7vw,88px)}
+.tool-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:start}
+@media (max-width:900px){.tool-grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.picker{padding:18px}
+.search{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font:600 .82rem var(--fb);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--brand-fg);border-color:var(--brand)}
+.list{list-style:none;margin:0;padding:0;max-height:620px;overflow:auto;display:grid;gap:8px}
+@media (max-width:900px){.list{max-height:none}}
+.item{width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--fg);font:inherit;display:block}
+.item:hover{border-color:color-mix(in srgb,var(--accent) 60%,var(--line))}
+.item[aria-current="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.item b{display:block;font:700 .98rem var(--fd)}
+.item span{display:block;font-size:.84rem;color:var(--muted);margin-top:2px}
+.item small{display:inline-block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:4px}
+.editor{padding:22px;position:sticky;top:76px}
+@media (max-width:900px){.editor{position:static}}
+.editor h2{font-size:1.45rem}
+.editor .d{color:var(--muted);margin:6px 0 18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.fields{grid-template-columns:1fr}}
+.fields label{display:flex;flex-direction:column;gap:5px;font:600 .82rem var(--fb);color:var(--muted)}
+.fields .full{grid-column:1/-1}
+.fields input,.fields textarea{font:inherit;font-size:.95rem;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%}
+.fields textarea{min-height:78px;resize:vertical}
+.fields input:focus,.fields textarea:focus,.search:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.fields .empty{border-color:var(--warn);background:var(--warnbg)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.status{font-size:.82rem;color:var(--muted)}
+.status b{color:var(--warn)}
+.out-h{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.out-h h3{font-size:.95rem}
+.out{white-space:pre-wrap;word-wrap:break-word;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--band);border-radius:14px;padding:16px;max-height:360px;overflow:auto;margin:10px 0 0;border:1px solid var(--line)}
+.out mark{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:0 3px}
+.out .v{color:var(--accent);font-weight:600}
+.ai{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media (max-width:420px){.ai{grid-template-columns:1fr}}
+.ai a{justify-content:center}
+.ai-note{font-size:.78rem;color:var(--muted);margin-top:8px}
+.cta-box{display:none;margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--ink);color:var(--ink-fg);gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta-box.on{display:flex}
+.cta-box p{margin:0;font-size:.95rem;max-width:44ch}
+.cta-box b{color:#2cc6b8}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:.9rem;transition:.2s;pointer-events:none;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%)}
+
+/* biblioteca */
+.lib{background:var(--band);padding:clamp(48px,7vw,88px) 0}
+.lib h2,.faq h2{font-size:clamp(1.7rem,3.4vw,2.5rem);max-width:22ch}
+.lib .lead,.faq .lead{color:var(--muted);max-width:62ch}
+.cat{margin-top:40px}
+.cat h3{font-size:1.25rem;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h4{font:700 1.02rem var(--fd);margin:0 0 4px}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.card details summary{cursor:pointer;font-size:.86rem;font-weight:600;color:var(--accent)}
+.card pre{white-space:pre-wrap;font:12.5px/1.55 ui-monospace,Menlo,Consolas,monospace;background:var(--band);padding:12px;border-radius:10px;margin:10px 0 0}
+.card .use{margin-top:10px}
+.faq{padding:clamp(48px,7vw,88px) 0}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:700 1.05rem var(--fd)}
+.faq details p{color:var(--muted);margin:10px 0 0;max-width:70ch}
+.band{background:var(--ink);color:var(--ink-fg);padding:clamp(48px,7vw,80px) 0}
+.band .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+@media (max-width:760px){.band .wrap{grid-template-columns:1fr}}
+.band h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+.band h2 em{font-style:normal;color:#2cc6b8}
+.band p{color:var(--ink-muted)}
+.band .btn-p{background:#f4f5f8;color:#0d1a2e}
+footer{padding:28px 0;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img src="../assets/logo-mark.png" alt="" width="30" height="24">Vídeo Imóvel</a>
+  <ul><li><a href="#ferramenta">Gerador</a></li><li><a href="#biblioteca">Todos os comandos</a></li><li><a href="#duvidas">Dúvidas</a></li><li><a href="/#planos">Vídeos para imóveis</a></li></ul>
+  <a class="btn btn-p btn-s" href="#ferramenta">Usar grátis</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">Grátis · sem cadastro</p>
+  <h1>Central de IA para <span>corretores de imóveis.</span></h1>
+  <p class="lead">{{COUNT}} comandos prontos para anúncios, descrição de imóveis, WhatsApp, captação, compradores, objeções e redes sociais. Você preenche com os dados do seu imóvel, copia e cola no ChatGPT, no Claude ou no Gemini.</p>
+  <div class="actions"><a class="btn btn-a" href="#ferramenta">Abrir o gerador de comandos</a><a class="btn btn-g" href="#biblioteca">Ver todos os comandos</a></div>
+  <ol class="steps">
+    <li><b>Escolha a tarefa</b>Anúncio, resposta no WhatsApp, captação, follow-up e mais.</li>
+    <li><b>Preencha os campos</b>Use os dados reais do imóvel ou do cliente. Os exemplos mostram como.</li>
+    <li><b>Copie e use</b>O comando já vem com método, regras e formato da resposta.</li>
+  </ol>
+  <p class="note">O que você digita fica só no seu aparelho: esta página não envia nem guarda os seus dados.</p>
+</div></section>
+
+<section class="tool" id="ferramenta"><div class="wrap">
+  <div class="tool-grid">
+    <div class="panel picker">
+      <input class="search" id="q" type="search" placeholder="Buscar: anúncio, objeção, follow-up…" aria-label="Buscar comando">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <ul class="list" id="list"></ul>
+    </div>
+    <div class="panel editor" id="editor" aria-live="polite">
+      <p class="eyebrow" id="e-cat"></p>
+      <h2 id="e-t"></h2>
+      <p class="d" id="e-d"></p>
+      <form class="fields" id="fields" autocomplete="off" onsubmit="return false"></form>
+      <div class="row">
+        <button class="btn btn-g btn-s" type="button" id="b-ex">Preencher com exemplo</button>
+        <button class="btn btn-g btn-s" type="button" id="b-clear">Limpar</button>
+        <span class="status" id="status"></span>
+      </div>
+      <div class="out-h"><h3>Comando pronto</h3><button class="btn btn-p btn-s" type="button" id="b-copy">Copiar comando</button></div>
+      <pre class="out" id="out"></pre>
+      <div class="ai">
+        <a class="btn btn-g btn-s" id="go-gpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir no ChatGPT</a>
+        <a class="btn btn-g btn-s" id="go-claude" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir no Claude</a>
+        <a class="btn btn-g btn-s" id="go-gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener">Abrir no Gemini</a>
+      </div>
+      <p class="ai-note">Ao abrir uma IA, o comando é copiado automaticamente. Se ele não aparecer escrito, é só colar.</p>
+      <div class="cta-box" id="cta"><p><b>Seu anúncio está pronto.</b> Que tal transformar as fotos desse imóvel em um vídeo profissional, entregue em até 48 horas?</p><a class="btn btn-a btn-s" href="/#planos">Ver planos de vídeo</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="lib" id="biblioteca"><div class="wrap">
+  <p class="eyebrow">Biblioteca</p>
+  <h2>Todos os comandos de IA para o mercado imobiliário.</h2>
+  <p class="lead">Cada comando foi escrito para um problema real do corretor: diz à IA quem ela deve ser, quais dados usar, o que entregar e o que não pode inventar. Abra para ler o texto completo ou personalize no gerador.</p>
+  {{LIBRARY}}
+</div></section>
+
+<section class="faq" id="duvidas"><div class="wrap">
+  <p class="eyebrow">Dúvidas</p>
+  <h2>IA para corretores: perguntas frequentes.</h2>
+  {{FAQ}}
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div>
+    <p class="eyebrow">Vídeo Imóvel</p>
+    <h2>O texto você já tem. <em>Agora mostre o imóvel em vídeo.</em></h2>
+    <p>Você envia as fotos, inclusive as de celular. A gente trata as imagens e entrega um vídeo vertical em até 48 horas, pronto para portais, Instagram e WhatsApp.</p>
+  </div>
+  <div><a class="btn btn-p" href="/#planos">Ver planos e valores</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© Vídeo Imóvel · Central de IA para Corretores</span><span>ChatGPT, Claude e Gemini são marcas de seus respectivos donos. A Vídeo Imóvel não tem vínculo com essas empresas.</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script type="application/ld+json">{{JSONLD}}</script>
+<script src="prompts.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var cats={};VI_CATS.forEach(function(c){cats[c[0]]=c[1]});
+var cur=null,catF='',vals={};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function chips(){var h='<button class="chip" type="button" data-c="" aria-pressed="true">Todos</button>';VI_CATS.forEach(function(c){h+='<button class="chip" type="button" data-c="'+c[0]+'" aria-pressed="false">'+esc(c[1])+'</button>'});$('chips').innerHTML=h}
+function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function list(){var q=norm($('q').value.trim()),h='';
+ VI_PROMPTS.forEach(function(p){if(catF){if(p.cat!==catF)return}if(q){if(norm(p.t+' '+p.d+' '+cats[p.cat]+' '+p.p).indexOf(q)<0)return}
+  h+='<li><button class="item" type="button" data-id="'+p.id+'"'+((cur?cur.id===p.id:false)?' aria-current="true"':'')+'><small>'+esc(cats[p.cat])+'</small><b>'+esc(p.t)+'</b><span>'+esc(p.d)+'</span></button></li>'});
+ $('list').innerHTML=h||'<li class="status">Nenhum comando encontrado.</li>'}
+function open(id,scroll){var p=VI_PROMPTS.filter(function(x){return x.id===id})[0];if(!p)return;cur=p;vals={};
+ $('e-cat').textContent=cats[p.cat];$('e-t').textContent=p.t;$('e-d').textContent=p.d;
+ var h='';p.f.forEach(function(f){var full=f.m?' class="full"':'';
+  h+='<label'+full+'>'+esc(f.l)+(f.m?'<textarea data-k="'+f.k+'" placeholder="Ex.: '+esc(f.ex)+'"></textarea>':'<input data-k="'+f.k+'" placeholder="Ex.: '+esc(f.ex)+'">')+'</label>'});
+ $('fields').innerHTML=h;$('cta').classList.remove('on');render();list();
+ try{history.replaceState(null,'','#'+p.id)}catch(e){}
+ if(scroll){if(window.innerWidth<900)$('editor').scrollIntoView({behavior:'smooth',block:'start'})}}
+function text(){var t=cur.p;cur.f.forEach(function(f){var v=(vals[f.k]||'').trim();t=t.split('{'+f.k+'}').join(v||'['+f.l.toUpperCase()+']')});return t}
+function render(){var t=esc(cur.p),miss=0;
+ cur.f.forEach(function(f){var v=(vals[f.k]||'').trim();if(!v)miss++;
+  t=t.split('{'+f.k+'}').join(v?'<span class="v">'+esc(v)+'</span>':'<mark>['+esc(f.l.toUpperCase())+']</mark>')});
+ $('out').innerHTML=t;
+ [].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.classList.toggle('empty',(vals[el.dataset.k]||'').trim()?false:el.dataset.touched==='1')});
+ $('status').innerHTML=miss?'<b>'+miss+'</b> campo'+(miss>1?'s':'')+' sem preencher':'Tudo preenchido';
+ var q=encodeURIComponent(text());
+ $('go-gpt').href='https://chatgpt.com/?q='+q;$('go-claude').href='https://claude.ai/new?q='+q}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},1800)}
+function copy(silent){var s=text();
+ var done=function(){if(!silent)toast('Comando copiado');if(cur.cta)$('cta').classList.add('on')};
+ if(navigator.clipboard)navigator.clipboard.writeText(s).then(done,function(){fallback(s);done()});else{fallback(s);done()}}
+function fallback(s){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+chips();
+$('chips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;catF=b.dataset.c;[].forEach.call(this.children,function(c){c.setAttribute('aria-pressed',c===b?'true':'false')});list()});
+$('q').addEventListener('input',list);
+$('list').addEventListener('click',function(e){var b=e.target.closest('.item');if(b)open(b.dataset.id,true)});
+$('fields').addEventListener('input',function(e){var k=e.target.dataset.k;if(!k)return;e.target.dataset.touched='1';vals[k]=e.target.value;render()});
+$('b-ex').addEventListener('click',function(){cur.f.forEach(function(f){vals[f.k]=f.ex});[].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.value=vals[el.dataset.k]});render()});
+$('b-clear').addEventListener('click',function(){vals={};[].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.value='';el.dataset.touched=''});$('cta').classList.remove('on');render()});
+$('b-copy').addEventListener('click',function(){copy(false)});
+['go-gpt','go-claude','go-gemini'].forEach(function(i){$(i).addEventListener('click',function(){copy(true);toast('Comando copiado. Cole na IA se precisar.')})});
+document.addEventListener('click',function(e){var u=e.target.closest('[data-use]');if(!u)return;e.preventDefault();open(u.dataset.use,false);$('ferramenta').scrollIntoView({behavior:'smooth'})});
+var h=location.hash.slice(1);open(VI_PROMPTS.some(function(p){return p.id===h})?h:VI_PROMPTS[0].id,false);
+})();
+</script>
+</body>
+</html>
