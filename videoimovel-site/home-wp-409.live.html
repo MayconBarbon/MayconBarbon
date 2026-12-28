@@ -1,0 +1,910 @@
+<!-- wp:html -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+body.elementor-template-canvas{margin:0}
+
+/* Layout: faixas largas alternando claro / escuro, conteúdo em coluna de 1120px, muito respiro; o vídeo do imóvel é o protagonista. */
+:root{
+  --bg:#fbfbfd; --fg:#1d1d1f; --muted:#6b6b73; --line:#dcdce2; --band:#f1f2f5;
+  --ink:#0d1a2e; --ink-fg:#f4f5f8; --ink-muted:#a7b0c0;
+  --brand:#11233b; --brand-fg:#ffffff; --accent:#13a89e;
+  --card:#ffffff; --shadow:0 1px 2px rgba(13,26,46,.06),0 12px 32px rgba(13,26,46,.08);
+  --font-display:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1120px; --r:22px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0a0c; --fg:#f5f5f7; --muted:#a1a1aa; --line:#2a2a30; --band:#141418;
+  --ink:#050a13; --ink-fg:#f4f5f8; --ink-muted:#9aa4b6;
+  --brand:#f5f5f7; --brand-fg:#0a0a0c; --accent:#2cc6b8; --card:#151519;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.35); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0a0c; --fg:#f5f5f7; --muted:#a1a1aa; --line:#2a2a30; --band:#141418;
+  --ink:#050a13; --ink-fg:#f4f5f8; --ink-muted:#9aa4b6;
+  --brand:#f5f5f7; --brand-fg:#0a0a0c; --accent:#2cc6b8; --card:#151519;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.35); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);letter-spacing:-.025em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.6rem,6.2vw,4.8rem);font-weight:800}
+h2{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:700}
+h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0;max-width:62ch}
+.eyebrow{font-family:var(--font-display);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:clamp(1.1rem,1.6vw,1.3rem);color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:.55em;font:600 1rem/1 var(--font-body);padding:.95em 1.5em;border-radius:999px;text-decoration:none;border:1px solid transparent;transition:transform .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--brand);color:var(--brand-fg)}
+.btn-ghost{color:var(--fg);border-color:var(--line)}
+.btn-ghost:hover{background:var(--band)}
+.link{color:var(--accent);font-weight:600;text-decoration:none}
+.link:hover{text-decoration:underline}
+
+/* navegação */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.05rem var(--font-display);letter-spacing:-.01em}
+.brand img{width:30px;height:auto}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.92rem}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--fg)}
+.nav .btn{padding:.6em 1.1em;font-size:.88rem}
+@media (max-width:1000px){.nav ul{gap:16px;font-size:.86rem}.nav ul a{white-space:nowrap}}
+@media (max-width:820px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding-block:clamp(48px,8vw,104px) clamp(56px,8vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero-copy{display:grid;gap:26px;min-width:0}
+.hero h1 span{display:block;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.fine{font-size:.9rem;color:var(--muted)}
+.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/19.2;border-radius:46px;padding:11px;background:linear-gradient(160deg,#2a2d33,#0e0f12);box-shadow:0 30px 80px rgba(13,26,46,.28),inset 0 0 0 1px rgba(255,255,255,.08);position:relative}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:36px;background:#111}
+.phone::after{content:"";position:absolute;top:22px;left:50%;translate:-50% 0;width:84px;height:24px;border-radius:20px;background:#000}
+.tag{position:absolute;left:-18px;bottom:46px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.82rem;line-height:1.35;box-shadow:var(--shadow)}
+.tag b{display:block;font-family:var(--font-display)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.tag{left:8px}}
+
+/* públicos */
+.audience{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.audience .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.audience article{padding:34px 28px 36px 0;display:grid;gap:8px;align-content:start;min-width:0}
+.audience article+article{padding-left:28px;border-left:1px solid var(--line)}
+.audience p{color:var(--muted);font-size:.98rem}
+.audience article{position:relative}
+.aud-go{margin-top:6px;font-weight:600;font-size:.95rem;color:var(--accent);text-decoration:none}
+.aud-go::after{content:"";position:absolute;inset:0}
+.audience h3{transition:color .2s}
+.audience article:hover h3,.audience article:focus-within h3{color:var(--accent)}
+.aud-go:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.plan{scroll-margin-top:96px}
+.plan:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+@media (max-width:760px){.audience .wrap{grid-template-columns:1fr}.audience article,.audience article+article{padding:26px 0;border-left:0}.audience article+article{border-top:1px solid var(--line)}}
+
+section{padding-block:clamp(72px,10vw,128px)}
+.head{display:grid;gap:16px;margin-bottom:48px}
+
+
+/* serviços */
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.service{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;display:grid;gap:10px;align-content:start;min-width:0}
+.service p{color:var(--muted);font-size:.98rem}
+@media (max-width:760px){.services{grid-template-columns:1fr}}
+
+/* antes e depois */
+.dark{background:var(--ink);color:var(--ink-fg)}
+.dark .lead,.dark .fine{color:var(--ink-muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs button{font:600 .92rem var(--font-body);padding:.7em 1.15em;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--ink-fg);cursor:pointer}
+.tabs button[aria-selected="true"]{background:#f5f5f7;color:#0d1a2e;border-color:#f5f5f7}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center}
+.ab[hidden]{display:none}
+.ab .txt{display:grid;gap:12px;min-width:0}
+.ab .txt p{color:var(--ink-muted);font-size:.98rem}
+.ab.tall .compare{width:min(100%,calc(74vh * .8));justify-self:center}
+@media (max-width:860px){.ab{grid-template-columns:1fr;gap:20px}}
+.compare{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:var(--ar,1600/809);width:100%;user-select:none;touch-action:pan-y;background:#111}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.compare .bar{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;translate:-1px 0;pointer-events:none}
+.compare .bar::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;translate:-50% -50%;border-radius:50%;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.compare .bar::before{content:"⟷";position:absolute;top:50%;left:50%;translate:-50% -50%;z-index:1;color:#0d1a2e;font-size:18px;font-weight:700}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.chip{position:absolute;top:16px;padding:6px 12px;border-radius:999px;font-size:.78rem;font-weight:600;background:rgba(10,15,25,.62);color:#fff;backdrop-filter:blur(6px);pointer-events:none}
+.chip.l{left:16px}.chip.r{right:16px}
+.compare-note{margin-top:32px}
+
+/* foto que vira vídeo */
+.demos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.demo{margin:0;display:grid;gap:14px;align-content:start;min-width:0}
+.demo .media{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#111}
+.demo .media img,.demo .media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.demo .media video{opacity:0;transition:opacity .35s}
+.demo.playing .media video{opacity:1}
+.seg{position:absolute;left:50%;bottom:14px;translate:-50% 0;display:flex;padding:4px;border-radius:999px;background:rgba(10,15,25,.62);backdrop-filter:blur(8px)}
+.seg button{font:600 .82rem var(--font-body);padding:.55em 1em;border:0;border-radius:999px;background:transparent;color:#fff;cursor:pointer}
+.seg button[aria-pressed="true"]{background:#fff;color:#0d1a2e}
+.demo .media .pill{position:absolute;top:12px;left:12px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.9);color:#0d1a2e}
+.demo .media .pill.ia{background:var(--accent);color:#fff}
+.demo figcaption{display:grid;gap:6px}
+.demo figcaption p{color:var(--muted);font-size:.95rem}
+@media (max-width:900px){.demos{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:min(78vw,320px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.demo{scroll-snap-align:start}}
+
+/* o que a IA faz */
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rules article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;display:grid;gap:16px;align-content:start;min-width:0}
+.rules ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.rules li{padding-left:34px;position:relative}
+.rules li::before{position:absolute;left:0;top:.05em;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.rules .yes li::before{content:"✓";background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
+.rules .no li::before{content:"✕";background:color-mix(in srgb,#d4483b 16%,transparent);color:#d4483b}
+.rules small{display:block;color:var(--muted);font-size:.88rem}
+@media (max-width:760px){.rules{grid-template-columns:1fr}}
+
+/* assistente de plano */
+.wizard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;margin-bottom:28px;display:grid;gap:24px}
+.wizard .q{display:grid;gap:12px;border:0;margin:0;padding:0;min-width:0}
+.wizard legend{font:700 1.05rem var(--font-display);padding:0;margin-bottom:12px}
+.wizard legend span{color:var(--accent);margin-right:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opts span{display:inline-block;padding:.65em 1.1em;border-radius:999px;border:1px solid var(--line);font-size:.94rem;cursor:pointer;background:var(--bg)}
+.opts input:checked+span{background:var(--brand);color:var(--brand-fg);border-color:var(--brand)}
+.opts input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.result{border-top:1px solid var(--line);padding-top:22px;display:grid;gap:14px}
+.result h3 b{color:var(--accent)}
+.result p{color:var(--muted)}
+.plan.match{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),var(--shadow)}
+
+
+/* blog na home */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;display:grid;grid-template-rows:auto 1fr;min-width:0;transition:transform .2s ease}
+.post:hover{transform:translateY(-2px)}
+.post img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.post div{padding:20px 22px 24px;display:grid;gap:8px;align-content:start}
+.post p{color:var(--muted);font-size:.93rem}
+.post span{color:var(--accent);font-weight:600;font-size:.9rem}
+@media (max-width:900px){.posts{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:min(80vw,320px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.post{scroll-snap-align:start}}
+.m-blog{display:none;text-decoration:none;font-size:.92rem;font-weight:600;color:var(--fg)}
+.brand,.nav .btn{white-space:nowrap}
+@media (max-width:820px){.m-blog{display:inline;margin-left:auto}.nav .m-blog+.btn{margin-left:14px}.nav .wrap{gap:14px}}
+
+
+/* espaços em São Paulo */
+.sp{background:#07090d;color:#f4f5f8;overflow:hidden}
+.sp .eyebrow{color:#c8a96a}
+.sp-head{display:grid;grid-template-columns:1.1fr .9fr;gap:20px 56px;align-items:end;margin-bottom:40px}
+.sp-head h2{font-size:clamp(2.2rem,4.8vw,3.8rem);letter-spacing:-.03em}
+.sp-head h2 em{font-style:normal;color:#c8a96a}
+.sp-head .lead{color:#b4bccb}
+@media (max-width:860px){.sp-head{grid-template-columns:1fr}}
+.sp-hero{position:relative;margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8;background:#111}
+.sp-hero img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sp-hero:hover img{transform:scale(1.02)}
+.sp-hero figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:end;gap:16px;padding:64px 28px 24px;background:linear-gradient(transparent,rgba(4,6,10,.78))}
+.sp-hero figcaption b{display:block;font:700 clamp(1.1rem,2vw,1.5rem) var(--font-display)}
+.sp-hero figcaption span{font-size:.9rem;color:#c9cfdb}
+@media (max-width:640px){.sp-hero{aspect-ratio:4/3}.sp-hero figcaption{padding:48px 14px 14px}.sp-hero figcaption span{font-size:.78rem}.sp-open{padding:.6em .95em;font-size:.82rem}}
+.sp-open{display:inline-flex;align-items:center;gap:8px;font:600 .88rem var(--font-body);color:#0d1a2e;background:rgba(255,255,255,.92);border:0;border-radius:999px;padding:.7em 1.1em;cursor:pointer;white-space:nowrap}
+.sp-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(176px,19vw,266px);gap:14px 12px;margin-top:14px}
+.sp-grid.compact figure:nth-child(n+5){display:none}
+.sp-grid.compact .sp-a{grid-column:auto;grid-row:auto}
+.sp-more-wrap{grid-column:1/-1;display:flex;justify-content:center;margin:18px 0 0;width:100%;max-width:none!important}
+.sp .sp-more{background:transparent!important;color:#f4f5f8!important;border:1px solid rgba(244,245,248,.45)!important}
+.sp-grid figure{margin:0;display:grid;grid-template-rows:1fr auto;gap:7px;min-width:0;min-height:0}
+.sp-grid button{position:relative;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#111;min-width:0;min-height:0}
+.sp-grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.sp-grid button:hover img,.sp-grid button:focus-visible img{transform:scale(1.04)}
+.sp-grid span{position:absolute;left:12px;bottom:12px;font-size:.78rem;font-weight:600;padding:5px 11px;border-radius:999px;background:rgba(5,8,14,.62);color:#fff;backdrop-filter:blur(6px)}
+.sp-grid figcaption{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:#8e96a6;padding-left:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-a{grid-column:span 2;grid-row:span 2}.sp-f,.sp-i,.sp-j{grid-column:span 2}
+@media (max-width:760px){.sp-grid{grid-template-columns:1fr 1fr;grid-auto-rows:172px}.sp-a,.sp-f,.sp-i,.sp-j{grid-column:span 2;grid-row:span 1}.sp-a{grid-row:span 1}}
+.sp-cta{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 32px;padding:28px 30px;border:1px solid rgba(200,169,106,.35);border-radius:var(--r);background:linear-gradient(120deg,rgba(200,169,106,.10),rgba(255,255,255,.02))}
+.sp-cta h3{font-size:1.35rem}
+.sp-cta p{color:#b4bccb;font-size:.98rem;margin-top:6px}
+.sp-cta .btn-ghost{color:#f4f5f8;border-color:rgba(255,255,255,.25)}
+.sp-cta .btn-ghost:hover{background:rgba(255,255,255,.08)}
+.sp-box{border:0;padding:0;background:#05070b;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;color:#fff}
+.sp-box::backdrop{background:rgba(3,5,8,.94)}
+.sp-box[open]{display:grid;grid-template-rows:auto 1fr auto}
+.sp-bar{display:flex;justify-content:space-between;align-items:center;padding:14px max(16px,env(safe-area-inset-left,0px))}
+.sp-bar span{font-size:.9rem;color:#c9cfdb}
+.sp-box img{width:100%;height:100%;object-fit:contain;min-height:0}
+.sp-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(16px,env(safe-area-inset-left,0px)) max(18px,env(safe-area-inset-bottom,0px))}
+.sp-nav p{flex:1;text-align:center;font-size:.92rem;color:#dfe3ea;max-width:none}
+.sp-ctl{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:1.2rem;cursor:pointer;flex:none}
+.sp-ctl:hover{background:rgba(255,255,255,.18)}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{background:var(--band);border-radius:var(--r);padding:32px 28px;display:grid;gap:12px;align-content:start;counter-increment:s;min-width:0}
+.steps li::before{content:counter(s);font:800 2.4rem/1 var(--font-display);color:var(--accent)}
+.steps p{color:var(--muted);font-size:.98rem}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* portfólio */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.grid figure{margin:0;position:relative;border-radius:18px;overflow:hidden;background:var(--band);min-width:0}
+.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.grid figure:hover img{transform:scale(1.035)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;font-size:.85rem;line-height:1.35;color:#fff;background:linear-gradient(transparent,rgba(5,10,20,.72))}
+.grid figcaption b{display:block;font-family:var(--font-display);font-size:.98rem}
+.g-a{grid-column:span 7}.g-b{grid-column:span 5}.g-c{grid-column:span 4}.g-d{grid-column:span 4}.g-e{grid-column:span 4}.g-f{grid-column:span 5}.g-g{grid-column:span 7}
+.g-a img,.g-g img{aspect-ratio:16/10}.g-b img,.g-f img{aspect-ratio:8/7}
+@media (max-width:820px){.grid{grid-template-columns:1fr 1fr}.grid figure{grid-column:span 1!important}.g-a,.g-g{grid-column:span 2!important}.grid img{aspect-ratio:4/3!important;height:auto!important}}
+@media (max-width:480px){.grid{grid-template-columns:1fr}.grid figure,.g-a,.g-g{grid-column:span 1!important}}
+.more{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+
+
+/* banco de vídeos */
+.reels-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:36px}
+.reels-nav{display:flex;gap:10px}
+.reels-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1.1rem;cursor:pointer}
+.reels-nav button:hover{background:var(--band)}
+.reels{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(200px,24vw,260px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;overscroll-behavior-x:contain}
+.reel{scroll-snap-align:start;margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:#111;cursor:pointer}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel figcaption{position:absolute;inset:auto 0 0 0;padding:48px 16px 16px;color:#fff;font-size:.85rem;line-height:1.35;background:linear-gradient(transparent,rgba(5,10,20,.78))}
+.reel figcaption b{display:block;font-family:var(--font-display);font-size:1rem}
+.reel .pill{position:absolute;top:12px;left:12px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.88);color:#0d1a2e}
+.reel .pill.ia{background:var(--accent);color:#fff}
+.reels-note{margin-top:14px}
+
+/* captação */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.split .copy{display:grid;gap:20px;min-width:0}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ticks li{padding-left:28px;position:relative}
+.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);rotate:-45deg}
+@media (max-width:820px){.split{grid-template-columns:1fr;gap:32px}}
+
+/* planos */
+.band{background:var(--band)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;display:grid;gap:18px;grid-template-rows:auto 1fr auto;min-width:0}
+.plan.featured{border-color:var(--accent);box-shadow:var(--shadow)}
+.plan .qty{font-size:.95rem;color:var(--muted)}
+.price{font:800 2rem/1 var(--font-display);letter-spacing:-.02em}
+.price small{display:block;font:500 .8rem var(--font-body);color:var(--muted);letter-spacing:0;margin-bottom:6px}
+.plan .ticks{font-size:.95rem}
+.badge{justify-self:start;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
+
+/* dúvidas */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;font:700 1.12rem var(--font-display);display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:500;color:var(--muted);transition:rotate .2s}
+.faq details[open] summary::after{rotate:45deg}
+.faq p{margin-top:12px;color:var(--muted)}
+
+/* chamada final */
+.final{text-align:left}
+.final .wrap{display:grid;gap:26px}
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.num{font:700 1.3rem var(--font-display);user-select:all;font-variant-numeric:tabular-nums}
+
+footer{border-top:1px solid var(--line);padding-block:32px;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+
+/* movimento: elementos já visíveis em repouso; animação só onde o navegador suporta scroll-driven */
+@keyframes rise{from{opacity:.001;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-copy>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy>*:nth-child(2){animation-delay:.08s}.hero-copy>*:nth-child(3){animation-delay:.16s}.hero-copy>*:nth-child(4){animation-delay:.24s}.hero-copy>*:nth-child(5){animation-delay:.32s}
+.phone{animation:rise 1.1s .2s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){
+  @keyframes lift{from{transform:translateY(18px)}to{transform:none}}
+  .reveal{animation:lift linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.case{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(36px,5vw,64px);padding:clamp(24px,4vw,48px);background:var(--ink);color:var(--ink-fg);border-radius:28px}
+.case h3{font-family:var(--font-display);font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1.15;margin:.4em 0 .5em}
+.case p{color:var(--ink-muted);margin:0 0 1em}
+.case ul{list-style:none;padding:0;margin:0 0 1.4em;display:flex;flex-wrap:wrap;gap:8px}
+.case li{border:1px solid color-mix(in srgb,var(--ink-fg) 22%,transparent);border-radius:999px;padding:6px 14px;font-size:.88rem}
+.case .link{color:#2cc6b8}
+.case-vids figure{margin:0;min-width:0}
+.case-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.case-vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
+.case-wide{grid-template-columns:.8fr 1.2fr}
+.ia-strip{padding:clamp(20px,3vw,32px) 0}
+.ia-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);background:var(--card);width:calc(100% - 32px)}
+.ia-strip .eyebrow{margin:0 0 6px}
+.ia-strip h2{font-size:clamp(1.15rem,2vw,1.5rem);max-width:40ch;margin:0}
+.nav ul a{white-space:nowrap}
+@media (max-width:1240px){.nav ul{gap:16px!important;font-size:.86rem}.nav ul li:nth-child(3),.nav ul li:nth-child(9){display:none}}
+@media (max-width:980px){.nav ul li:nth-child(6){display:none}}
+.case-ai{grid-template-columns:1fr;gap:28px}
+.case-ai .ai-head{max-width:760px}
+.yt-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.yt{margin:0;min-width:0}
+.yt button{all:unset;cursor:pointer;display:block;position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000 center/cover no-repeat}
+.yt button::after{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.yt button::before{content:"";position:absolute;left:50%;top:50%;margin:-14px 0 0 -8px;border-left:24px solid #0d1a2e;border-top:14px solid transparent;border-bottom:14px solid transparent;z-index:1}
+.yt button:focus-visible{outline:3px solid #2cc6b8;outline-offset:3px}
+.yt iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;display:block}
+.yt figcaption{font-size:.78rem;color:var(--ink-muted);margin-top:8px;text-align:center}
+@media (max-width:820px){.yt-grid{grid-template-columns:1fr}}
+.wide-vid{margin:0;min-width:0}
+.wide-vid video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#000;display:block}
+.wide-vid figcaption{font-size:.78rem;color:var(--ink-muted);margin-top:8px;text-align:center}
+.case-vids figcaption{font-size:.78rem;color:var(--ink-muted);margin-top:6px;text-align:center}
+@media (max-width:820px){.case{grid-template-columns:1fr}}
+.prem{background:#0b0f17;color:#f4f5f8;padding-block:clamp(64px,9vw,112px)}
+.prem .pw{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.prem video{width:100%;max-width:400px;aspect-ratio:9/16;object-fit:cover;border-radius:24px;display:block;margin-inline:auto;box-shadow:0 30px 80px rgba(0,0,0,.5);background:#000}
+.prem .eyebrow{color:#e2c48a}
+.prem h2{font-size:clamp(2rem,4.4vw,3.3rem);margin:.3em 0 .5em}
+.prem h2 em{font-style:normal;color:#e2c48a}
+.prem p{color:#aab3c2}
+.prem ul{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:12px}
+.prem li{padding-left:28px;position:relative;color:#e6e9ef}
+.prem li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:2px;background:#e2c48a}
+.prem .cred{font-size:.85rem;color:#8b94a5;margin-top:12px;text-align:center}
+.prem .btn-primary{--brand:#e2c48a;--brand-fg:#1b1407}
+@media (max-width:820px){.prem .pw{grid-template-columns:1fr}}
+
+.sp-grid.compact .sp-a{grid-column:auto!important;grid-row:auto!important}
+</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Vídeo Imóvel","url":"https://videoimovel.com.br/","logo":"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-logo.png","telephone":"+55-19-99861-2626","sameAs":["https://www.instagram.com/video.imoveloficial/"],"areaServed":{"@type":"Country","name":"Brasil"},"description":"Vídeos de imóveis feitos a partir de fotos, tratamento de fotos, aprimoramento com IA e captação com drone, com atendimento em todo o Brasil."}
+</script>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-logo-mark.png" alt="" width="30" height="24">Vídeo Imóvel</a>
+    <ul>
+      <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="/assinatura/">Assinatura</a></li>
+      <li><a href="/construtoras/">Studio 3D</a></li>
+      <li><a href="/ia-para-corretores/">IA para corretores</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <a class="m-blog" href="/blog/">Blog</a>
+  </div>
+</header>
+
+<main id="topo">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Vídeo imobiliário com IA</p>
+        <h1 id="h1">Vídeo de imóvel profissional <span>feito a partir das suas fotos.</span></h1>
+        <p class="lead">Você envia as fotos do imóvel, inclusive as feitas com celular. A equipe do Vídeo Imóvel trata as imagens, monta o vídeo e entrega em até 5 dias, pronto para ZAP, OLX, outras plataformas digitais, redes sociais e anúncios.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20transformar%20as%20fotos%20do%20meu%20im%C3%B3vel%20em%20v%C3%ADdeo." target="_blank" rel="noopener">Enviar fotos pelo WhatsApp</a>
+          <a class="btn btn-ghost" href="#portfolio">Ver portfólio</a>
+        </div>
+        <p class="fine">Vídeo pronto em até 5 dias · Atendimento em todo o Brasil · das 8h às 20h</p>
+      </div>
+      <div class="phone">
+        <video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hero-sp-full.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hero-sp-poster.jpg" autoplay muted loop playsinline aria-label="Tour em vídeo de um edifício residencial em São Paulo: fachada, sala, quarto, piscina coberta, lavanderia e mini market"></video>
+        <div class="tag"><b>Pronto para Reels</b>Vertical 9:16, com trilha</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="audience" aria-label="Para quem é">
+    <div class="wrap">
+      <article class="reveal"><h3>Imobiliárias</h3><p>Padronize a apresentação da carteira e publique vídeos em escala, sem tirar a equipe da rotina de atendimento.</p><a class="aud-go" href="/assinatura/">Ver os planos mensais →</a></article>
+      <article class="reveal"><h3>Corretores e proprietários</h3><p>Transforme as fotos que você já tem em um vídeo para o anúncio, o WhatsApp e as redes sociais.</p><a class="aud-go" href="#planos">Ver os pacotes por vídeo →</a></article>
+      <article class="reveal"><h3>Anfitriões de temporada</h3><p>Mostre o espaço em movimento nas redes e nos seus canais de divulgação, mesmo partindo de fotos de celular.</p><a class="aud-go" href="#plan-plus">Ver o pacote Plus →</a></article>
+    </div>
+  </div>
+
+  <section class="ia-strip" aria-label="Central de IA para Corretores">
+    <div class="wrap">
+      <div><p class="eyebrow">Grátis para corretores · sem cadastro</p><h2>Central de IA: 26 comandos prontos para anúncios, WhatsApp, captação e redes sociais.</h2></div>
+      <a class="btn btn-primary" href="/ia-para-corretores/">Usar a Central grátis →</a>
+    </div>
+  </section>
+
+  <section id="videos" aria-labelledby="h-videos">
+    <div class="wrap">
+      <div class="reels-head reveal">
+        <div class="head" style="margin:0">
+          <p class="eyebrow">Banco de vídeos</p>
+          <h2 id="h-videos">Veja os vídeos em movimento.</h2>
+          <p class="lead">Vídeos verticais prontos para Reels, Stories, portais e anúncios. Toque em um vídeo para pausar.</p>
+        </div>
+        <div class="reels-nav"><button type="button" id="rv-prev" aria-label="Vídeos anteriores">←</button><button type="button" id="rv-next" aria-label="Próximos vídeos">→</button></div>
+      </div>
+      <div class="reels" id="reels">
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-edificio.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-edificio.jpg" muted loop playsinline preload="none" aria-label="Edifício em São Paulo: fachada com o céu passando"></video><span class="pill">Destaque · SP</span><figcaption><b>Edifício residencial</b>São Paulo · fachada, studio e lazer</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ap0933.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ap0933.jpg" muted loop playsinline preload="none" aria-label="Apartamento no Residencial Estação Paulista, Piracicaba: sala, varanda gourmet, quartos e lazer em tela dividida"></video><span class="pill">Menegalli · Piracicaba</span><figcaption><b>Apartamento · Estação Paulista</b>Fotos do anúncio em tela dividida</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-so0342.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-so0342.jpg" muted loop playsinline preload="none" aria-label="Sobrado no Park Campestre, Piracicaba: piscina com raia, gourmet, suítes e jardim em tela dividida"></video><span class="pill">Menegalli · Piracicaba</span><figcaption><b>Sobrado · Park Campestre</b>Piscina com raia de 15 m e 5 suítes</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ca0438.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ca0438.jpg" muted loop playsinline preload="none" aria-label="Casa comercial na Avenida Independência, Piracicaba: fachada, terreno e área livre em tela dividida"></video><span class="pill">Menegalli · Piracicaba</span><figcaption><b>Casa comercial · Centro</b>Terreno de 1.558 m² na Av. Independência</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-alto-padrao-condominio.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-alto-padrao-condominio.jpg" muted loop playsinline preload="none" aria-label="Casa em condomínio: Pé-direito duplo e piscina de raia"></video><span class="pill ia">Alto padrão · IA</span><figcaption><b>Casa em condomínio</b>Pé-direito duplo e piscina de raia</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-fazenda-caacupe.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-fazenda-caacupe.jpg" muted loop playsinline preload="none" aria-label="Fazenda Caacupé, Iporanga: drone, casa, piscina e rio"></video><span class="pill">Campo · Drone</span><figcaption><b>Fazenda Caacupé</b>Iporanga · PETAR · drone e fotos</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-fazenda-cambui.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-fazenda-cambui.jpg" muted loop playsinline preload="none" aria-label="Fazenda em Cambuí, Minas Gerais: imagens aéreas de morros e pastagens"></video><span class="pill">Grandes áreas · Drone</span><figcaption><b>Fazenda em Cambuí</b>Minas Gerais · imagens aéreas</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hotel-guaruja-verao.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hotel-guaruja-verao.jpg" muted loop playsinline preload="none" aria-label="Hotel Casa Grande visto de cima, em Guarujá: resort de arquitetura colonial, pátio, piscina, praia e mar"></video><span class="pill">Hotel · Drone</span><figcaption><b>Hotel Casa Grande</b>Guarujá-SP · visto de cima</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rj-frente-mar.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rj-frente-mar.jpg" muted loop playsinline preload="none" aria-label="Apartamento no RJ: Noite, luz quente e vista da orla"></video><span class="pill">Frente ao mar</span><figcaption><b>Apartamento no RJ</b>Noite, luz quente e vista da orla</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-casa-paulo-ia.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-casa-paulo-ia.jpg" muted loop playsinline preload="none" aria-label="Casa alto padrão: fotos reais com movimento criado por IA"></video><span class="pill ia">IA</span><figcaption><b>Casa alto padrão</b>Fotos reais com movimento criado por IA</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rj-vista-orla.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rj-vista-orla.jpg" muted loop playsinline preload="none" aria-label="Apartamento 3, RJ: Piscina, quadra e avenida arborizada"></video><span class="pill">Frente ao mar</span><figcaption><b>Apartamento 3, RJ</b>Piscina, quadra e avenida arborizada</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-chacara.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-chacara.jpg" muted loop playsinline preload="none" aria-label="Chácara: Varanda, jardim e vista para os morros"></video><span class="pill ia">Campo · IA</span><figcaption><b>Chácara</b>Varanda, jardim e vista para os morros</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rieti-lazer.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-rieti-lazer.jpg" muted loop playsinline preload="none" aria-label="Residencial Rieti: Áreas comuns com textos na tela"></video><span class="pill">Condomínio</span><figcaption><b>Residencial Rieti</b>Áreas comuns com textos na tela</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-canada-piscinas.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-canada-piscinas.jpg" muted loop playsinline preload="none" aria-label="Canadá Residencial: Piscinas, academia e quiosque"></video><span class="pill">Lançamento</span><figcaption><b>Canadá Residencial</b>Piscinas, academia e quiosque</figcaption></figure>
+        <figure class="reel"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-casa-paulo-real.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-reels-casa-paulo-real.jpg" muted loop playsinline preload="none" aria-label="Casa alto padrão: Gravado no local e editado na vertical"></video><span class="pill">Captação</span><figcaption><b>Casa alto padrão</b>Gravado no local e editado na vertical</figcaption></figure>
+      </div>
+      <p class="fine reels-note">Os vídeos marcados com IA receberam movimento criado por inteligência artificial a partir de fotos reais.</p>
+    </div>
+  </section>
+
+  <section id="servicos" class="band" aria-labelledby="h-serv">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Serviços</p>
+        <h2 id="h-serv">Vídeo, foto e IA para apresentar imóveis com fidelidade.</h2>
+        <p class="lead">Quatro formas de mostrar o imóvel melhor, sempre a partir do que ele é de verdade.</p>
+      </div>
+      <div class="services">
+        <article class="service reveal"><h3>Vídeos de imóveis</h3><p>Transformamos as fotos do imóvel em vídeo, com movimento, ritmo e trilha, nos formatos vertical e horizontal.</p></article>
+        <article class="service reveal"><h3>Tratamento de fotos</h3><p>Correção de luz, cor, nitidez e enquadramento, para que cada ambiente apareça como é, com mais clareza.</p></article>
+        <article class="service reveal"><h3>Aprimoramento com IA</h3><p>Movimento, profundidade e redecoração virtual quando você pedir, preservando as características reais do imóvel.</p></article>
+        <article class="service reveal"><h3>Captação no local e drone</h3><p>Fotografia, vídeo e imagens aéreas para imóveis de alto padrão, chácaras, fazendas, empreendimentos e espaços comerciais.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="antes-e-depois" class="dark" aria-labelledby="h-antes">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Antes e depois</p>
+        <h2 id="h-antes">Arraste a barra e veja a diferença.</h2>
+        <p class="lead">Três exemplos reais do nosso trabalho. Escolha um e arraste a barra sobre a imagem para comparar.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Exemplos de antes e depois">
+        <button role="tab" id="t-trat" aria-controls="ab-trat" aria-selected="true">Tratamento de foto</button>
+        <button role="tab" id="t-cel" aria-controls="ab-cel" aria-selected="false" tabindex="-1">Foto de celular</button>
+        <button role="tab" id="t-decor" aria-controls="ab-decor" aria-selected="false" tabindex="-1">Redecoração virtual</button>
+      </div>
+      <div class="ab tall" id="ab-trat" role="tabpanel" aria-labelledby="t-trat">
+        <div class="compare" style="--pos:50%;--ar:1000/1249">
+          <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-trat-0.webp" alt="Área da piscina de uma chácara, foto original sem tratamento" width="1000" height="1249" loading="lazy">
+          <img class="after" src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-trat-1.webp" alt="A mesma área da piscina depois do tratamento de luz, cor e nitidez" width="1000" height="1249" loading="lazy">
+          <span class="chip l">Foto original</span><span class="chip r">Foto tratada</span>
+          <div class="bar" aria-hidden="true"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar: Foto original e Foto tratada">
+        </div>
+        <div class="txt"><h3>Mais luz e cor, o mesmo imóvel.</h3><p>Corrigimos exposição, cor, nitidez e alinhamento. A piscina, o deck e o jardim são os mesmos da foto original: nada foi acrescentado ou removido.</p></div>
+      </div>
+      <div class="ab tall" id="ab-cel" role="tabpanel" aria-labelledby="t-cel" hidden>
+        <div class="compare" style="--pos:50%;--ar:1000/1249">
+          <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-cel-0.webp" alt="Sala de uma chácara fotografada com celular, sem tratamento" width="1000" height="1249" loading="lazy">
+          <img class="after" src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-cel-1.webp" alt="A mesma sala depois da correção de luz, cor e perspectiva" width="1000" height="1249" loading="lazy">
+          <span class="chip l">Foto de celular</span><span class="chip r">Foto tratada</span>
+          <div class="bar" aria-hidden="true"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar: Foto de celular e Foto tratada">
+        </div>
+        <div class="txt"><h3>Foto de celular, resultado profissional.</h3><p>Esta foto foi feita com celular. Ajustamos luz, cor e linhas tortas para o ambiente aparecer como ele é, com mais clareza. Os móveis, o piso e as paredes continuam os mesmos.</p></div>
+      </div>
+      <div class="ab" id="ab-decor" role="tabpanel" aria-labelledby="t-decor" hidden>
+        <div class="compare" style="--pos:50%;--ar:1600/809">
+          <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-decor-0.webp" alt="Sala de pé-direito duplo com sofás de couro, foto original" width="1600" height="809" loading="lazy">
+          <img class="after" src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ab-decor-1.webp" alt="A mesma sala com sofá laranja e móveis novos, simulação feita com IA" width="1600" height="809" loading="lazy">
+          <span class="chip l">Foto original</span><span class="chip r">Simulação com IA</span>
+          <div class="bar" aria-hidden="true"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar: Foto original e Simulação com IA">
+        </div>
+        <div class="txt"><h3>Redecoração virtual com IA.</h3><p>Paredes, piso e janelas continuam os mesmos; a mobília e a iluminação decorativa da direita foram simuladas, para ajudar quem procura imóvel a imaginar o espaço em uso.</p><p class="fine">Os móveis simulados não fazem parte do imóvel, e a imagem é identificada como simulação.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="foto-em-video" aria-labelledby="h-video">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Foto que vira vídeo</p>
+        <h2 id="h-video">Uma foto parada, um vídeo em movimento.</h2>
+        <p class="lead">Toque em <b>Vídeo</b> para ver o que fazemos a partir de uma única foto. Quando há simulação, ela vem identificada.</p>
+      </div>
+      <div class="demos">
+        <figure class="demo reveal" id="d-movimento">
+          <div class="media">
+            <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-movimento-casa.jpg" alt="Sala de jantar com mesa de madeira integrada à cozinha de uma casa em condomínio" width="720" height="900" loading="lazy">
+            <video muted playsinline loop preload="none" aria-label="Movimento de câmera, vídeo"><source src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-movimento-casa.mp4" type="video/mp4"></video>
+            <span class="pill">Sem simulação</span>
+            <div class="seg" role="group" aria-label="Alternar foto e vídeo"><button type="button" aria-pressed="true" data-v="0">Foto</button><button type="button" aria-pressed="false" data-v="1">Vídeo</button></div>
+          </div>
+          <figcaption><h3>Movimento de câmera</h3><p>Um passeio de câmera da sala de jantar até a cozinha, criado a partir de uma única foto. Nada é acrescentado ao imóvel.</p></figcaption>
+        </figure>
+        <figure class="demo reveal" id="d-anoitecer">
+          <div class="media">
+            <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-anoitecer.jpg" alt="Fachada de sobrado com tijolos aparentes e jardim, foto diurna" width="720" height="900" loading="lazy">
+            <video muted playsinline loop preload="none" aria-label="Do dia ao anoitecer, vídeo"><source src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-anoitecer.mp4" type="video/mp4"></video>
+            <span class="pill ia">Simulação com IA</span>
+            <div class="seg" role="group" aria-label="Alternar foto e vídeo"><button type="button" aria-pressed="true" data-v="0">Foto</button><button type="button" aria-pressed="false" data-v="1">Vídeo</button></div>
+          </div>
+          <figcaption><h3>Do dia ao anoitecer</h3><p>A partir de uma foto diurna da fachada, a IA simula o fim de tarde com as luzes acesas. É uma simulação e vem identificada.</p></figcaption>
+        </figure>
+        <figure class="demo reveal" id="d-decoracao">
+          <div class="media">
+            <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-decoracao.jpg" alt="Sala de pé-direito duplo com sofás de couro, foto original" width="720" height="900" loading="lazy">
+            <video muted playsinline loop preload="none" aria-label="Redecoração em movimento, vídeo"><source src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-ia-decoracao.mp4" type="video/mp4"></video>
+            <span class="pill ia">Simulação com IA</span>
+            <div class="seg" role="group" aria-label="Alternar foto e vídeo"><button type="button" aria-pressed="true" data-v="0">Foto</button><button type="button" aria-pressed="false" data-v="1">Vídeo</button></div>
+          </div>
+          <figcaption><h3>Redecoração em movimento</h3><p>A mobília muda diante de quem assiste. Os móveis novos são simulados; paredes, piso e janelas continuam os mesmos.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="ia" class="band" aria-labelledby="h-ia">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Inteligência artificial com responsabilidade</p>
+        <h2 id="h-ia">O que a IA faz e o que ela nunca faz.</h2>
+        <p class="lead">A IA serve para mostrar melhor o imóvel real. Quem compra ou aluga precisa encontrar, na visita, o mesmo imóvel que viu no anúncio.</p>
+      </div>
+      <div class="rules">
+        <article class="yes reveal">
+          <h3>A IA faz</h3>
+          <ul>
+            <li>Dá movimento às fotos, como se a câmera passeasse pelo ambiente</li>
+            <li>Corrige luz, cor, nitidez e linhas tortas</li>
+            <li>Simula mobília nova, em ambientes vazios ou já mobiliados <small>sempre identificada como simulação</small></li>
+            <li>Simula entardecer ou anoitecer na fachada <small>sempre identificada como simulação</small></li>
+          </ul>
+        </article>
+        <article class="no reveal">
+          <h3>A IA nunca faz</h3>
+          <ul>
+            <li>Mudar metragem, planta ou número de cômodos</li>
+            <li>Trocar piso, revestimentos ou acabamentos</li>
+            <li>Esconder defeitos, infiltrações ou o estado de conservação</li>
+            <li>Inventar vista, vizinhança ou áreas de lazer</li>
+            <li>Apresentar uma simulação como se fosse foto real</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona" aria-labelledby="h-como">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Como funciona</p>
+        <h2 id="h-como">Do envio das fotos ao vídeo pronto, em três passos.</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>Envie as fotos</h3><p>Pelo WhatsApp, feitas com celular ou câmera. O ponto de partida é sempre o material real do imóvel.</p></li>
+        <li class="reveal"><h3>Curadoria e tratamento</h3><p>Nossa equipe seleciona as melhores imagens, corrige luz, cor e enquadramento e usa IA para dar movimento a cada ambiente.</p></li>
+        <li class="reveal"><h3>Vídeo em até 5 dias</h3><p>Depois do aceite da proposta, você recebe o vídeo pronto para portais, redes sociais e anúncios.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="portfolio" class="band" aria-labelledby="h-port">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Portfólio</p>
+        <h2 id="h-port">Portfólio de vídeos e fotos de imóveis.</h2>
+        <p class="lead">Casas de alto padrão, decorados, espaços corporativos, clínicas, rooftops e imagens aéreas com drone. Uma amostra do que já produzimos.</p>
+      </div>
+      <div class="grid">
+        <figure class="g-a reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-casa-paulo-piscina.webp" alt="Piscina com área gourmet integrada em um sobrado" loading="lazy" width="1280" height="662"><figcaption><b>Casa alto padrão</b>Sobrado · fotos, vídeo e IA</figcaption></figure>
+        <figure class="g-b reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-canada-aerea.webp" alt="Vista aérea de bosque com trilhas em um condomínio" loading="lazy" width="1440" height="810"><figcaption><b>Aérea com drone</b>Canadá Residencial, Piracicaba</figcaption></figure>
+        <figure class="g-c reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-bazzanelli-sala.webp" alt="Sala de apartamento decorado com sofá verde" loading="lazy" width="1440" height="960"><figcaption><b>Decorado</b>Ed. Antônio Bazzanelli, Americana-SP</figcaption></figure>
+        <figure class="g-d reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-simespi-lounge.webp" alt="Salão de eventos com forro de madeira, mesas bistrô pretas, taças, buffet e iluminação em linhas de LED" loading="lazy" width="1440" height="960"><figcaption><b>Business Center Simespi</b>Piracicaba-SP · espaço para eventos</figcaption></figure>
+        <figure class="g-e reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-rieti-hall.webp" alt="Hall social decorado de um residencial" loading="lazy" width="1440" height="960"><figcaption><b>Residencial Rieti</b>Fotos, artes e vídeos</figcaption></figure>
+        <figure class="g-f reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-clinica-sensorial.webp" alt="Sala de integração sensorial de uma clínica infantil, com piso emborrachado, bolas, cama elástica e painel de casinhas de madeira" loading="lazy" width="1440" height="960"><figcaption><b>Clínica de terapia infantil</b>Sala sensorial · fotografia em HDR</figcaption></figure>
+        <figure class="g-g reveal"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-rooftop.webp" alt="Rooftop com mesas altas ao entardecer" loading="lazy" width="1440" height="960"><figcaption><b>Rooftop ao entardecer</b>Fotografia de arquitetura</figcaption></figure>
+      </div>
+      <div class="case reveal">
+        <div>
+          <p class="eyebrow">Case · Imobiliária Menegalli · Piracicaba-SP</p>
+          <h3>Das fotos do anúncio a um vídeo vertical, sem nova visita ao imóvel.</h3>
+          <p>A Menegalli já tinha as fotos publicadas no site. Fizemos a curadoria, tratamos luz e cor e montamos vídeos verticais em tela dividida, com textos, medidas e o contato da imobiliária no final. Nada no imóvel foi alterado.</p>
+          <ul><li>Apartamento</li><li>Sobrado em condomínio</li><li>Casa comercial</li></ul>
+          <a class="link" href="#videos">Ver os vídeos no banco de vídeos →</a>
+        </div>
+        <div class="case-vids">
+          <figure><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ap0933.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ap0933.jpg" muted loop playsinline autoplay preload="none" aria-label="Vídeo do apartamento no Residencial Estação Paulista"></video><figcaption>Apartamento</figcaption></figure>
+          <figure><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-so0342.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-so0342.jpg" muted loop playsinline autoplay preload="none" aria-label="Vídeo do sobrado no Park Campestre"></video><figcaption>Sobrado</figcaption></figure>
+          <figure><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ca0438.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-menegalli-ca0438.jpg" muted loop playsinline autoplay preload="none" aria-label="Vídeo da casa comercial no Centro"></video><figcaption>Casa comercial</figcaption></figure>
+        </div>
+      </div>
+      <div class="case case-wide reveal">
+        <div>
+          <p class="eyebrow">Case · Unio Imóveis</p>
+          <h3>Filme institucional para o site da imobiliária.</h3>
+          <p>Apresentado por Lilian Geraldini, o filme conta a história da Unio, mostra a equipe e o escritório, a cidade vista do drone e imóveis da carteira, com narração e legendas.</p>
+          <ul><li>Roteiro e apresentação</li><li>Drone</li><li>Versões para site e Instagram</li></ul>
+        </div>
+        <figure class="wide-vid"><video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-unio-institucional-v4.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-unio-institucional-v4.jpg" controls playsinline preload="none" aria-label="Filme institucional da Unio Imóveis apresentado por Lilian Geraldini, com a equipe, o escritório, imagens aéreas e imóveis"></video><figcaption>Unio Imóveis · filme institucional</figcaption></figure>
+      </div>
+      <div class="case case-ai reveal">
+        <div class="ai-head">
+          <p class="eyebrow">Vídeos com inteligência artificial</p>
+          <h3>Ambientes decorados e em movimento, criados com IA.</h3>
+          <p>Para imobiliárias e empreendimentos, criamos vídeos com ambientes gerados por inteligência artificial: decoração, luz e movimento de câmera para mostrar o potencial do espaço. São visualizações ilustrativas, sempre identificadas como IA.</p>
+        </div>
+        <div class="yt-grid">
+          <figure class="yt"><button type="button" data-yt="3t0g3wET6JU" style="background-image:url(https://videoimovel.com.br/wp-content/uploads/2026/12/vi-yt-3t0g3wET6JU.webp)" aria-label="Assistir ao vídeo da Imobiliária Menegalli, com ambientes criados por IA"></button><figcaption>Imobiliária Menegalli · ambientes criados com IA</figcaption></figure>
+          <figure class="yt"><button type="button" data-yt="vAZ3AbUa2t0" style="background-image:url(https://videoimovel.com.br/wp-content/uploads/2026/12/vi-yt-vAZ3AbUa2t0.webp)" aria-label="Assistir ao vídeo de um empreendimento em São Paulo, com ambientes criados por IA"></button><figcaption>Empreendimento em São Paulo · ambientes criados com IA</figcaption></figure>
+        </div>
+        <script>document.querySelectorAll('.yt button').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f);});});</script>
+      </div>
+      <div class="more reveal">
+        <a class="link" href="https://www.instagram.com/video.imoveloficial/" target="_blank" rel="noopener">Ver mais no Instagram @video.imoveloficial →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="construtoras" class="prem" aria-labelledby="h-prem">
+    <div class="wrap pw">
+      <div class="reveal">
+        <video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-maison-dor-hd.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-maison-dor-hd.jpg" muted loop playsinline autoplay preload="none" aria-label="Vídeo do Maison D'or Residence, em Piracicaba: fachada com brises, piscina vista de cima pelo drone e o prédio ao pôr do sol"></video>
+        <p class="cred">Maison D'or Residence · Kraide Engenharia · Piracicaba-SP</p>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Vídeo premium · Construtoras e incorporadoras</p>
+        <h2 id="h-prem">O empreendimento visto como <em>obra de arquitetura</em>.</h2>
+        <p class="lead" style="color:#aab3c2">Para lançamentos e prédios entregues, produzimos vídeos com drone na golden hour, que mostram a fachada, os materiais, o lazer e a relação do prédio com a cidade.</p>
+        <ul>
+          <li>Captação com drone e câmera em solo, com roteiro de cenas</li>
+          <li>Golden hour e pôr do sol para valorizar fachada e materiais</li>
+          <li>Vista de cima do lazer: piscina, rooftop e áreas comuns</li>
+          <li>Versões verticais para Reels e horizontais para site e estande</li>
+        </ul>
+        <a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Sou%20de%20uma%20construtora%2Fincorporadora%20e%20quero%20um%20v%C3%ADdeo%20premium%20do%20nosso%20empreendimento." target="_blank" rel="noopener">Falar sobre o seu empreendimento</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="espacos-sp" class="sp" aria-labelledby="h-sp">
+    <div class="wrap">
+      <div class="sp-head reveal">
+        <div><p class="eyebrow">Fotografia de espaços · São Paulo (SP)</p><h2 id="h-sp">Espaços que pedem <em>presença</em>.</h2></div>
+        <p class="lead">Tendas, auditórios, foyers, bares, terraços e salões de eventos fotografados pela equipe do Vídeo Imóvel em São Paulo. Luz, enquadramento e composição pensados para mostrar a escala, os materiais e a personalidade de cada lugar, sem mudar nada do que ele é.</p>
+      </div>
+      <figure class="sp-hero reveal">
+        <img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-tenda-1200.webp" srcset="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-tenda-1200.webp 1200w, https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-tenda-2000.webp 2000w" sizes="(max-width: 1120px) 100vw, 1080px" alt="Tenda de eventos com cobertura de lonas claras e estrutura de iluminação, com a Ponte Estaiada ao fundo" loading="lazy" decoding="async" width="2000" height="1333">
+        <figcaption><div><b>Tenda de eventos</b><span>Varanda Estaiada · São Paulo (SP)</span></div><button type="button" class="sp-open" data-i="0" aria-label="Ampliar foto: Tenda de eventos">Ver galeria ⤢</button></figcaption>
+      </figure>
+      <div class="sp-grid compact" id="sp-grid">
+        <figure class="sp-a"><button type="button" data-i="1" aria-label="Ampliar foto: Auditório, Mackenzie"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-auditorio-800.webp" alt="Auditório com poltronas vermelhas em dois níveis, balcão superior e paredes revestidas de madeira" loading="lazy" decoding="async" width="800" height="533"><span>Auditório</span></button><figcaption>Mackenzie</figcaption></figure>
+        <figure class="sp-b"><button type="button" data-i="2" aria-label="Ampliar foto: Salão panorâmico, Hotel WZ"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-piano-800.webp" alt="Salão com paredes de vidro do piso ao teto, mesa de mármore escuro, poltronas e piano de cauda branco, com prédios da cidade ao fundo" loading="lazy" decoding="async" width="800" height="533"><span>Salão panorâmico</span></button><figcaption>Hotel WZ</figcaption></figure>
+        <figure class="sp-c"><button type="button" data-i="3" aria-label="Ampliar foto: Galeria envidraçada, Jockey"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-galeria-800.webp" alt="Galeria em perspectiva com paredes de vidro em caixilhos verdes, piso de pedra e porta ao fundo" loading="lazy" decoding="async" width="800" height="533"><span>Galeria envidraçada</span></button><figcaption>Jockey</figcaption></figure>
+        <figure class="sp-d"><button type="button" data-i="4" aria-label="Ampliar foto: Deck com piscina, Espaço L'Atelier"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-deck-800.webp" alt="Deck de madeira sob pergolado de vidro, com piscina, espreguiçadeiras e vasos de plantas" loading="lazy" decoding="async" width="800" height="533"><span>Deck com piscina</span></button><figcaption>Espaço L'Atelier</figcaption></figure>
+        <figure class="sp-e"><button type="button" data-i="5" aria-label="Ampliar foto: Salão de eventos, Mackenzie"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-mackenzie-800.webp" alt="Salão amplo com piso de madeira, fileiras de cadeiras com assento laranja, forro iluminado e palco ao fundo" loading="lazy" decoding="async" width="800" height="533"><span>Salão de eventos</span></button><figcaption>Mackenzie</figcaption></figure>
+        <figure class="sp-f"><button type="button" data-i="6" aria-label="Ampliar foto: Bar, Jockey"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-bar-800.webp" alt="Bar com balcão longo de pedra, bancos em sequência, prateleiras de copos e garrafas e forro de madeira" loading="lazy" decoding="async" width="800" height="533"><span>Bar</span></button><figcaption>Jockey</figcaption></figure>
+        <figure class="sp-g"><button type="button" data-i="7" aria-label="Ampliar foto: Terraço, Tomie Ohtake"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-terraco-800.webp" alt="Terraço amplo com cobertura em estrutura metálica, jardim vertical e uma torre de vidro colorida ao fundo" loading="lazy" decoding="async" width="800" height="533"><span>Terraço</span></button><figcaption>Tomie Ohtake</figcaption></figure>
+        <figure class="sp-h"><button type="button" data-i="8" aria-label="Ampliar foto: Hall de entrada, Espaço L'Atelier"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-hall-800.webp" alt="Hall com piso de mármore, lustres de cristal, espelhos, arranjos de flores e portas de elevador em metal" loading="lazy" decoding="async" width="800" height="533"><span>Hall de entrada</span></button><figcaption>Espaço L'Atelier</figcaption></figure>
+        <figure class="sp-i"><button type="button" data-i="9" aria-label="Ampliar foto: Foyer, Santander"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-foyer-santander-800.webp" alt="Foyer amplo com piso de pedra, parede de madeira, galeria de fotografias em preto e branco e janelas ao fundo" loading="lazy" decoding="async" width="800" height="533"><span>Foyer</span></button><figcaption>Santander</figcaption></figure>
+        <figure class="sp-j"><button type="button" data-i="10" aria-label="Ampliar foto: Salão de eventos, Mirante"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-mirante-800.webp" alt="Salão com piso de madeira, mesas redondas com cadeiras de palha, vasos de plantas e estrutura aparente no teto" loading="lazy" decoding="async" width="800" height="533"><span>Salão de eventos</span></button><figcaption>Mirante</figcaption></figure>
+      </div>
+      <p class="sp-more-wrap"><button type="button" class="btn btn-ghost sp-more" id="sp-more" aria-controls="sp-grid" aria-expanded="false">Ver mais 6 espaços</button></p>
+      <script>(function(){var b=document.getElementById('sp-more'),g=document.getElementById('sp-grid');if(!b)return;b.addEventListener('click',function(){var c=g.classList.toggle('compact');b.setAttribute('aria-expanded',c?'false':'true');b.textContent=c?'Ver mais 6 espaços':'Mostrar menos';if(c)g.scrollIntoView({behavior:'smooth',block:'center'})})})();</script>
+      <div class="sp-cta reveal">
+        <div><h3>Quer apresentar o seu espaço assim?</h3><p>Fotografia profissional para espaços de eventos, hotéis, escritórios e espaços comerciais, em São Paulo e em todo o Brasil.</p></div>
+        <div class="actions"><a class="btn btn-primary" style="--brand:#f5f5f7;--brand-fg:#0d1a2e" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Vi%20os%20espa%C3%A7os%20de%20S%C3%A3o%20Paulo%20no%20site%20e%20quero%20fotografar%20o%20meu%20espa%C3%A7o." target="_blank" rel="noopener">Pedir orçamento</a><a class="btn btn-ghost" href="#portfolio">Ver portfólio</a></div>
+      </div>
+    </div>
+    <dialog class="sp-box" id="sp-box" aria-label="Galeria de espaços em São Paulo">
+      <div class="sp-bar"><span id="sp-count">1 de 11</span><button type="button" class="sp-ctl" id="sp-close" aria-label="Fechar galeria">✕</button></div>
+      <img id="sp-img" src="" alt="">
+      <div class="sp-nav"><button type="button" class="sp-ctl" id="sp-prev" aria-label="Foto anterior">←</button><p id="sp-cap"></p><button type="button" class="sp-ctl" id="sp-next" aria-label="Próxima foto">→</button></div>
+    </dialog>
+  </section>
+
+  <section aria-labelledby="h-capt">
+    <div class="wrap split">
+      <img class="reveal" src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-simespi-reuniao.webp" alt="Sala de reunião com mesa de tronco de madeira maciça, cadeiras pretas, parede azul com armários e TV" loading="lazy" width="1440" height="1080">
+      <div class="copy reveal">
+        <p class="eyebrow">Captação profissional</p>
+        <h2 id="h-capt">Quando o imóvel pede mais, vamos até ele.</h2>
+        <p class="lead">Para casas de alto padrão, chácaras, fazendas, empreendimentos, clínicas e espaços comerciais, fazemos a captação no local, com fotografia, vídeo e drone, e combinamos tudo com o material que você já tem.</p>
+        <ul class="ticks">
+          <li>Fotografia de interiores e fachada</li>
+          <li>Vídeo vertical e horizontal no mesmo dia</li>
+          <li>Imagens aéreas com drone para grandes áreas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="planos" class="band" aria-labelledby="h-planos">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Planos de vídeo</p>
+        <h2 id="h-planos">Escolha pelo número de fotos.</h2>
+        <p class="lead">As fotos podem ser de celular ou câmera. Fazemos a curadoria técnica, enviamos a proposta sob medida e, com o aceite, o vídeo fica pronto em até 5 dias.</p>
+        <p style="margin-top:24px"><a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20transformar%20as%20fotos%20do%20meu%20im%C3%B3vel%20em%20v%C3%ADdeo." target="_blank" rel="noopener">Enviar fotos pelo WhatsApp</a></p>
+      </div>
+      <form class="wizard reveal" id="wizard" aria-labelledby="h-wiz" onsubmit="return false">
+        <div><p class="eyebrow">Assistente</p><h3 id="h-wiz" style="font-size:1.5rem;margin-top:6px">Não sabe qual plano escolher? Responda três perguntas.</h3></div>
+        <fieldset class="q"><legend><span>1.</span>Qual é o tipo de imóvel?</legend><div class="opts">
+          <label><input type="radio" name="tipo" value="apartamento"><span>Apartamento</span></label>
+          <label><input type="radio" name="tipo" value="casa"><span>Casa</span></label>
+          <label><input type="radio" name="tipo" value="chácara, sítio ou fazenda"><span>Chácara, sítio ou fazenda</span></label>
+          <label><input type="radio" name="tipo" value="imóvel comercial"><span>Comercial</span></label>
+          <label><input type="radio" name="tipo" value="imóvel de temporada"><span>Temporada</span></label>
+        </div></fieldset>
+        <fieldset class="q"><legend><span>2.</span>Quantas fotos você tem?</legend><div class="opts">
+          <label><input type="radio" name="fotos" value="5"><span>Até 5</span></label>
+          <label><input type="radio" name="fotos" value="10"><span>De 6 a 10</span></label>
+          <label><input type="radio" name="fotos" value="15"><span>De 11 a 15</span></label>
+          <label><input type="radio" name="fotos" value="16"><span>Mais de 15</span></label>
+          <label><input type="radio" name="fotos" value="0"><span>Ainda não tenho fotos</span></label>
+        </div></fieldset>
+        <fieldset class="q"><legend><span>3.</span>Precisa de captação no local ou drone?</legend><div class="opts">
+          <label><input type="radio" name="capt" value="nao"><span>Não, vou enviar as fotos</span></label>
+          <label><input type="radio" name="capt" value="sim"><span>Sim, quero captação no local</span></label>
+          <label><input type="radio" name="capt" value="drone"><span>Sim, com drone</span></label>
+        </div></fieldset>
+        <div class="result" id="wiz-result" aria-live="polite" hidden>
+          <h3 id="wiz-title"></h3>
+          <p id="wiz-text"></p>
+          <div class="actions"><a class="btn btn-primary" id="wiz-cta" href="https://wa.me/5519998612626" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a></div>
+        </div>
+      </form>
+      <div class="plans">
+        <article class="plan reveal" id="plan-essencial">
+          <div><h3>Essencial</h3><p class="qty">Até 5 fotos</p><p class="price" style="margin-top:14px"><small>por vídeo</small>R$ 139,50</p></div>
+          <ul class="ticks"><li>Curadoria e tratamento de luz e enquadramento</li><li>Aplicação de IA e trilha sonora</li><li>Vídeo pronto para anunciar</li></ul>
+          <a class="btn btn-ghost" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Essencial." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        </article>
+        <article class="plan featured reveal" id="plan-plus">
+          <div><span class="badge">Recomendado</span><h3>Plus</h3><p class="qty">Até 10 fotos</p><p class="price" style="margin-top:14px"><small>por vídeo</small>R$ 186,50</p></div>
+          <ul class="ticks"><li>Curadoria ampliada e tratamento aprimorado</li><li>IA aplicada para mais fluidez visual</li><li>Trilha sonora e textos sutis de apoio</li></ul>
+          <a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Plus." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        </article>
+        <article class="plan reveal" id="plan-premium">
+          <div><h3>Premium</h3><p class="qty">Até 15 fotos</p><p class="price" style="margin-top:14px"><small>por vídeo</small>R$ 252</p></div>
+          <ul class="ticks"><li>Curadoria completa e tratamento avançado</li><li>IA para mais profundidade e narrativa visual</li><li>Vídeo mais completo e envolvente</li></ul>
+          <a class="btn btn-ghost" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20plano%20Premium." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        </article>
+      </div>
+      <p class="fine" style="text-align:center;margin-top:28px">Valores por vídeo. Prazo de até 5 dias após o material completo e uma rodada de revisão em até 7 dias após a entrega. Decoração virtual de ambientes vazios, à parte do vídeo e sempre como imagem ilustrativa: sob consulta.</p>
+        <p class="fine" style="text-align:center;margin-top:8px">Anuncia todo mês? <a class="link" href="/assinatura/">Conheça a assinatura de vídeos para corretores e imobiliárias →</a></p>
+        <p class="fine" style="text-align:center;margin-top:4px">Pacotes mensais de 6 a 25 vídeos, com o seu contato e o código do imóvel em cada vídeo, a partir de R$ 753 por mês.</p>
+    </div>
+  </section>
+
+  <section id="blog" aria-labelledby="h-blog">
+    <div class="wrap">
+      <div class="reels-head reveal">
+        <div class="head" style="margin:0"><p class="eyebrow">Blog</p><h2 id="h-blog">Artigos para anunciar melhor.</h2><p class="lead">Dicas práticas de foto, vídeo, descrição e divulgação de imóveis.</p></div>
+        <a class="btn btn-ghost" href="/blog/">Ver todos os artigos</a>
+      </div>
+      <div class="posts">
+        <a class="post" href="/transformar-fotos-imoveis-video-ia/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-12-800.webp" alt="Mesma sala fotografada com celular, lado a lado: à esquerda a foto original; à direita, a versão com luz e cor corrigidas, com os mesmos móveis e o mesmo piso" loading="lazy" width="800" height="500"><div><h3>Como transformar fotos de imóveis em vídeo com inteligência artificial, sem precisar editar</h3><p>Veja como as fotos que você já tem, até de celular, viram vídeo de imóvel com IA, em 16:9 e 9:16, com seu CRECI e entrega em até 5 dias.</p><span>Ler artigo · 7 min de leitura →</span></div></a>
+      <a class="post" href="/marketing-imobiliario-videos-corretores-produtividade/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-13-800.webp" alt="Três quadros de um vídeo vertical de apartamento à venda, com textos curtos sobre o imóvel: primeiro apartamento, 84 m² de área útil e 2 vagas cobertas" loading="lazy" width="800" height="500"><div><h3>Marketing imobiliário com vídeo: como o corretor divulga mais imóveis sem perder tempo editando</h3><p>Como o corretor pode divulgar mais imóveis em vídeo no Reels, WhatsApp e portais sem passar horas editando no celular. Rotina simples em 4 etapas.</p><span>Ler artigo · 6 min de leitura →</span></div></a>
+      <a class="post" href="/videos-airbnb-imoveis-temporada-aumentar-reservas/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-16-800.webp" alt="Três quadros de um vídeo vertical de casa com piscina: a piscina com espreguiçadeiras, o jardim e a sala integrada à área gourmet" loading="lazy" width="800" height="500"><div><h3>Vídeos para Airbnb e imóveis de temporada: como mostrar a casa antes da reserva</h3><p>O Airbnb não aceita vídeo na galeria do anúncio. Veja onde o vídeo do seu imóvel de temporada funciona e como fazê-lo a partir das fotos que você já tem.</p><span>Ler artigo · 6 min de leitura →</span></div></a>
+      <a class="post" href="/producao-videos-escala-imobiliarias-sem-aumentar-equipe/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-14-800.webp" alt="Quadros de três vídeos verticais da Imobiliária Menegalli no mesmo padrão visual, com o cartão final que traz o código do imóvel e o CRECI da imobiliária" loading="lazy" width="800" height="500"><div><h3>Como produzir vídeos para dezenas de imóveis sem aumentar a equipe da imobiliária</h3><p>Como a imobiliária pode ter vídeo de toda a carteira, com a sua marca e o CRECI padronizados, sem contratar equipe. Planos de 6 a 25 vídeos por mês.</p><span>Ler artigo · 5 min de leitura →</span></div></a>
+      <a class="post" href="/transformar-plantas-arquitetonicas-videos-3d-lancamentos/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-15-800.webp" alt="Sala de estar e jantar em 3D do projeto de demonstração da Vídeo Imóvel, com a indicação de imagem ilustrativa" loading="lazy" width="800" height="500"><div><h3>Como transformar a planta de um lançamento em vídeo 3D e apresentar o imóvel antes da obra</h3><p>Como transformar a planta baixa em planta 3D, tour e vídeo para vender na planta, nos 4 níveis do Studio 3D da Vídeo Imóvel, com imagens ilustrativas.</p><span>Ler artigo · 6 min de leitura →</span></div></a>
+      <a class="post" href="/video-de-imovel-com-celular/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-blog-9-800.webp" alt="Sala de apartamento decorado com sofá verde, tapete claro, quadros na parede e a cozinha integrada ao fundo" loading="lazy" width="800" height="500"><div><h3>Como fazer vídeo de imóvel com o celular: guia para corretores</h3><p>Aprenda a fazer vídeo de imóvel com o celular: configuração, preparação do imóvel, luz, movimentos de câmera e a ordem certa das cenas.</p><span>Ler artigo · 3 min de leitura →</span></div></a>
+      <a class="post" href="/video-para-imoveis-piracicaba-e-regiao/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-blog-10-800.webp" alt="Vista aérea de um bosque com trilhas sinuosas, gramados e áreas de lazer dentro de um condomínio residencial" loading="lazy" width="800" height="500"><div><h3>Vídeo para anúncio de imóvel em Piracicaba e região</h3><p>Como corretores de Piracicaba, Limeira, Rio Claro, Araras, Leme e Pirassununga podem usar vídeo para apresentar apartamentos, casas e chácaras.</p><span>Ler artigo · 3 min de leitura →</span></div></a>
+      <a class="post" href="/imagem-aerea-para-empresa/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-blog-8-800.webp" alt="Vista aérea em diagonal de um complexo esportivo com ginásio de cobertura curva, campo de futebol society, estacionamento e área verde, ao lado de uma avenida e de um rio" loading="lazy" width="800" height="500"><div><h3>Por que uma imagem aérea pode mudar a apresentação do seu empreendimento</h3><p>Veja como a imagem aérea para empresa, com fotos e vídeos de drone, mostra a estrutura, os acessos e o contexto do seu empreendimento.</p><span>Ler artigo · 3 min de leitura →</span></div></a>
+      <a class="post" href="/drone-fazendas-grandes-areas/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-blog-7-v2-800.webp" alt="Vista aérea de uma fazenda ao entardecer, com a sede de telhado cerâmico entre árvores, estrada de terra, pastagens e uma fileira de eucaliptos" loading="lazy" width="800" height="500"><div><h3>Drone em fazendas e grandes áreas: veja a dimensão do imóvel</h3><p>Veja como o drone para fazenda mostra sede, acessos e áreas da propriedade e quando as imagens aéreas podem apoiar estimativas de distância e área.</p><span>Ler artigo · 4 min de leitura →</span></div></a>
+      <a class="post" href="/video-de-imovel-para-anuncio/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-blog-3-800.webp" alt="Dois quadros do mesmo vídeo de um apartamento: à esquerda a fechadura digital da porta de entrada; à direita a sala logo após a entrada, com poltronas, painel verde e televisão" loading="lazy" width="800" height="500"><div><h3>Vídeo de imóvel para anúncio: o que mostrar em um tour</h3><p>Saiba como um vídeo de imóvel pode apresentar ambientes, circulação e detalhes importantes para quem está pesquisando um novo endereço.</p><span>Ler artigo · 3 min de leitura →</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas" class="band" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="head reveal"><p class="eyebrow">Dúvidas</p><h2 id="h-faq">Perguntas frequentes</h2></div>
+      <div class="faq">
+        <details><summary>Fotos feitas com celular funcionam?</summary><p>Sim. Antes de enviar a proposta, fazemos a curadoria técnica das imagens e indicamos quais rendem melhor no vídeo.</p></details>
+        <details><summary>Quanto tempo leva?</summary><p>Até 5 dias depois do aceite da proposta. Depois da entrega, você pode pedir uma rodada de revisão em até 7 dias.</p></details>
+        <details><summary>Vocês usam inteligência artificial?</summary><p>Sim, para dar movimento, fluidez e profundidade às fotos. Quando fazemos uma simulação, como uma redecoração virtual, ela é sinalizada como simulação.</p></details>
+        <details><summary>Onde posso publicar o vídeo?</summary><p>Em portais imobiliários como ZAP e OLX, em outras plataformas digitais de anúncio, nas redes sociais e em anúncios pagos.</p></details>
+        <details><summary>A inteligência artificial muda o imóvel?</summary><p>Não. Usamos IA para dar movimento às fotos, melhorar luz e cor e, quando você pede, simular uma decoração. Não alteramos estrutura, acabamentos, vista ou estado de conservação, e toda simulação é identificada como tal.</p></details>
+        <details><summary>Qual é o horário de atendimento?</summary><p>Atendemos das 8h às 20h, pelo WhatsApp +55 19 99861-2626.</p></details>
+        <details><summary>Vocês atendem a minha cidade?</summary><p>Atendemos todo o Brasil. Os vídeos feitos a partir de fotos são 100% digitais: você envia as fotos pelo WhatsApp e recebe o vídeo pronto. Para captação no local, com foto, vídeo ou drone, combine a data e o local pelo WhatsApp.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark final" aria-labelledby="h-final">
+    <div class="wrap">
+      <p class="eyebrow">Vamos começar</p>
+      <h2 id="h-final">A melhor imagem do seu imóvel está aqui.</h2>
+      <p class="lead">Envie as fotos pelo WhatsApp e receba a proposta com a curadoria das imagens.</p>
+      <div class="contact">
+        <a class="btn btn-primary" style="--brand:#f5f5f7;--brand-fg:#0d1a2e" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20transformar%20as%20fotos%20do%20meu%20im%C3%B3vel%20em%20v%C3%ADdeo." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <span class="num">+55 19 99861-2626</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Vídeo Imóvel · Atendimento em todo o Brasil, das 8h às 20h · © 2026</span>
+    <span><a href="/blog/">Blog</a> · <a href="https://www.instagram.com/video.imoveloficial/" target="_blank" rel="noopener">@video.imoveloficial</a> · <a href="/politica-de-privacidade/">Privacidade</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('.compare').forEach(function(box){var r=box.querySelector('input'); r.addEventListener('input',function(){box.style.setProperty('--pos',r.value+'%');});});
+  var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));
+  function sel(t,focus){tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;}); if(focus)t.focus();}
+  tabs.forEach(function(b,i){b.addEventListener('click',function(){sel(b)});b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(d){e.preventDefault();sel(tabs[(i+d+tabs.length)%tabs.length],true);}});});
+  document.querySelectorAll('.demo').forEach(function(d){var v=d.querySelector('video'),bs=d.querySelectorAll('.seg button');
+    function set(on){d.classList.toggle('playing',on);bs[0].setAttribute('aria-pressed',!on);bs[1].setAttribute('aria-pressed',on); if(on){v.currentTime=0;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});} else v.pause();}
+    bs[0].addEventListener('click',function(){set(false)});bs[1].addEventListener('click',function(){set(true)});
+    v.addEventListener('ended',function(){set(false)});});
+  var SP=[
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-tenda-2000.webp",t:"Tenda de eventos · Varanda Estaiada",a:"Tenda de eventos com cobertura de lonas claras e estrutura de iluminação, com a Ponte Estaiada ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-auditorio-1600.webp",t:"Auditório · Mackenzie",a:"Auditório com poltronas vermelhas em dois níveis, balcão superior e paredes revestidas de madeira"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-piano-1600.webp",t:"Salão panorâmico · Hotel WZ",a:"Salão com paredes de vidro do piso ao teto, mesa de mármore escuro, poltronas e piano de cauda branco, com prédios da cidade ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-galeria-1600.webp",t:"Galeria envidraçada · Jockey",a:"Galeria em perspectiva com paredes de vidro em caixilhos verdes, piso de pedra e porta ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-deck-1600.webp",t:"Deck com piscina · Espaço L'Atelier",a:"Deck de madeira sob pergolado de vidro, com piscina, espreguiçadeiras e vasos de plantas"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-mackenzie-1600.webp",t:"Salão de eventos · Mackenzie",a:"Salão amplo com piso de madeira, fileiras de cadeiras com assento laranja, forro iluminado e palco ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-bar-1600.webp",t:"Bar · Jockey",a:"Bar com balcão longo de pedra, bancos em sequência, prateleiras de copos e garrafas e forro de madeira"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-terraco-1600.webp",t:"Terraço · Tomie Ohtake",a:"Terraço amplo com cobertura em estrutura metálica, jardim vertical e uma torre de vidro colorida ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-hall-1600.webp",t:"Hall de entrada · Espaço L'Atelier",a:"Hall com piso de mármore, lustres de cristal, espelhos, arranjos de flores e portas de elevador em metal"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-foyer-santander-1600.webp",t:"Foyer · Santander",a:"Foyer amplo com piso de pedra, parede de madeira, galeria de fotografias em preto e branco e janelas ao fundo"},
+{s:"https://videoimovel.com.br/wp-content/uploads/2026/11/vi-sp-salao-mirante-1600.webp",t:"Salão de eventos · Mirante",a:"Salão com piso de madeira, mesas redondas com cadeiras de palha, vasos de plantas e estrutura aparente no teto"}];
+  var box=document.getElementById('sp-box');
+  if(box){
+    var im=document.getElementById('sp-img'),cap=document.getElementById('sp-cap'),cnt=document.getElementById('sp-count'),cur=0,x0=null;
+    function show(i){cur=(i+SP.length)%SP.length;im.src=SP[cur].s;im.alt=SP[cur].a;cap.textContent=SP[cur].t+' · São Paulo (SP)';cnt.textContent=(cur+1)+' de '+SP.length;}
+    document.querySelectorAll('#espacos-sp [data-i]').forEach(function(b){b.addEventListener('click',function(){show(+b.getAttribute('data-i'));if(box.showModal)box.showModal();else box.setAttribute('open','');});});
+    document.getElementById('sp-prev').addEventListener('click',function(){show(cur-1)});
+    document.getElementById('sp-next').addEventListener('click',function(){show(cur+1)});
+    document.getElementById('sp-close').addEventListener('click',function(){box.close()});
+    box.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
+    box.addEventListener('click',function(e){if(e.target===box)box.close();});
+    im.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+    im.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(cur+(d>0?-1:1));x0=null;});
+  }
+  var wz=document.getElementById('wizard');
+  if(wz){wz.addEventListener('change',function(){
+    var f=new FormData(wz),t=f.get('tipo'),n=f.get('fotos'),c=f.get('capt'); if(!t||n===null||!c)return;
+    var A={'apartamento':'o seu apartamento','casa':'a sua casa','chácara, sítio ou fazenda':'a sua chácara, sítio ou fazenda','imóvel comercial':'o seu imóvel comercial','imóvel de temporada':'o seu imóvel de temporada'}[t], k=+n, plan=k===0?'Premium':k<=5?'Essencial':k<=10?'Plus':'Premium', txt;
+    if(k===0||c!=='nao'){txt='Para '+A+', o melhor caminho é a captação no local'+(c==='drone'?', com imagens aéreas de drone':'')+(k>0?', somada às fotos que você já tem':'')+'. Combinamos data e local pelo WhatsApp e enviamos a proposta sob medida.'; plan=k===0?'Captação no local':plan+' + captação no local';}
+    else if(k===16){txt='Com mais de 15 fotos, o Premium é o ponto de partida. Fazemos a curadoria das melhores imagens e enviamos uma proposta sob medida.';}
+    else{txt='Com '+{5:'até 5',10:'6 a 10',15:'11 a 15'}[k]+' fotos, o plano '+plan+' é o mais indicado para '+A+'. Fazemos a curadoria antes da proposta e o vídeo fica pronto em até 5 dias depois do aceite.';}
+    document.getElementById('wiz-title').innerHTML='Sugestão: <b>'+plan+'</b>';
+    document.getElementById('wiz-text').textContent=txt;
+    var msg='Olá! Usei o assistente do site. Imóvel: '+t+'. Fotos: '+(k===0?'ainda não tenho':k===16?'mais de 15':{5:'até 5',10:'de 6 a 10',15:'de 11 a 15'}[k])+'. Captação: '+(c==='nao'?'não preciso':c==='drone'?'sim, com drone':'sim, no local')+'. Sugestão: '+plan+'. Quero um orçamento.';
+    document.getElementById('wiz-cta').href='https://wa.me/5519998612626?text='+encodeURIComponent(msg);
+    document.getElementById('wiz-result').hidden=false;
+    document.querySelectorAll('.plan').forEach(function(p){p.classList.remove('match')});
+    var id=plan.split(' ')[0].toLowerCase(), el=document.getElementById('plan-'+id); if(el)el.classList.add('match');
+  });}
+  var rail=document.getElementById('reels');
+  if(rail){
+    var vids=rail.querySelectorAll('video');
+    var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if('IntersectionObserver' in window && !reduce){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target; if(e.isIntersecting){v.preload='auto'; var pr=v.play(); if(pr&&pr.catch)pr.catch(function(){});} else v.pause();});},{root:rail,threshold:.6});
+      vids.forEach(function(v){io.observe(v);});
+    }
+    rail.addEventListener('click',function(e){var f=e.target.closest('.reel'); if(!f)return; var v=f.querySelector('video'); if(v.paused){var pr=v.play(); if(pr&&pr.catch)pr.catch(function(){});} else v.pause();});
+    function step(d){var c=rail.querySelector('.reel'); rail.scrollBy({left:d*(c?c.offsetWidth+16:260)*2,behavior:'smooth'});}
+    document.getElementById('rv-prev').addEventListener('click',function(){step(-1)});
+    document.getElementById('rv-next').addEventListener('click',function(){step(1)});
+  }
+
+})();
+</script>
+
+<!-- /wp:html -->

@@ -171,8 +171,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
         <a class="btn btn-g btn-s" id="go-claude" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir no Claude</a>
         <a class="btn btn-g btn-s" id="go-gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener">Abrir no Gemini</a>
       </div>
-      <p class="ai-note">Ao abrir uma IA, o comando é copiado automaticamente. Se ele não aparecer escrito, é só colar.</p>
-      <div class="cta-box" id="cta"><p><b>Seu anúncio está pronto.</b> Que tal transformar as fotos desse imóvel em um vídeo profissional, entregue em até 48 horas?</p><a class="btn btn-a btn-s" href="/#planos">Ver planos de vídeo</a></div>
+      <p class="ai-note">Ao abrir uma IA, o comando é copiado para você colar lá. Nada do que você preencheu vai no endereço do link.</p>
+      <div class="cta-box" id="cta"><p id="cta-t"></p><a class="btn btn-a btn-s" id="cta-a" href="/#planos">Ver planos de vídeo</a></div>
     </div>
   </div>
 </div></section>
@@ -503,7 +503,7 @@ Use só os recursos informados.</pre></details><a class="btn btn-g btn-s use" hr
   <div>
     <p class="eyebrow">Vídeo Imóvel</p>
     <h2>O texto você já tem. <em>Agora mostre o imóvel em vídeo.</em></h2>
-    <p>Você envia as fotos, inclusive as de celular. A gente trata as imagens e entrega um vídeo vertical em até 48 horas, pronto para portais, Instagram e WhatsApp.</p>
+    <p>Você envia as fotos, inclusive as de celular. A gente trata as imagens e entrega o vídeo pronto para portais, Instagram e WhatsApp.</p>
   </div>
   <div><a class="btn btn-p" href="/#planos">Ver planos e valores</a></div>
 </div></section>
@@ -540,11 +540,20 @@ function render(){var t=esc(cur.p),miss=0;
  $('out').innerHTML=t;
  [].forEach.call($('fields').querySelectorAll('[data-k]'),function(el){el.classList.toggle('empty',(vals[el.dataset.k]||'').trim()?false:el.dataset.touched==='1')});
  $('status').innerHTML=miss?'<b>'+miss+'</b> campo'+(miss>1?'s':'')+' sem preencher':'Tudo preenchido';
- var q=encodeURIComponent(text());
- $('go-gpt').href='https://chatgpt.com/?q='+q;$('go-claude').href='https://claude.ai/new?q='+q}
+}
+var CTA={
+ anuncio:['<b>Seu anúncio está pronto.</b> Que tal transformar as fotos desse imóvel em um vídeo profissional?','Ver planos de vídeo','/#planos'],
+ social:['<b>Post pronto.</b> Com um vídeo do imóvel, ele aparece em Reels, Stories e no WhatsApp. Transforme as fotos em vídeo.','Ver planos de vídeo','/#planos'],
+ captacao:['<b>Na captação, mostre como o imóvel vai aparecer:</b> um vídeo feito com as fotos do anúncio ajuda a conquistar o proprietário.','Ver planos de vídeo','/#planos'],
+ whatsapp:['<b>Mensagem pronta.</b> Mande junto um vídeo do imóvel: o cliente entende os ambientes antes de marcar a visita.','Ver planos de vídeo','/#planos'],
+ comprador:['<b>Envie um vídeo de cada opção</b> junto com a seleção de imóveis e ajude o cliente a decidir quais visitar.','Ver planos de vídeo','/#planos'],
+ vendas:['<b>Argumento pronto.</b> Um vídeo do imóvel mostra os pontos fortes que respondem às objeções antes da visita.','Ver planos de vídeo','/#planos'],
+ email:['<b>E-mail pronto.</b> Um vídeo do imóvel no e-mail ou no portfólio deixa a sua apresentação mais profissional.','Ver planos de vídeo','/#planos'],
+ rotina:['<b>Anuncia vários imóveis por mês?</b> A assinatura entrega de 6 a 25 vídeos por mês com o seu contato.','Conhecer a assinatura','/assinatura/']};
+function showCta(){var c=CTA[cur.cat];if(cur.cta){if(cur.cat==='rotina')c=CTA.anuncio}if(!c)return;$('cta-t').innerHTML=c[0];$('cta-a').textContent=c[1];$('cta-a').href=c[2];$('cta').classList.add('on')}
 function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},1800)}
 function copy(silent){var s=text();
- var done=function(){if(!silent)toast('Comando copiado');if(cur.cta)$('cta').classList.add('on')};
+ var done=function(){if(!silent)toast('Comando copiado');showCta()};
  if(navigator.clipboard)navigator.clipboard.writeText(s).then(done,function(){fallback(s);done()});else{fallback(s);done()}}
 function fallback(s){var a=document.createElement('textarea');a.value=s;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
 chips();
