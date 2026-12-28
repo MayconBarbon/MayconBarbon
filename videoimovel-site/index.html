@@ -317,6 +317,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .case-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .case-vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
 .case-wide{grid-template-columns:.8fr 1.2fr}
+.nav ul a{white-space:nowrap}
+@media (max-width:1240px){.nav ul{gap:16px!important;font-size:.86rem}.nav ul li:nth-child(3),.nav ul li:nth-child(9){display:none}}
+@media (max-width:980px){.nav ul li:nth-child(6){display:none}}
 .case-ai{grid-template-columns:1fr;gap:28px}
 .case-ai .ai-head{max-width:760px}
 .yt-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -364,6 +367,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <li><a href="#planos">Planos</a></li>
       <li><a href="/assinatura/">Assinatura</a></li>
       <li><a href="/construtoras/">Studio 3D</a></li>
+      <li><a href="/ia-para-corretores/">IA para corretores</a></li>
       <li><a href="#duvidas">Dúvidas</a></li>
       <li><a href="/blog/">Blog</a></li>
     </ul>
