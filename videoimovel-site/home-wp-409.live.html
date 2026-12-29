@@ -323,6 +323,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .case-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .case-vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
 .case-wide{grid-template-columns:.8fr 1.2fr}
+.vi-lead{max-width:540px;margin:28px auto 0;text-align:left;background:#13223a;color:#f4f5f8;border:1px solid rgba(244,245,248,.12);border-radius:20px;padding:26px}
+.vi-lead form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vi-lead label{display:grid;gap:6px;font:600 .86rem/1.2 Inter,system-ui,sans-serif;color:#c9cfda}
+.vi-lead label.full,.vi-lead .full{grid-column:1/-1}
+.vi-lead input,.vi-lead select{width:100%;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid rgba(244,245,248,.18);background:#0a1322;color:#f4f5f8;font:400 1rem Inter,system-ui,sans-serif;box-sizing:border-box}
+.vi-lead input:focus,.vi-lead select:focus{outline:2px solid #2cc6b8;outline-offset:1px}
+.vi-lead .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:#a7b0c0;font-size:.84rem;line-height:1.4}
+.vi-lead .ck input{width:18px;min-height:18px;height:18px;margin-top:2px;flex:none;accent-color:#2cc6b8}
+.vi-lead button{min-height:52px;border:0;border-radius:999px;background:#2cc6b8;color:#06231f;font:700 1rem Manrope,Inter,sans-serif;cursor:pointer}
+.vi-lead button[disabled]{opacity:.6;cursor:wait}
+.vi-lead .msg{margin:0;font-size:.9rem;color:#ff9b9b}
+.vi-lead .msg:empty{display:none}
+.vi-lead .priv{margin:0;font-size:.78rem;color:#8a93a3}
+.vi-lead .ok{text-align:center}
+.vi-lead .ok[hidden]{display:none}
+.vi-lead .ok p{margin:0 0 14px;color:#c9cfda}
+.vi-lead .ok a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:#2cc6b8;color:#06231f;font:700 1rem Manrope,Inter,sans-serif;text-decoration:none}
+@media (max-width:560px){.vi-lead form{grid-template-columns:1fr}.vi-lead{padding:20px}}
+
+.guia-home .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.guia-home .gh-copy img{width:150px;height:auto;border-radius:10px;box-shadow:0 20px 40px rgba(13,26,46,.25);margin:8px 0 14px;display:block}
+.guia-home .vi-lead{margin:0;max-width:none}
+@media (max-width:860px){.guia-home .wrap{grid-template-columns:1fr}.guia-home .gh-copy img{display:none}}
 .ia-strip{padding:clamp(20px,3vw,32px) 0}
 .ia-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);background:var(--card);width:calc(100% - 32px)}
 .ia-strip .eyebrow{margin:0 0 6px}
@@ -391,12 +414,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="hero-copy">
         <p class="eyebrow">Vídeo imobiliário com IA</p>
         <h1 id="h1">Vídeo de imóvel profissional <span>feito a partir das suas fotos.</span></h1>
-        <p class="lead">Você envia as fotos do imóvel, inclusive as feitas com celular. A equipe do Vídeo Imóvel trata as imagens, monta o vídeo e entrega em até 5 dias, pronto para ZAP, OLX, outras plataformas digitais, redes sociais e anúncios.</p>
+        <p class="lead">Você envia as fotos do imóvel, inclusive as feitas com celular. A equipe do Vídeo Imóvel trata as imagens, monta o vídeo e entrega de 48 horas a 5 dias, conforme o pacote, pronto para ZAP, OLX, outras plataformas digitais, redes sociais e anúncios.</p>
         <div class="actions">
           <a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20transformar%20as%20fotos%20do%20meu%20im%C3%B3vel%20em%20v%C3%ADdeo." target="_blank" rel="noopener">Enviar fotos pelo WhatsApp</a>
           <a class="btn btn-ghost" href="#portfolio">Ver portfólio</a>
         </div>
-        <p class="fine">Vídeo pronto em até 5 dias · Atendimento em todo o Brasil · das 8h às 20h</p>
+        <p class="fine">Vídeo pronto de 48 h a 5 dias · Atendimento em todo o Brasil · das 8h às 20h</p>
       </div>
       <div class="phone">
         <video src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hero-sp-full.mp4" poster="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-hero-sp-poster.jpg" autoplay muted loop playsinline aria-label="Tour em vídeo de um edifício residencial em São Paulo: fachada, sala, quarto, piscina coberta, lavanderia e mini market"></video>
@@ -459,7 +482,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <p class="lead">Quatro formas de mostrar o imóvel melhor, sempre a partir do que ele é de verdade.</p>
       </div>
       <div class="services">
-        <article class="service reveal"><h3>Vídeos de imóveis</h3><p>Transformamos as fotos do imóvel em vídeo, com movimento, ritmo e trilha, nos formatos vertical e horizontal.</p></article>
+        <article class="service reveal"><h3>Vídeos de imóveis</h3><p>Transformamos as fotos do imóvel em vídeo, com movimento, ritmo e trilha, no formato vertical ou horizontal, à sua escolha. Outros formatos sob consulta.</p></article>
         <article class="service reveal"><h3>Tratamento de fotos</h3><p>Correção de luz, cor, nitidez e enquadramento, para que cada ambiente apareça como é, com mais clareza.</p></article>
         <article class="service reveal"><h3>Aprimoramento com IA</h3><p>Movimento, profundidade e redecoração virtual quando você pedir, preservando as características reais do imóvel.</p></article>
         <article class="service reveal"><h3>Captação no local e drone</h3><p>Fotografia, vídeo e imagens aéreas para imóveis de alto padrão, chácaras, fazendas, empreendimentos e espaços comerciais.</p></article>
@@ -591,7 +614,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <ol class="steps">
         <li class="reveal"><h3>Envie as fotos</h3><p>Pelo WhatsApp, feitas com celular ou câmera. O ponto de partida é sempre o material real do imóvel.</p></li>
         <li class="reveal"><h3>Curadoria e tratamento</h3><p>Nossa equipe seleciona as melhores imagens, corrige luz, cor e enquadramento e usa IA para dar movimento a cada ambiente.</p></li>
-        <li class="reveal"><h3>Vídeo em até 5 dias</h3><p>Depois do aceite da proposta, você recebe o vídeo pronto para portais, redes sociais e anúncios.</p></li>
+        <li class="reveal"><h3>Vídeo de 48 h a 5 dias</h3><p>Depois do aceite da proposta, você recebe o vídeo pronto para portais, redes sociais e anúncios.</p></li>
       </ol>
     </div>
   </section>
@@ -731,7 +754,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="head reveal">
         <p class="eyebrow">Planos de vídeo</p>
         <h2 id="h-planos">Escolha pelo número de fotos.</h2>
-        <p class="lead">As fotos podem ser de celular ou câmera. Fazemos a curadoria técnica, enviamos a proposta sob medida e, com o aceite, o vídeo fica pronto em até 5 dias.</p>
+        <p class="lead">As fotos podem ser de celular ou câmera. Fazemos a curadoria técnica, enviamos a proposta sob medida e, com o aceite, o vídeo fica pronto de 48 horas a 5 dias, conforme o pacote escolhido. Você escolhe o formato: vertical (9:16) ou horizontal (16:9).</p>
         <p style="margin-top:24px"><a class="btn btn-primary" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20transformar%20as%20fotos%20do%20meu%20im%C3%B3vel%20em%20v%C3%ADdeo." target="_blank" rel="noopener">Enviar fotos pelo WhatsApp</a></p>
       </div>
       <form class="wizard reveal" id="wizard" aria-labelledby="h-wiz" onsubmit="return false">
@@ -778,7 +801,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
           <a class="btn btn-ghost" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20plano%20Premium." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
         </article>
       </div>
-      <p class="fine" style="text-align:center;margin-top:28px">Valores por vídeo. Prazo de até 5 dias após o material completo e uma rodada de revisão em até 7 dias após a entrega. Decoração virtual de ambientes vazios, à parte do vídeo e sempre como imagem ilustrativa: sob consulta.</p>
+      <p class="fine" style="text-align:center;margin-top:28px">Valores por vídeo, em um formato à escolha: vertical (9:16) ou horizontal (16:9). Formatos adicionais sob consulta. Prazo de 48 horas a 5 dias, conforme o pacote, após o material completo e uma rodada de revisão em até 7 dias após a entrega. Decoração virtual de ambientes vazios, à parte do vídeo e sempre como imagem ilustrativa: sob consulta.</p>
         <p class="fine" style="text-align:center;margin-top:8px">Anuncia todo mês? <a class="link" href="/assinatura/">Conheça a assinatura de vídeos para corretores e imobiliárias →</a></p>
         <p class="fine" style="text-align:center;margin-top:4px">Pacotes mensais de 6 a 25 vídeos, com o seu contato e o código do imóvel em cada vídeo, a partir de R$ 753 por mês.</p>
     </div>
@@ -791,7 +814,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <a class="btn btn-ghost" href="/blog/">Ver todos os artigos</a>
       </div>
       <div class="posts">
-        <a class="post" href="/transformar-fotos-imoveis-video-ia/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-12-800.webp" alt="Mesma sala fotografada com celular, lado a lado: à esquerda a foto original; à direita, a versão com luz e cor corrigidas, com os mesmos móveis e o mesmo piso" loading="lazy" width="800" height="500"><div><h3>Como transformar fotos de imóveis em vídeo com inteligência artificial, sem precisar editar</h3><p>Veja como as fotos que você já tem, até de celular, viram vídeo de imóvel com IA, em 16:9 e 9:16, com seu CRECI e entrega em até 5 dias.</p><span>Ler artigo · 7 min de leitura →</span></div></a>
+        <a class="post" href="/transformar-fotos-imoveis-video-ia/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-12-800.webp" alt="Mesma sala fotografada com celular, lado a lado: à esquerda a foto original; à direita, a versão com luz e cor corrigidas, com os mesmos móveis e o mesmo piso" loading="lazy" width="800" height="500"><div><h3>Como transformar fotos de imóveis em vídeo com inteligência artificial, sem precisar editar</h3><p>Veja como as fotos que você já tem, até de celular, viram vídeo de imóvel com IA, em 16:9 e 9:16, com seu CRECI e entrega de 48 horas a 5 dias.</p><span>Ler artigo · 7 min de leitura →</span></div></a>
       <a class="post" href="/marketing-imobiliario-videos-corretores-produtividade/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-13-800.webp" alt="Três quadros de um vídeo vertical de apartamento à venda, com textos curtos sobre o imóvel: primeiro apartamento, 84 m² de área útil e 2 vagas cobertas" loading="lazy" width="800" height="500"><div><h3>Marketing imobiliário com vídeo: como o corretor divulga mais imóveis sem perder tempo editando</h3><p>Como o corretor pode divulgar mais imóveis em vídeo no Reels, WhatsApp e portais sem passar horas editando no celular. Rotina simples em 4 etapas.</p><span>Ler artigo · 6 min de leitura →</span></div></a>
       <a class="post" href="/videos-airbnb-imoveis-temporada-aumentar-reservas/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-16-800.webp" alt="Três quadros de um vídeo vertical de casa com piscina: a piscina com espreguiçadeiras, o jardim e a sala integrada à área gourmet" loading="lazy" width="800" height="500"><div><h3>Vídeos para Airbnb e imóveis de temporada: como mostrar a casa antes da reserva</h3><p>O Airbnb não aceita vídeo na galeria do anúncio. Veja onde o vídeo do seu imóvel de temporada funciona e como fazê-lo a partir das fotos que você já tem.</p><span>Ler artigo · 6 min de leitura →</span></div></a>
       <a class="post" href="/producao-videos-escala-imobiliarias-sem-aumentar-equipe/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-blog-14-800.webp" alt="Quadros de três vídeos verticais da Imobiliária Menegalli no mesmo padrão visual, com o cartão final que traz o código do imóvel e o CRECI da imobiliária" loading="lazy" width="800" height="500"><div><h3>Como produzir vídeos para dezenas de imóveis sem aumentar a equipe da imobiliária</h3><p>Como a imobiliária pode ter vídeo de toda a carteira, com a sua marca e o CRECI padronizados, sem contratar equipe. Planos de 6 a 25 vídeos por mês.</p><span>Ler artigo · 5 min de leitura →</span></div></a>
@@ -810,13 +833,57 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="head reveal"><p class="eyebrow">Dúvidas</p><h2 id="h-faq">Perguntas frequentes</h2></div>
       <div class="faq">
         <details><summary>Fotos feitas com celular funcionam?</summary><p>Sim. Antes de enviar a proposta, fazemos a curadoria técnica das imagens e indicamos quais rendem melhor no vídeo.</p></details>
-        <details><summary>Quanto tempo leva?</summary><p>Até 5 dias depois do aceite da proposta. Depois da entrega, você pode pedir uma rodada de revisão em até 7 dias.</p></details>
+        <details><summary>Quanto tempo leva?</summary><p>De 48 horas a 5 dias depois do aceite da proposta, conforme a quantidade de vídeos do pacote. Depois da entrega, você pode pedir uma rodada de revisão em até 7 dias.</p></details>
         <details><summary>Vocês usam inteligência artificial?</summary><p>Sim, para dar movimento, fluidez e profundidade às fotos. Quando fazemos uma simulação, como uma redecoração virtual, ela é sinalizada como simulação.</p></details>
         <details><summary>Onde posso publicar o vídeo?</summary><p>Em portais imobiliários como ZAP e OLX, em outras plataformas digitais de anúncio, nas redes sociais e em anúncios pagos.</p></details>
         <details><summary>A inteligência artificial muda o imóvel?</summary><p>Não. Usamos IA para dar movimento às fotos, melhorar luz e cor e, quando você pede, simular uma decoração. Não alteramos estrutura, acabamentos, vista ou estado de conservação, e toda simulação é identificada como tal.</p></details>
         <details><summary>Qual é o horário de atendimento?</summary><p>Atendemos das 8h às 20h, pelo WhatsApp +55 19 99861-2626.</p></details>
         <details><summary>Vocês atendem a minha cidade?</summary><p>Atendemos todo o Brasil. Os vídeos feitos a partir de fotos são 100% digitais: você envia as fotos pelo WhatsApp e recebe o vídeo pronto. Para captação no local, com foto, vídeo ou drone, combine a data e o local pelo WhatsApp.</p></details>
       </div>
+    </div>
+  </section>
+
+  <section class="guia-home" id="guia" aria-labelledby="h-guia">
+    <div class="wrap">
+      <div class="gh-copy reveal">
+        <p class="eyebrow">Guia grátis em PDF</p>
+        <h2 id="h-guia">Ainda não tem as fotos do imóvel?</h2>
+        <p class="lead">Baixe o guia de fotos pelo celular: como preparar os ambientes, fotografar do jeito certo e enviar sem perder qualidade. Depois, a gente transforma em vídeo.</p>
+        <img src="https://videoimovel.com.br/wp-content/uploads/2026/12/vi-guia-fotos-capa.webp" alt="Capa do Guia de fotos de imóvel pelo celular" width="600" height="849" loading="lazy">
+        <p class="fine">Quer gravar os vídeos você mesmo? Veja também o <a class="link" href="/kit/">Kit Corretor que Filma</a>.</p>
+      </div>
+      <div class="vi-lead" id="lead-home">
+  <form novalidate>
+    <label>Nome<input name="nome" autocomplete="name" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+    <label>WhatsApp<input name="whatsapp" type="tel" autocomplete="tel" placeholder="(19) 99999-9999" required></label>
+    <label>Instagram<input name="instagram" placeholder="@seuperfil" required></label>
+    <label>Você é<select name="perfil" required><option value="">Selecione</option><option>Corretor(a)</option><option>Imobiliária</option><option>Construtora ou incorporadora</option><option>Proprietário(a)</option><option>Anfitrião de temporada</option><option>Outro</option></select></label>
+    <label>Imóveis anunciados por mês<select name="volume" required><option value="">Selecione</option><option>1 a 2</option><option>3 a 5</option><option>6 a 15</option><option>Mais de 15</option><option>Ainda não anuncio</option></select></label>
+    <label class="ck full"><input type="checkbox" name="aceite" value="sim">Aceito receber contato da Vídeo Imóvel pelo WhatsApp ou e-mail sobre os serviços.</label>
+    <p class="msg full" role="alert"></p>
+    <button class="full" type="submit">Baixar o guia gratuito</button>
+    <p class="priv full">Usamos seus dados só para enviar o material e falar sobre os serviços da Vídeo Imóvel. Veja a <a href="/politica-de-privacidade/" style="color:#2cc6b8">política de privacidade</a>.</p>
+  </form>
+  <div class="ok" hidden><p>Pronto! O seu material está liberado.</p><a href="https://videoimovel.com.br/wp-content/uploads/2026/12/guia-fotos-celular-video-imovel.pdf" target="_blank" rel="noopener">Abrir o Guia de fotos pelo celular (PDF)</a></div>
+</div>
+<script>(function(){var box=document.getElementById('lead-home');if(!box)return;var f=box.querySelector('form'),m=box.querySelector('.msg'),b=box.querySelector('button');
+f.addEventListener('submit',function(ev){ev.preventDefault();m.textContent='';
+var d={};['nome','email','whatsapp','instagram','perfil','volume'].forEach(function(k){d[k]=(f.elements[k].value||'').trim()});
+var miss=['nome','email','whatsapp','instagram','perfil','volume'].filter(function(k){return !d[k]});
+if(miss.length){m.textContent='Preencha todos os campos para liberar o material.';f.elements[miss[0]].focus();return}
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){m.textContent='Confira o e-mail.';f.elements.email.focus();return}
+if(d.whatsapp.replace(/\D/g,'').length<10){m.textContent='Confira o WhatsApp com DDD.';f.elements.whatsapp.focus();return}
+var ac=f.elements.aceite.checked?'sim':'não';
+var fd=new FormData();fd.append('_wpcf7','223');fd.append('_wpcf7_unit_tag','wpcf7-f223-o1');fd.append('_wpcf7_locale','pt_BR');fd.append('_wpcf7_container_post','0');
+fd.append('your-name',d.nome);fd.append('your-email',d.email);
+fd.append('your-subject','Download: o Guia de fotos pelo celular · '+d.nome+' · '+d.whatsapp+' · '+d.instagram);
+fd.append('your-message','Material: o Guia de fotos pelo celular\nNome: '+d.nome+'\nE-mail: '+d.email+'\nWhatsApp: '+d.whatsapp+'\nInstagram: '+d.instagram+'\nPerfil: '+d.perfil+'\nImóveis por mês: '+d.volume+'\nAceita contato sobre os serviços: '+ac+'\nPágina: '+location.href);
+b.disabled=true;b.textContent='Enviando…';
+fetch('/wp-json/contact-form-7/v1/contact-forms/223/feedback',{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(j){
+if(j.status==='mail_sent'||j.status==='mail_failed'){f.hidden=true;box.querySelector('.ok').hidden=false;if(typeof gtag==='function'){gtag('event','download_guia_fotos',{method:'formulario',perfil:d.perfil})}if(typeof fbq==='function'){fbq('track','Lead',{content_name:'o Guia de fotos pelo celular'})}}
+else{m.textContent='Não foi possível enviar agora. Tente de novo ou fale com a gente no WhatsApp (19) 99861-2626.';b.disabled=false;b.textContent='Baixar o guia gratuito'}
+}).catch(function(){m.textContent='Sem conexão. Tente de novo em instantes.';b.disabled=false;b.textContent='Baixar o guia gratuito'})})})();</script>
     </div>
   </section>
 
@@ -881,7 +948,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     var A={'apartamento':'o seu apartamento','casa':'a sua casa','chácara, sítio ou fazenda':'a sua chácara, sítio ou fazenda','imóvel comercial':'o seu imóvel comercial','imóvel de temporada':'o seu imóvel de temporada'}[t], k=+n, plan=k===0?'Premium':k<=5?'Essencial':k<=10?'Plus':'Premium', txt;
     if(k===0||c!=='nao'){txt='Para '+A+', o melhor caminho é a captação no local'+(c==='drone'?', com imagens aéreas de drone':'')+(k>0?', somada às fotos que você já tem':'')+'. Combinamos data e local pelo WhatsApp e enviamos a proposta sob medida.'; plan=k===0?'Captação no local':plan+' + captação no local';}
     else if(k===16){txt='Com mais de 15 fotos, o Premium é o ponto de partida. Fazemos a curadoria das melhores imagens e enviamos uma proposta sob medida.';}
-    else{txt='Com '+{5:'até 5',10:'6 a 10',15:'11 a 15'}[k]+' fotos, o plano '+plan+' é o mais indicado para '+A+'. Fazemos a curadoria antes da proposta e o vídeo fica pronto em até 5 dias depois do aceite.';}
+    else{txt='Com '+{5:'até 5',10:'6 a 10',15:'11 a 15'}[k]+' fotos, o plano '+plan+' é o mais indicado para '+A+'. Fazemos a curadoria antes da proposta e o vídeo fica pronto de 48 horas a 5 dias depois do aceite, conforme o pacote.';}
     document.getElementById('wiz-title').innerHTML='Sugestão: <b>'+plan+'</b>';
     document.getElementById('wiz-text').textContent=txt;
     var msg='Olá! Usei o assistente do site. Imóvel: '+t+'. Fotos: '+(k===0?'ainda não tenho':k===16?'mais de 15':{5:'até 5',10:'de 6 a 10',15:'de 11 a 15'}[k])+'. Captação: '+(c==='nao'?'não preciso':c==='drone'?'sim, com drone':'sim, no local')+'. Sugestão: '+plan+'. Quero um orçamento.';

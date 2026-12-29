@@ -1,0 +1,222 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Guia de fotos pelo celular – Vídeo Imóvel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--navy:#0d1a2e;--navy2:#13223a;--acc:#13a89e;--acc2:#2cc6b8;--fg:#1d1d1f;--muted:#5d6472;--line:#dcdfe5;--band:#f2f4f7}
+body{margin:0;font:400 10.4pt/1.55 Inter,sans-serif;color:var(--fg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,h4{font-family:Manrope,sans-serif;letter-spacing:-.02em;margin:0;line-height:1.12}
+.page{width:210mm;height:297mm;padding:18mm 17mm 16mm;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.foot{position:absolute;left:17mm;right:17mm;bottom:9mm;display:flex;justify-content:space-between;font-size:7.8pt;color:#8a909c;border-top:1px solid var(--line);padding-top:3mm}
+.eb{font:700 8pt Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin:0 0 3mm}
+h2{font-size:22pt;margin-bottom:3mm}
+h3{font-size:12.5pt;margin:5mm 0 2mm}
+.lead{color:var(--muted);font-size:11pt;margin:0 0 6mm}
+p{margin:0 0 3mm}
+ul,ol{margin:0 0 3mm;padding-left:5mm}
+li{margin:0 0 1.3mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.card{border:1px solid var(--line);border-radius:4mm;padding:5mm;background:#fff;break-inside:avoid}
+.card h3{margin-top:0}
+.band{background:var(--band);border-radius:4mm;padding:5mm}
+.chk{list-style:none;padding:0}
+.chk li{padding-left:6.5mm;position:relative}
+.chk li::before{content:"";position:absolute;left:0;top:1.2mm;width:3.2mm;height:3.2mm;border:1.4px solid var(--acc);border-radius:1mm}
+.tip{border-left:3px solid var(--acc);padding:2mm 0 2mm 4mm;background:#eefaf8;border-radius:0 3mm 3mm 0;margin:4mm 0}
+.tip b{color:#0b7d75}
+.warn{border-left:3px solid #c8a96a;background:#faf6ee;padding:2mm 0 2mm 4mm;border-radius:0 3mm 3mm 0;margin:4mm 0}
+table{width:100%;border-collapse:collapse;font-size:9.4pt;break-inside:avoid}
+th{font:700 8pt Manrope;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;border-bottom:1.5px solid var(--fg);padding:2mm 2mm}
+td{border-bottom:1px solid var(--line);padding:2mm;vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600;color:var(--acc)}
+.num{display:inline-grid;place-items:center;width:6.5mm;height:6.5mm;border-radius:50%;background:var(--acc);color:#fff;font:800 9pt Manrope;margin-right:2mm}
+.ideas{columns:2;column-gap:7mm}
+.ideas h3{break-after:avoid}
+.ideas ol{counter-reset:none}
+.ideas li{break-inside:avoid}
+.tpl{font-family:Inter;background:var(--band);border-radius:3mm;padding:4mm;white-space:pre-wrap;font-size:9.3pt;margin:0 0 4mm;break-inside:avoid}
+/* capa */
+.cover{background:var(--navy);color:#f4f5f8;padding:0}
+.cover .img{height:150mm;background:url(bazzanelli-sala.jpg) center/cover;position:relative}
+.cover .img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,46,.1) 40%,var(--navy) 100%)}
+.cover .in{padding:0 17mm}
+.cover .brand{display:flex;align-items:center;gap:3mm;font:800 13pt Manrope;position:absolute;top:14mm;left:17mm;z-index:2;color:#fff}
+.cover .brand img{width:9mm}
+.cover h1{font-size:40pt;line-height:1.02;margin:-6mm 0 5mm;position:relative}
+.cover h1 span{color:var(--acc2)}
+.cover p{color:#a7b0c0;font-size:12.5pt;max-width:150mm}
+.cover .what{display:flex;gap:3mm;flex-wrap:wrap;margin-top:7mm}
+.cover .what span{border:1px solid rgba(244,245,248,.25);border-radius:99px;padding:1.6mm 4mm;font-size:9.5pt;color:#f4f5f8}
+.cover .ft{position:absolute;bottom:12mm;left:17mm;right:17mm;color:#a7b0c0;font-size:9pt;display:flex;justify-content:space-between}
+.toc{list-style:none;padding:0;margin:6mm 0 0}
+.toc li{display:flex;gap:4mm;align-items:baseline;border-bottom:1px solid var(--line);padding:3mm 0;font-size:11pt}
+.toc li b{font:800 11pt Manrope;color:var(--acc);width:9mm}
+.dark{background:var(--navy);color:#f4f5f8}
+.dark .lead,.dark p{color:#a7b0c0}
+.dark .foot{border-color:rgba(244,245,248,.15)}
+.big{font:800 30pt Manrope;color:var(--acc2)}
+
+a{color:inherit}
+.foot a{color:var(--acc);text-decoration:none;font-weight:600}
+.ph{border-radius:3mm;overflow:hidden;position:relative;background:#e9ecf1}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:5mm 3mm 2mm;font-size:7.6pt;color:#fff;background:linear-gradient(transparent,rgba(13,26,46,.85))}
+.strip{display:grid;gap:3mm;margin:4mm 0}
+figure{margin:0}
+.svgrow{display:flex;gap:4mm;justify-content:space-between;margin:4mm 0}
+.svgrow figure{flex:1;text-align:center;font-size:8pt;color:var(--muted)}
+.svgrow svg{display:block;margin:0 auto 1.5mm}
+.igbox{display:flex;gap:5mm;align-items:center;border:1px solid var(--line);border-radius:4mm;padding:4mm 5mm;margin-top:4mm;break-inside:avoid}
+.igbox img{width:24mm;height:24mm}
+.igbox b{font:800 12pt Manrope}
+.igbox a{color:var(--acc);font-weight:700;text-decoration:none}
+.dark .igbox{border-color:rgba(244,245,248,.2)}
+.dark .igbox a{color:var(--acc2)}
+.tight td{padding:1.3mm 2mm}.tight h3{margin:3.5mm 0 1.5mm}.tight .lead{margin-bottom:3mm}
+
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:3mm;height:80mm;margin:4mm 0}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:5mm 0}
+.price .card{text-align:center;background:rgba(255,255,255,.04);border-color:rgba(244,245,248,.18)}
+.price b{display:block;font:800 18pt Manrope;color:#fff;margin:1mm 0}
+.price span{font-size:9pt;color:#a7b0c0}
+.dark .card h3{color:#fff}
+</style></head><body>
+
+<section class="page cover">
+  <div class="brand"><img src="logo-mark.png" alt="">Vídeo Imóvel</div>
+  <div class="img"></div>
+  <div class="in">
+    <h1>Fotos de imóvel <span>pelo celular</span> que viram um bom vídeo.</h1>
+    <p>Um guia rápido para fotografar o imóvel do jeito certo, antes de mandar para a edição. Serve para anúncio, portal, WhatsApp e redes sociais.</p>
+    <div class="what"><span>Preparar o imóvel</span><span>Fotografar</span><span>Ordem dos ambientes</span><span>Enviar sem perder qualidade</span></div>
+  </div>
+  <div class="ft"><span>Guia gratuito · Vídeo Imóvel</span><span>videoimovel.com.br</span></div>
+</section>
+
+<section class="page">
+  <p class="eb">Passo 1</p>
+  <h2>Prepare o imóvel antes de fotografar.</h2>
+  <p class="lead">Dez minutos de arrumação mudam mais a foto do que qualquer ajuste depois. O tratamento corrige luz e cor, mas não tira a bagunça do ambiente.</p>
+  <div class="cols">
+    <div class="card"><h3>Arrume</h3><ul class="chk">
+      <li>Tire objetos pessoais: fotos de família, roupas, remédios, documentos.</li>
+      <li>Limpe bancadas da cozinha e do banheiro.</li>
+      <li>Feche a tampa do vaso e recolha toalhas usadas.</li>
+      <li>Esconda lixeiras, fios soltos e produtos de limpeza.</li>
+      <li>Estique a cama e alinhe almofadas e cadeiras.</li>
+    </ul></div>
+    <div class="card"><h3>Ilumine</h3><ul class="chk">
+      <li>Abra cortinas e persianas.</li>
+      <li>Acenda todas as luzes do ambiente, inclusive abajures.</li>
+      <li>Prefira fotografar de dia, com luz natural.</li>
+      <li>Fachada e área externa: evite o sol forte do meio-dia de frente para a câmera.</li>
+      <li>Desligue a TV ou deixe a tela escura.</li>
+    </ul></div>
+  </div>
+  <div class="tip"><b>Dica:</b> limpe a lente do celular com um pano macio antes de começar. Lente com marca de dedo deixa todas as fotos embaçadas.</div>
+  <h3>Antes de sair do imóvel</h3>
+  <p>Confira as fotos na tela ainda no local. Voltar para refazer uma foto custa muito mais do que repetir na hora.</p>
+  <div class="warn">Não fotografe pessoas, placas de outras imobiliárias, documentos ou telas com dados pessoais. Se aparecer, a foto precisa ser refeita.</div>
+  <div class="foot"><span>Guia de fotos pelo celular</span><span>videoimovel.com.br</span></div>
+</section>
+
+<section class="page">
+  <p class="eb">Passo 2</p>
+  <h2>Fotografe com poucos cuidados simples.</h2>
+  <p class="lead">Não precisa de câmera profissional. O que mais pesa é a posição do celular e a luz.</p>
+  <table>
+    <tr><th>Cuidado</th><th>Como fazer</th></tr>
+    <tr><td>Formato</td><td>Fotografe na horizontal para vídeo 16:9 (site, YouTube, portais) e na vertical para vídeo 9:16 (Reels, Stories, WhatsApp). Na dúvida, combine com a gente antes.</td></tr>
+    <tr><td>Altura</td><td>Segure o celular mais ou menos na altura do peito, sem inclinar para cima ou para baixo.</td></tr>
+    <tr><td>Linhas retas</td><td>Mantenha portas, janelas e paredes retas na tela. Ative a grade da câmera para ajudar.</td></tr>
+    <tr><td>Canto do ambiente</td><td>Fotografe a partir de um canto ou da porta, mostrando duas paredes. O ambiente parece mais amplo e fica fácil de entender.</td></tr>
+    <tr><td>Zoom</td><td>Não use zoom digital. Se precisar, chegue mais perto.</td></tr>
+    <tr><td>Lente 0,5</td><td>A lente ultra-angular ajuda em ambientes pequenos, mas entorta as bordas. Use com moderação e sem se aproximar demais de móveis.</td></tr>
+    <tr><td>Filtros</td><td>Não use filtros nem modo retrato. A foto deve mostrar o imóvel como ele é.</td></tr>
+    <tr><td>Firmeza</td><td>Apoie os cotovelos no corpo ou use as duas mãos. Foto tremida não tem conserto.</td></tr>
+  </table>
+  <p style="margin-top:5mm"><b>Do original ao vídeo:</b> esta é a foto real de uma fachada, antes e depois do tratamento de luz, cor e enquadramento que fazemos antes de montar o vídeo.</p>
+  <div class="ab">
+    <figure class="ph"><img src="antes.jpg" alt=""><figcaption>Foto original</figcaption></figure>
+    <figure class="ph"><img src="depois.jpg" alt=""><figcaption>Depois do tratamento</figcaption></figure>
+  </div>
+  <div class="foot"><span>Guia de fotos pelo celular</span><span>videoimovel.com.br</span></div>
+</section>
+
+<section class="page">
+  <p class="eb">Passo 3</p>
+  <h2>Siga uma ordem, como numa visita.</h2>
+  <p class="lead">O vídeo conta o imóvel na ordem em que alguém o percorre. Fotografar nessa sequência evita esquecer ambientes e facilita a montagem.</p>
+  <ol class="toc">
+    <li><b>01</b>Fachada e entrada, de frente e em diagonal.</li>
+    <li><b>02</b>Sala de estar e de jantar.</li>
+    <li><b>03</b>Cozinha e área de serviço.</li>
+    <li><b>04</b>Quartos, começando pela suíte.</li>
+    <li><b>05</b>Banheiros.</li>
+    <li><b>06</b>Varanda, quintal, piscina ou área gourmet.</li>
+    <li><b>07</b>Áreas comuns do condomínio, se houver.</li>
+    <li><b>08</b>Vista da janela ou da varanda, quando for um diferencial.</li>
+  </ol>
+  <h3>Quantas fotos mandar</h3>
+  <p>Escolha as melhores, uma ou duas por ambiente. O plano do vídeo é definido pelo número de fotos:</p>
+  <table class="tight">
+    <tr><th>Plano</th><th>Fotos por vídeo</th><th>Indicado para</th></tr>
+    <tr><td>Essencial</td><td>Até 5</td><td>Apartamentos compactos e imóveis comerciais pequenos</td></tr>
+    <tr><td>Plus</td><td>Até 10</td><td>A maioria das casas e apartamentos</td></tr>
+    <tr><td>Premium</td><td>Até 15</td><td>Imóveis maiores, com área externa e lazer</td></tr>
+  </table>
+  <div class="tip"><b>Dica:</b> mande algumas fotos a mais. Fazemos a curadoria técnica e indicamos quais rendem melhor no vídeo.</div>
+  <div class="foot"><span>Guia de fotos pelo celular</span><span>videoimovel.com.br</span></div>
+</section>
+
+<section class="page">
+  <p class="eb">Passo 4</p>
+  <h2>Envie sem perder qualidade.</h2>
+  <p class="lead">O WhatsApp comprime as imagens quando elas são enviadas como foto. Isso reduz a nitidez antes mesmo de começarmos.</p>
+  <div class="cols">
+    <div class="card"><h3>Como enviar</h3><ul class="chk">
+      <li>No WhatsApp, envie como <b>documento</b>, não como foto. Assim o arquivo chega no tamanho original.</li>
+      <li>Outra opção: um link do Google Drive ou do iCloud com as fotos.</li>
+      <li>Mande todas de uma vez, na ordem da visita.</li>
+    </ul></div>
+    <div class="card"><h3>Junto com as fotos</h3><ul class="chk">
+      <li>Código ou referência do imóvel.</li>
+      <li>Seu nome, telefone e CRECI, para o final do vídeo.</li>
+      <li>Formato escolhido: vertical (9:16) ou horizontal (16:9).</li>
+      <li>Logo da imobiliária, se quiser no vídeo.</li>
+    </ul></div>
+  </div>
+  <h3>Checklist final</h3>
+  <ul class="chk">
+    <li>Lente limpa e luzes acesas em todas as fotos.</li>
+    <li>Nenhuma pessoa, documento ou placa de outra imobiliária aparecendo.</li>
+    <li>Paredes e portas retas, sem zoom e sem filtros.</li>
+    <li>Fotos na ordem da visita, uma ou duas por ambiente.</li>
+    <li>Enviadas como documento ou por link.</li>
+  </ul>
+  <div class="foot"><span>Guia de fotos pelo celular</span><span>videoimovel.com.br</span></div>
+</section>
+
+<section class="page dark">
+  <p class="eb">Próximo passo</p>
+  <h2>Fotos prontas? A gente transforma em vídeo.</h2>
+  <p class="lead">Tratamos as imagens, aplicamos movimento com IA sem mudar nada do imóvel, colocamos trilha e o seu contato no final.</p>
+  <div class="price">
+    <div class="card"><h3>Essencial</h3><span>até 5 fotos</span><b>R$ 139,50</b><span>por vídeo</span></div>
+    <div class="card"><h3>Plus</h3><span>até 10 fotos</span><b>R$ 186,50</b><span>por vídeo</span></div>
+    <div class="card"><h3>Premium</h3><span>até 15 fotos</span><b>R$ 252</b><span>por vídeo</span></div>
+  </div>
+  <ul>
+    <li>Um formato à escolha: vertical (9:16) ou horizontal (16:9). Formatos adicionais sob consulta.</li>
+    <li>Vídeo pronto de 48 horas a 5 dias, conforme o pacote, depois do material completo.</li>
+    <li>Uma rodada de revisão em até 7 dias após a entrega.</li>
+    <li>Anuncia todo mês? Assinatura com 6 a 25 vídeos por mês, a partir de R$ 753.</li>
+  </ul>
+  <div class="igbox">
+    <img src="qr_ig.svg" alt="">
+    <div><b>Envie as fotos pelo WhatsApp</b> <span style="font-size:8pt;color:#a7b0c0">(o QR code abre o nosso Instagram)</span><br>(19) 99861-2626 · <a href="https://wa.me/5519998612626">wa.me/5519998612626</a><br>Veja exemplos no Instagram <a href="https://instagram.com/video.imoveloficial">@video.imoveloficial</a> e em <a href="https://videoimovel.com.br">videoimovel.com.br</a></div>
+  </div>
+  <div class="foot"><span>Atendimento em todo o Brasil · das 8h às 20h</span><span>videoimovel.com.br</span></div>
+</section>
+</body></html>

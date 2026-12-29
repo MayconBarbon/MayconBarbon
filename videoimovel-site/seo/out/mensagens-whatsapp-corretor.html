@@ -1,0 +1,143 @@
+<!-- wp:html -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>:root{--bg:#fbfbfd;--fg:#1d1d1f;--muted:#6b6b73;--line:#dcdce2;--band:#f1f2f5;--ink:#0d1a2e;--ink-fg:#f4f5f8;--ink-muted:#a7b0c0;--brand:#11233b;--brand-fg:#fff;--accent:#13a89e;--gold:#b8913f;--warn:#c2410c;--warnbg:#fff1e8;--card:#fff;--shadow:0 1px 2px rgba(13,26,46,.06),0 12px 32px rgba(13,26,46,.08);--fd:"Manrope",ui-sans-serif,system-ui,sans-serif;--fb:"Inter",ui-sans-serif,system-ui,sans-serif;--wrap:1160px;--r:20px}
+.vi-seo *{box-sizing:border-box}
+.vi-seo{background:var(--bg);color:var(--fg);font:17px/1.65 var(--fb);-webkit-font-smoothing:antialiased}
+.vi-seo h1,.vi-seo h2,.vi-seo h3{font-family:var(--fd);letter-spacing:-.025em;line-height:1.15;margin:0}
+.vi-seo a{color:inherit}
+.vi-seo .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.vi-seo .nav{position:sticky;top:0;z-index:20;background:rgba(251,251,253,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.vi-seo .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.vi-seo .brand{display:flex;align-items:center;gap:10px;font:800 17px var(--fd);text-decoration:none}
+.vi-seo .nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem}
+.vi-seo .nav ul a{text-decoration:none;color:var(--muted)}
+@media (max-width:760px){.vi-seo .nav ul{display:none}}
+.vi-seo .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 .95rem var(--fd);padding:13px 22px;border-radius:999px;border:0;cursor:pointer;text-decoration:none}
+.vi-seo .btn-p{background:var(--brand);color:var(--brand-fg)}
+.vi-seo .btn-a{background:var(--accent);color:#04201d}
+.vi-seo .btn-g{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.vi-seo .btn-s{padding:9px 14px;font-size:.85rem}
+.vi-seo .eyebrow{font:700 .78rem var(--fd);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.vi-seo .crumbs{font-size:.82rem;color:var(--muted);margin:24px 0 0}
+.vi-seo .crumbs a{color:var(--muted)}
+.vi-seo .hero{padding:clamp(28px,6vw,72px) 0 clamp(24px,4vw,40px)}
+.vi-seo .hero h1{font-size:clamp(2rem,5vw,3.3rem);max-width:18ch}
+.vi-seo .hero .lead{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:62ch;margin:18px 0 24px}
+.vi-seo .grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start;padding-bottom:56px}
+@media (max-width:900px){.vi-seo .grid{grid-template-columns:1fr;gap:28px}}
+.vi-seo article h2{font-size:clamp(1.4rem,2.6vw,1.8rem);margin:42px 0 14px}
+.vi-seo article h2:first-child{margin-top:0}
+.vi-seo article p{margin:0 0 16px;max-width:68ch}
+.vi-seo article ul{margin:0 0 18px;padding-left:22px;max-width:68ch}
+.vi-seo article li{margin:0 0 8px}
+.vi-seo .tip{border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent);padding:14px 18px;border-radius:0 14px 14px 0;margin:22px 0;max-width:68ch}
+.vi-seo .pbox{border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow);margin:20px 0 26px;overflow:hidden}
+.vi-seo .pbox header{padding:18px 20px 12px}
+.vi-seo .pbox h3{font-size:1.08rem}
+.vi-seo .pbox header p{margin:6px 0 0;color:var(--muted);font-size:.93rem}
+.vi-seo .pbox pre{margin:0;padding:16px 20px;background:var(--band);font:400 .84rem/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;max-height:260px;overflow:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vi-seo .pbox pre b{color:var(--accent);font-weight:600}
+.vi-seo .pbox .acts{display:flex;gap:10px;flex-wrap:wrap;padding:14px 20px}
+.vi-seo aside{position:sticky;top:84px;display:grid;gap:16px}
+.vi-seo .side{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--card)}
+.vi-seo .side h3{font-size:1.02rem;margin-bottom:8px}
+.vi-seo .side p{margin:0 0 14px;font-size:.92rem;color:var(--muted)}
+.vi-seo .side.dark{background:var(--ink);color:var(--ink-fg);border-color:var(--ink)}
+.vi-seo .side.dark p{color:var(--ink-muted)}
+.vi-seo .side ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.92rem}
+.vi-seo .side ul a{color:var(--accent);text-decoration:none;font-weight:600}
+.vi-seo .faq{background:var(--band);padding:56px 0}
+.vi-seo .faq h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20px}
+.vi-seo details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 10px;max-width:820px}
+.vi-seo summary{font:700 1rem var(--fd);cursor:pointer}
+.vi-seo details p{margin:10px 0 0;color:var(--muted)}
+.vi-seo .final{background:var(--ink);color:var(--ink-fg);padding:56px 0;text-align:center}
+.vi-seo .final h2{font-size:clamp(1.6rem,3.4vw,2.4rem);max-width:24ch;margin:0 auto 12px}
+.vi-seo .final p{color:var(--ink-muted);max-width:58ch;margin:0 auto 22px}
+.vi-seo .final .acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.vi-seo .final .btn-g{color:var(--ink-fg);border-color:rgba(244,245,248,.3)}
+.vi-seo footer{padding:26px 0;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+.vi-seo footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.vi-seo .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.9rem;transition:.2s;pointer-events:none;z-index:50}
+.vi-seo .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Mensagens de WhatsApp para corretor de imóveis", "description": "Modelos de mensagens de WhatsApp para corretores: primeira resposta, qualificação, follow-up e reativação de clientes. Comandos de IA grátis para personalizar.", "url": "https://videoimovel.com.br/mensagens-whatsapp-corretor/", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": "Vídeo Imóvel", "url": "https://videoimovel.com.br/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso usar esses modelos no WhatsApp Business?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Depois de gerar e revisar, você pode salvar as melhores versões como respostas rápidas no WhatsApp Business."}}, {"@type": "Question", "name": "Os modelos são gratuitos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, sem cadastro. Os comandos funcionam no ChatGPT, no Claude e no Gemini."}}, {"@type": "Question", "name": "Quantas vezes devo chamar um cliente que não respondeu?", "acceptedAnswer": {"@type": "Answer", "text": "Os comandos sugerem até três mensagens espaçadas, cada uma com um motivo novo. Depois disso, respeite o silêncio do cliente."}}, {"@type": "Question", "name": "A IA vê as conversas com meus clientes?", "acceptedAnswer": {"@type": "Answer", "text": "Só o que você colar nela. Evite colar dados pessoais desnecessários, como CPF ou endereço do cliente."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vídeo Imóvel", "item": "https://videoimovel.com.br/"}, {"@type": "ListItem", "position": 2, "name": "IA para corretores", "item": "https://videoimovel.com.br/ia-para-corretores/"}, {"@type": "ListItem", "position": 3, "name": "Mensagens de WhatsApp para corretor de imóveis", "item": "https://videoimovel.com.br/mensagens-whatsapp-corretor/"}]}]</script>
+<div class="vi-seo">
+<header class="nav"><div class="wrap"><a class="brand" href="/"><img src="https://videoimovel.com.br/wp-content/uploads/2026/11/vi-logo-mark.png" alt="" width="30" height="24">Vídeo Imóvel</a>
+<ul><li><a href="/ia-para-corretores/">Central de IA</a></li><li><a href="/#planos">Vídeos para imóveis</a></li><li><a href="/assinatura/">Assinatura</a></li><li><a href="/blog/">Blog</a></li></ul>
+<a class="btn btn-p btn-s" href="/ia-para-corretores/#primeira-resposta">Usar grátis</a></div></header>
+<div class="wrap"><p class="crumbs"><a href="/">Vídeo Imóvel</a> › <a href="/ia-para-corretores/">IA para corretores</a> › Mensagens de WhatsApp para corretor de imóveis</p></div>
+<section class="hero"><div class="wrap"><p class="eyebrow">Modelos gratuitos para corretores</p><h1>Mensagens de WhatsApp para corretor de imóveis</h1><p class="lead">Primeira resposta, qualificação, follow-up e reativação de clientes. Comandos de IA gratuitos que escrevem a mensagem certa para cada momento do atendimento, no seu tom.</p>
+<a class="btn btn-a" href="/ia-para-corretores/#primeira-resposta">Abrir os modelos grátis</a></div></section>
+<div class="wrap grid"><article><h2>O atendimento começa na primeira mensagem</h2><p>Quem chega pelo anúncio costuma falar com mais de um corretor ao mesmo tempo. Uma resposta rápida e clara, que já sugere o próximo passo, faz diferença. Mensagens longas, genéricas ou que parecem automáticas fazem o cliente parar de responder.</p><p>Os comandos abaixo partem do que o cliente escreveu e do imóvel em questão. O resultado é uma mensagem curta, humana e que conduz para a visita.</p><h2>Primeira resposta para quem chegou pelo anúncio</h2><div class="pbox"><header><h3>Primeira resposta no WhatsApp</h3><p>Responde quem chegou pelo anúncio já conduzindo para a visita, sem parecer robô.</p></header>
+<pre data-copy>Você é um corretor atencioso que responde leads pelo WhatsApp.
+
+Mensagem recebida:
+"<b>[Mensagem do cliente]</b>"
+
+Informações confirmadas do imóvel:
+<b>[Dados que você tem do imóvel]</b>
+
+Escreva 2 opções de resposta, assinadas por <b>[Seu nome]</b>, com até 5 linhas cada:
+- Opção A: mais calorosa.
+- Opção B: mais objetiva.
+
+Cada resposta deve: responder exatamente o que foi perguntado, fazer UMA pergunta de qualificação (prazo, forma de pagamento ou perfil) e propor dois horários de visita.
+
+Não invente valores, prazos ou condições que não estejam nas informações.</pre>
+<div class="acts"><button class="btn btn-p btn-s" type="button" data-cp>Copiar comando</button><a class="btn btn-g btn-s" href="/ia-para-corretores/#primeira-resposta">Preencher na Central →</a></div></div><h2>Qualificar sem interrogar</h2><p>Orçamento, prazo e quem decide: são as três informações que evitam visitas perdidas. Em vez de mandar uma lista de perguntas, distribua-as ao longo da conversa.</p><div class="pbox"><header><h3>Roteiro de qualificação em 5 mensagens</h3><p>Sequência curta para descobrir orçamento, prazo e decisor sem interrogar o cliente.</p></header>
+<pre data-copy>Crie um roteiro de qualificação para WhatsApp para um corretor que trabalha com <b>[Tipo de imóvel que você atende]</b> em <b>[Região]</b>.
+
+O roteiro deve ter 5 mensagens curtas, enviadas uma de cada vez, que descubram de forma natural:
+1. Motivo da mudança
+2. Prazo
+3. Faixa de investimento e forma de pagamento (à vista, financiamento, FGTS, permuta)
+4. Quem decide a compra
+5. Itens indispensáveis e itens que eliminam um imóvel
+
+Para cada mensagem, inclua: o texto pronto, a intenção por trás dela e como reagir se o cliente fugir da pergunta.
+
+No final, crie uma ficha-resumo do lead com os campos para eu preencher.</pre>
+<div class="acts"><button class="btn btn-p btn-s" type="button" data-cp>Copiar comando</button><a class="btn btn-g btn-s" href="/ia-para-corretores/#roteiro-qualificacao">Preencher na Central →</a></div></div><h2>Como reativar clientes que sumiram</h2><p>O cliente que parou de responder nem sempre perdeu o interesse. Muitas vezes a conversa só esfriou. Uma sequência de três mensagens espaçadas, cada uma trazendo algo novo, retoma o contato sem pressionar.</p><div class="pbox"><header><h3>Follow-up para lead que sumiu</h3><p>Três mensagens espaçadas para retomar a conversa sem pressionar.</p></header>
+<pre data-copy>Escreva uma sequência de follow-up por WhatsApp para retomar um lead.
+
+Histórico: <b>[O que aconteceu até aqui]</b>
+Novidade real disponível: <b>[Alguma novidade real (opcional)]</b>
+
+Crie 3 mensagens:
+- Dia 1: retomada leve, lembrando o imóvel em uma frase.
+- Dia 4: traga valor (a novidade, se existir, ou uma pergunta útil sobre o que ele procura).
+- Dia 10: mensagem de encerramento educada, deixando a porta aberta.
+
+Cada mensagem com até 3 linhas. Sem cobrança, sem culpa, sem urgência falsa. Se não houver novidade real, não invente uma.</pre>
+<div class="acts"><button class="btn btn-p btn-s" type="button" data-cp>Copiar comando</button><a class="btn btn-g btn-s" href="/ia-para-corretores/#reativar-lead">Preencher na Central →</a></div></div><div class="tip"><b>Dica:</b> mande junto um vídeo curto do imóvel. O cliente entende os ambientes sem precisar abrir o anúncio de novo, e a conversa volta com mais facilidade.</div><h2>Boas práticas no WhatsApp</h2><ul><li>Responda o que o cliente perguntou antes de fazer as suas perguntas.</li><li>Uma ideia por mensagem. Mensagens curtas são lidas, textos longos ficam para depois.</li><li>Não mande áudio longo para quem escreveu. Se o cliente mandar áudio, resuma os pontos antes de responder.</li><li>Combine horário e não envie mensagens de madrugada ou em sequência sem resposta.</li></ul><div class="pbox"><header><h3>Resposta a cliente que manda áudio longo</h3><p>Cole a transcrição do áudio e receba os pontos principais e uma resposta organizada.</p></header>
+<pre data-copy>Você é um corretor organizado.
+
+Contexto: <b>[Contexto do atendimento]</b>
+Transcrição do áudio do cliente:
+"""
+<b>[Transcrição do áudio]</b>
+"""
+
+1. Resuma em tópicos: interesses, objeções, condições e próximos passos implícitos.
+2. Identifique o que precisa de resposta minha e o que depende de terceiros.
+3. Escreva uma resposta em texto, curta, que mostre que ouvi tudo, trate cada ponto e proponha o próximo passo concreto.
+
+Não prometa nada que dependa do proprietário, do banco ou de reforma sem indicar que precisa ser confirmado.</pre>
+<div class="acts"><button class="btn btn-p btn-s" type="button" data-cp>Copiar comando</button><a class="btn btn-g btn-s" href="/ia-para-corretores/#audio-para-texto">Preencher na Central →</a></div></div></article>
+<aside><div class="side dark"><h3>Central de IA para Corretores</h3><p>26 comandos gratuitos, com campos para preencher e exemplos. Sem cadastro.</p><a class="btn btn-a btn-s" href="/ia-para-corretores/">Abrir a Central</a></div>
+<div class="side"><h3>Fotos do imóvel viram vídeo</h3><p>Envie as fotos, inclusive de celular, e receba o vídeo pronto de 48 horas a 5 dias. A partir de R$ 139,50.</p><a class="btn btn-p btn-s" href="/#planos">Ver planos de vídeo</a></div>
+<div class="side"><h3>Leia também</h3><ul><li><a href="/gerador-de-descricao-de-imoveis/">Gerador de descrição de imóveis com IA</a></li><li><a href="/como-captar-imoveis/">Como captar imóveis para venda</a></li><li><a href="/chatgpt-para-corretores/">ChatGPT para corretores de imóveis</a></li><li><a href="/guia-fotos-celular/">Guia grátis de fotos pelo celular</a></li></ul></div></aside></div>
+<section class="faq"><div class="wrap"><h2>Perguntas frequentes</h2><details><summary>Posso usar esses modelos no WhatsApp Business?</summary><p>Sim. Depois de gerar e revisar, você pode salvar as melhores versões como respostas rápidas no WhatsApp Business.</p></details><details><summary>Os modelos são gratuitos?</summary><p>Sim, sem cadastro. Os comandos funcionam no ChatGPT, no Claude e no Gemini.</p></details><details><summary>Quantas vezes devo chamar um cliente que não respondeu?</summary><p>Os comandos sugerem até três mensagens espaçadas, cada uma com um motivo novo. Depois disso, respeite o silêncio do cliente.</p></details><details><summary>A IA vê as conversas com meus clientes?</summary><p>Só o que você colar nela. Evite colar dados pessoais desnecessários, como CPF ou endereço do cliente.</p></details></div></section>
+<section class="final"><div class="wrap"><h2>Texto pronto. Agora, um vídeo à altura do imóvel.</h2><p>Transformamos as fotos do imóvel em vídeo com movimento, trilha e o seu contato. Vertical ou horizontal, à sua escolha.</p>
+<div class="acts"><a class="btn btn-a" href="/#planos">Ver planos de vídeo</a><a class="btn btn-g" href="https://wa.me/5519998612626?text=Ol%C3%A1!%20Vim%20pela%20Central%20de%20IA%20e%20quero%20um%20v%C3%ADdeo%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+<footer><div class="wrap"><span>© Vídeo Imóvel · Atendimento em todo o Brasil, das 8h às 20h</span><span>ChatGPT, Claude e Gemini são marcas de seus respectivos donos. A Vídeo Imóvel não tem vínculo com essas empresas.</span></div></footer>
+<div class="toast" id="vi-toast" role="status"></div>
+</div>
+<script>(function(){var t=document.getElementById('vi-toast');function toast(m){t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},1800)}
+[].forEach.call(document.querySelectorAll('[data-cp]'),function(b){b.addEventListener('click',function(){var pre=b.closest('.pbox').querySelector('pre');var tx=pre.innerText;
+var fb=function(){var a=document.createElement('textarea');a.value=tx;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);toast('Comando copiado. Troque o que está entre colchetes.')};
+if(navigator.clipboard){navigator.clipboard.writeText(tx).then(function(){toast('Comando copiado. Troque o que está entre colchetes.')},fb)}else{fb()}
+if(typeof gtag==='function'){gtag('event','copy_prompt_seo',{page:location.pathname})}})})})();</script>
+<!-- /wp:html -->
